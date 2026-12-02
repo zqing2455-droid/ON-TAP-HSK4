@@ -527,8 +527,8 @@
  {
   "hz": "重",
   "py": "zhòng",
-  "pos": "tính từ / danh từ",
-  "vn": "nặng; trọng lượng",
+  "pos": "tính từ · adj.",
+  "vn": "nặng",
   "hv": "TRỌNG",
   "use": "Dùng khi nói đồ vật NẶNG (khối lượng lớn): 很重, 太重了, 重不重？. Một chữ hai âm: zhòng (nặng, 重要) và chóng (lại, 重新). Áp lực “nặng” nói 压力大 (✗ 压力重).",
   "tip": "千 + 里: nặng như ngàn dặm đè lên. Hán Việt TRỌNG như “trọng lượng, quan trọng”.",
@@ -819,9 +819,9 @@
     "quãng ngắn"
    ],
    [
-    "我家到公司的距离",
-    "wǒ jiā dào gōngsī de jùlí",
-    "khoảng cách từ nhà tôi đến công ty"
+    "距离公司不远",
+    "jùlí gōngsī bù yuǎn",
+    "cách công ty không xa"
    ]
   ],
   "se": [
@@ -832,10 +832,10 @@
     "短距离出行"
    ],
    [
-    "我家到公司的距离不算远。",
-    "Wǒ jiā dào gōngsī de jùlí bú suàn yuǎn.",
-    "Khoảng cách từ nhà mình đến công ty không xa lắm.",
-    "我家到公司的距离"
+    "我家距离公司不远，走路十分钟就到了。",
+    "Wǒ jiā jùlí gōngsī bù yuǎn, zǒulù shí fēnzhōng jiù dào le.",
+    "Nhà tôi cách công ty không xa, đi bộ mười phút là tới.",
+    "距离公司不远"
    ]
   ]
  },

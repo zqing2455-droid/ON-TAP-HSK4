@@ -1055,7 +1055,7 @@
   "pos": "tính từ / động từ / liên từ",
   "vn": "tuỳ ý, bừa; sao cũng được",
   "hv": "TUỲ TIỆN",
-  "use": "Dùng khi làm việc KHÔNG cẩn thận, không suy nghĩ (随便告诉别人: bừa), hoặc khi để người khác TUỲ Ý (随便坐: cứ tự nhiên): 随便 + V (别随便……, 随便坐), 很随便, 随便你. ⚠ Bẫy Hán Việt: “tùy tiện” tiếng Việt luôn xấu, 随便 còn nghĩa tốt. Được hỏi “ăn gì” mà chỉ đáp 随便 dễ bị coi là thờ ơ.",
+  "use": "Tính từ: làm việc không cẩn thận (别随便告诉别人) hoặc cứ tự nhiên (随便坐). Động từ: 随便你 = tuỳ bạn. Liên từ: 随便 + 什么 / 哪儿 + … + 都 (随便什么时候来都行). ⚠ Bẫy Hán Việt: “tùy tiện” tiếng Việt luôn xấu, 随便 còn nghĩa tốt. Được hỏi “ăn gì” mà chỉ đáp 随便 dễ bị coi là thờ ơ.",
   "tip": "随 (theo) + 便 (tiện): theo cái tiện của mình → tuỳ ý. Hán Việt TUỲ TIỆN nhưng không chỉ mang nghĩa xấu.",
   "ph": [
    [
@@ -1064,9 +1064,9 @@
     "đừng tuỳ tiện nói cho người khác"
    ],
    [
-    "随便坐",
-    "suíbiàn zuò",
-    "cứ ngồi tự nhiên"
+    "随便什么时候",
+    "suíbiàn shénme shíhou",
+    "lúc nào cũng được"
    ]
   ],
   "se": [
@@ -1077,10 +1077,10 @@
     "随便告诉别人"
    ],
    [
-    "爸爸，别随便打开不认识的人发的信息。",
-    "Bàba, bié suíbiàn dǎkāi bú rènshi de rén fā de xìnxī.",
-    "Bố ơi, đừng tuỳ tiện mở tin nhắn của người lạ gửi đến.",
-    "别随便打开"
+    "随便你，你想吃什么都行，不过我最想吃饺子。",
+    "Suíbiàn nǐ, nǐ xiǎng chī shénme dōu xíng, búguò wǒ zuì xiǎng chī jiǎozi.",
+    "Tuỳ cậu, cậu muốn ăn gì cũng được, nhưng tôi thích nhất là sủi cảo.",
+    "随便你"
    ]
   ]
  },
@@ -1090,7 +1090,7 @@
   "pos": "động từ / danh từ",
   "vn": "bảo đảm, cam đoan",
   "hv": "BẢO CHỨNG",
-  "use": "Dùng khi CAM ĐOAN chắc chắn sẽ làm được (hứa), hoặc nói việc làm cho một thứ CHẮC CHẮN được giữ (an toàn, chất lượng, thời gian): 保证 + V / câu (我保证……), 保证 + 安全 / 质量 / 时间, 能保证……吗？ ≠ 保护 (che chở khỏi tổn hại). Lời hứa: 我保证下次不迟到了.",
+  "use": "Động từ: CAM ĐOAN sẽ làm được (我保证……), hoặc làm cho một thứ chắc chắn được giữ: 保证 + 安全 / 质量 / 时间. Danh từ: 有保证 (质量有保证 = chất lượng đáng tin). ≠ 保护 (che chở khỏi tổn hại). Lời hứa: 我保证下次不迟到了.",
   "tip": "保 (giữ) + 证 (chứng): giữ có bằng chứng → bảo đảm. Hán Việt BẢO CHỨNG, gần với “bảo đảm”.",
   "ph": [
    [
@@ -1099,9 +1099,9 @@
     "bảo đảm an toàn"
    ],
    [
-    "我保证……",
-    "wǒ bǎozhèng ...",
-    "tôi cam đoan…"
+    "质量有保证",
+    "zhìliàng yǒu bǎozhèng",
+    "chất lượng được bảo đảm"
    ]
   ],
   "se": [
@@ -1112,10 +1112,10 @@
     "保证两点前送到"
    ],
    [
-    "我对老板保证过按时完成工作。",
-    "Wǒ duì lǎobǎn bǎozhèng guò ànshí wánchéng gōngzuò.",
-    "Tôi từng cam đoan với sếp là hoàn thành công việc đúng hạn.",
-    "对老板保证过"
+    "我觉得大超市的东西质量有保证。",
+    "Wǒ juéde dà chāoshì de dōngxi zhìliàng yǒu bǎozhèng.",
+    "Tôi thấy đồ ở siêu thị lớn chất lượng được bảo đảm.",
+    "质量有保证"
    ]
   ]
  },

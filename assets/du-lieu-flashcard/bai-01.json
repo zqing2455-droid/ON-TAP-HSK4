@@ -14,9 +14,9 @@
     "báo cho mọi người"
    ],
    [
-    "入学通知书",
-    "rùxué tōngzhīshū",
-    "giấy báo nhập học"
+    "收到通知",
+    "shōudào tōngzhī",
+    "nhận được thông báo"
    ]
   ],
   "se": [
@@ -180,7 +180,7 @@
   "pos": "danh từ / động từ",
   "vn": "thị thực, visa",
   "hv": "THIÊM CHỨNG",
-  "use": "Dùng khi nói giấy phép để VÀO một nước khác: 办 / 申请 / 拿到 + 签证, 学生签证. Đi du học thì cần 学生签证.",
+  "use": "Dùng khi nói giấy phép để VÀO một nước khác: 办 / 申请 / 拿到 + 签证, 学生签证. Đi du học thì cần 学生签证. Đề cương ghi cả động từ (cơ quan đóng dấu cấp visa) nhưng nghĩa đó rất ít gặp, chỉ cần dùng như danh từ.",
   "tip": "签 (ký tên, đầu 竹 như 答) + 证 (giấy): tờ giấy có chữ ký cho mình qua cửa khẩu.",
   "ph": [
    [
@@ -283,34 +283,34 @@
   "hz": "表现",
   "py": "biǎoxiàn",
   "pos": "động từ / danh từ",
-  "vn": "thể hiện; biểu hiện (cách học, cách làm việc)",
+  "vn": "thể hiện; sự thể hiện (khi học tập, làm việc)",
   "hv": "BIỂU HIỆN",
-  "use": "Dùng khi NHẬN XÉT cách một người học tập, làm việc trong cả một khoảng thời gian (thầy cô, sếp đánh giá): 表现 + 好 / 不错, 表现得 + Adj, 某人的表现. Khác 表演 (biểu diễn). “Biểu hiện” trong tiếng Việt hay chỉ dấu hiệu bệnh, nghĩa đó không dùng 表现.",
+  "use": "Dùng khi NHẬN XÉT cách một người học tập, làm việc (thầy cô, sếp đánh giá). Động từ: 表现得 + Adj (表现得很好), 表现出 + 兴趣 / 热情; danh từ: 某人的表现 + 好 / 不错. Khác 表演 (biểu diễn); “biểu hiện” bệnh không dùng 表现.",
   "tip": "表 (bên ngoài) + 现 (hiện ra): những gì hiện ra bên ngoài cho người khác thấy. Hán Việt BIỂU HIỆN.",
   "ph": [
    [
-    "表现好的学生",
-    "biǎoxiàn hǎo de xuésheng",
-    "học sinh học tập, rèn luyện tốt"
+    "表现得很好",
+    "biǎoxiàn de hěn hǎo",
+    "thể hiện rất tốt, làm rất tốt"
    ],
    [
     "他这个学期的表现",
-    "tā zhè ge xuéqī de biǎoxiàn",
-    "biểu hiện của anh ấy kỳ này"
+    "tā zhège xuéqī de biǎoxiàn",
+    "cách học tập, rèn luyện của cậu ấy học kỳ này"
    ]
   ],
   "se": [
    [
-    "经理说我最近表现很不错。",
-    "Jīnglǐ shuō wǒ zuìjìn biǎoxiàn hěn búcuò.",
-    "Giám đốc nói gần đây tôi làm việc rất tốt.",
-    "表现很不错"
+    "经理说我最近的工作表现很不错。",
+    "Jīnglǐ shuō wǒ zuìjìn de gōngzuò biǎoxiàn hěn búcuò.",
+    "Giám đốc nói dạo này tôi làm việc rất tốt.",
+    "工作表现"
    ],
    [
-    "我觉得我这个月表现还可以，但是有时候会迟到。",
-    "Wǒ juéde wǒ zhè ge yuè biǎoxiàn hái kěyǐ, dànshì yǒu shíhou huì chídào.",
-    "Tôi thấy tháng này mình làm cũng được, nhưng có lúc đi muộn.",
-    "这个月表现"
+    "我觉得我这个月表现得还可以，但是有时候会迟到。",
+    "Wǒ juéde wǒ zhège yuè biǎoxiàn de hái kěyǐ, dànshì yǒushíhou huì chídào.",
+    "Tôi thấy tháng này mình làm cũng tạm được, nhưng có lúc đi muộn.",
+    "表现得还可以"
    ]
   ]
  },
@@ -651,10 +651,10 @@
   ],
   "se": [
    [
-    "你学什么专业？／你是什么专业的？",
-    "Nǐ xué shénme zhuānyè? / Nǐ shì shénme zhuānyè de?",
-    "Bạn học ngành gì? / Bạn là sinh viên ngành nào?",
-    "什么专业"
+    "这个导游很专业，我们问她任何问题，她都能回答。",
+    "Zhège dǎoyóu hěn zhuānyè, wǒmen wèn tā rènhé wèntí, tā dōu néng huídá.",
+    "Chị hướng dẫn viên này rất chuyên nghiệp, hỏi gì chị ấy cũng trả lời được.",
+    "很专业"
    ],
    [
     "我学的是中文专业，因为我对中国文化感兴趣。",
@@ -1195,7 +1195,7 @@
   "pos": "tính từ / danh từ",
   "vn": "quốc tế",
   "hv": "QUỐC TẾ",
-  "use": "Dùng khi nói thứ liên quan tới NHIỀU nước: 国际 + N, thường không thêm 的: 国际公司, 国际学生, 国际中文教育 (không nói 国际的公司).",
+  "use": "Dùng khi nói thứ liên quan tới NHIỀU nước. Tính từ: 国际 + N, thường không thêm 的 (国际公司, 国际学生 — không nói 国际的公司). Danh từ: 在国际上 = trên thế giới, trên trường quốc tế.",
   "tip": "国 (nước) + 际 (chỗ giáp ranh): chuyện xảy ra giữa các nước. Hán Việt QUỐC TẾ giống hệt tiếng Việt.",
   "ph": [
    [
@@ -1204,9 +1204,9 @@
     "công ty quốc tế"
    ],
    [
-    "国际学生",
-    "guójì xuésheng",
-    "sinh viên quốc tế"
+    "在国际上",
+    "zài guójì shang",
+    "trên trường quốc tế"
    ]
   ],
   "se": [
@@ -1217,10 +1217,10 @@
     "国际公司"
    ],
    [
-    "我们学校有很多国际学生。",
-    "Wǒmen xuéxiào yǒu hěn duō guójì xuésheng.",
-    "Trường chúng tôi có nhiều sinh viên quốc tế.",
-    "国际学生"
+    "这个大学在国际上很有名。",
+    "Zhège dàxué zài guójì shang hěn yǒumíng.",
+    "Trường đại học này nổi tiếng trên thế giới.",
+    "在国际上"
    ]
   ]
  },

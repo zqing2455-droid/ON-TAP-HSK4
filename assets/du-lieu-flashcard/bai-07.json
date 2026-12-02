@@ -154,9 +154,9 @@
     "liên hệ kịp thời"
    ],
    [
-    "及时解决",
-    "jíshí jiějué",
-    "giải quyết kịp thời"
+    "来得很及时",
+    "lái de hěn jíshí",
+    "đến rất đúng lúc"
    ]
   ],
   "se": [
@@ -329,9 +329,9 @@
     "suy nghĩ thật sự"
    ],
    [
-    "真正的朋友",
-    "zhēnzhèng de péngyou",
-    "bạn thật sự"
+    "真正了解",
+    "zhēnzhèng liǎojiě",
+    "thật sự hiểu"
    ]
   ],
   "se": [
@@ -342,10 +342,10 @@
     "真正的想法"
    ],
    [
-    "真正的朋友会在你有困难的时候帮你。",
-    "Zhēnzhèng de péngyou huì zài nǐ yǒu kùnnan de shíhou bāng nǐ.",
-    "Bạn thật sự sẽ giúp bạn lúc bạn gặp khó khăn.",
-    "真正的朋友"
+    "来中国以后，我才真正了解了中国人的生活。",
+    "Lái Zhōngguó yǐhòu, wǒ cái zhēnzhèng liǎojiě le Zhōngguó rén de shēnghuó.",
+    "Sang Trung Quốc rồi tôi mới thật sự hiểu cuộc sống của người Trung Quốc.",
+    "真正了解"
    ]
   ]
  },
@@ -744,9 +744,9 @@
   "tip": "困 (木 cây bị nhốt trong 囗) + 难 (khó): cây bị vây không lớn được, tức khó khăn. Hán Việt KHỐN NAN nhưng nghĩa chỉ là “khó khăn”.",
   "ph": [
    [
-    "有什么困难",
-    "yǒu shénme kùnnan",
-    "có khó khăn gì"
+    "很困难",
+    "hěn kùnnan",
+    "rất khó khăn"
    ],
    [
     "遇到困难",

@@ -224,9 +224,9 @@
     "dịch giúp bạn"
    ],
    [
-    "翻译成中文",
-    "fānyì chéng Zhōngwén",
-    "dịch sang tiếng Trung"
+    "当翻译",
+    "dāng fānyì",
+    "làm phiên dịch"
    ]
   ],
   "se": [
@@ -237,10 +237,10 @@
     "帮你翻译"
    ],
    [
-    "请把这句话翻译成越南语。",
-    "Qǐng bǎ zhè jù huà fānyì chéng Yuènányǔ.",
-    "Hãy dịch câu này sang tiếng Việt.",
-    "翻译成越南语"
+    "我姐姐是一名翻译，常常去中国出差。",
+    "Wǒ jiějie shì yì míng fānyì, chángcháng qù Zhōngguó chūchāi.",
+    "Chị tôi là phiên dịch viên, hay đi công tác Trung Quốc.",
+    "一名翻译"
    ]
   ]
  },
@@ -562,7 +562,7 @@
  {
   "hz": "偶尔",
   "py": "ǒu’ěr",
-  "pos": "phó từ / tính từ",
+  "pos": "phó từ · adv.",
   "vn": "thỉnh thoảng, đôi khi (rất ít)",
   "hv": "NGẪU NHĨ",
   "use": "Dùng khi nói một việc xảy ra RẤT ÍT lần, không thường xuyên: (S) + 偶尔 + (才 / 也 / 会) + V, 一般 / 经常 A，偶尔 B. Ít hơn 有时候; hay đi với 才 để nhấn “ít khi”: 偶尔才去 (✗ 偶尔就去). Đối lập với 经常.",
@@ -609,9 +609,9 @@
     "kết quả xét nghiệm"
    ],
    [
-    "结果出来了",
-    "jiéguǒ chūlái le",
-    "kết quả đã có rồi"
+    "结果下了大雨",
+    "jiéguǒ xià le dàyǔ",
+    "rốt cuộc trời mưa to"
    ]
   ],
   "se": [
@@ -714,9 +714,9 @@
     "thấy đỡ hơn nhiều"
    ],
    [
-    "有感觉",
-    "yǒu gǎnjué",
-    "có cảm giác"
+    "给人的感觉",
+    "gěi rén de gǎnjué",
+    "cảm giác (nó) mang lại cho người ta"
    ]
   ],
   "se": [
@@ -727,10 +727,10 @@
     "感觉好多了"
    ],
    [
-    "我第一次来上海，感觉这里人特别多。",
-    "Wǒ dì yī cì lái Shànghǎi, gǎnjué zhèlǐ rén tèbié duō.",
-    "Lần đầu tôi đến Thượng Hải, cảm thấy ở đây người đông cực kỳ.",
-    "感觉这里人特别多"
+    "上海给我的感觉是人特别多。",
+    "Shànghǎi gěi wǒ de gǎnjué shì rén tèbié duō.",
+    "Thượng Hải cho tôi cảm giác là người rất đông.",
+    "给我的感觉"
    ]
   ]
  },

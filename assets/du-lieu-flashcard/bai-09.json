@@ -14,9 +14,9 @@
     "cảm động quá"
    ],
    [
-    "感动得哭了",
-    "gǎndòng de kū le",
-    "cảm động đến phát khóc"
+    "感动了很多人",
+    "gǎndòng le hěn duō rén",
+    "làm nhiều người cảm động"
    ]
   ],
   "se": [
@@ -27,10 +27,10 @@
     "太感动了"
    ],
    [
-    "上个月我生病了，同事每天给我打电话，让我很感动。",
-    "Shàng gè yuè wǒ shēngbìng le, tóngshì měi tiān gěi wǒ dǎ diànhuà, ràng wǒ hěn gǎndòng.",
-    "Tháng trước tôi bị ốm, đồng nghiệp ngày nào cũng gọi điện cho tôi, làm tôi rất cảm động.",
-    "让我很感动"
+    "上个月我生病了，同事每天给我打电话，他们的关心感动了我。",
+    "Shàng gè yuè wǒ shēngbìng le, tóngshì měi tiān gěi wǒ dǎ diànhuà, tāmen de guānxīn gǎndòng le wǒ.",
+    "Tháng trước tôi ốm, đồng nghiệp ngày nào cũng gọi điện, sự quan tâm của họ làm tôi cảm động.",
+    "感动了我"
    ]
   ]
  },
@@ -495,7 +495,7 @@
   "pos": "tính từ / danh từ",
   "vn": "hạnh phúc",
   "hv": "HẠNH PHÚC",
-  "use": "Dùng khi nói cuộc sống, gia đình, lòng người ĐẦY ĐỦ, vui vẻ lâu dài: 很幸福, 幸福的 + 家庭 / 生活, 祝……幸福. ≠ 幸运 (may mắn một lần).",
+  "use": "Tính từ: cuộc sống, gia đình, lòng người ĐẦY ĐỦ, vui vẻ lâu dài: 很幸福, 幸福的 + 家庭 / 生活, 祝……幸福. Danh từ: niềm hạnh phúc (最大的幸福). ≠ 幸运 (may mắn một lần).",
   "tip": "幸 (may) + 福 (礻 bàn thờ + phúc lộc): may mắn và phúc lộc → hạnh phúc. Hán Việt HẠNH PHÚC giống hệt tiếng Việt.",
   "ph": [
    [
@@ -504,9 +504,9 @@
     "rất hạnh phúc"
    ],
    [
-    "越来越幸福",
-    "yuè lái yuè xìngfú",
-    "ngày càng hạnh phúc"
+    "最大的幸福",
+    "zuì dà de xìngfú",
+    "hạnh phúc lớn nhất"
    ]
   ],
   "se": [
@@ -517,10 +517,10 @@
     "这么幸福"
    ],
    [
-    "祝你们越来越幸福！",
-    "Zhù nǐmen yuè lái yuè xìngfú!",
-    "Chúc hai bạn ngày càng hạnh phúc!",
-    "越来越幸福"
+    "和家人在一起，就是我最大的幸福。",
+    "Hé jiārén zài yìqǐ, jiù shì wǒ zuì dà de xìngfú.",
+    "Được ở bên gia đình là hạnh phúc lớn nhất của tôi.",
+    "最大的幸福"
    ]
   ]
  },
@@ -1094,9 +1094,9 @@
   "tip": "感 (cảm) + 受 (tiếp nhận: tay trao tay nhận): đón nhận vào lòng. Hán Việt CẢM THỤ như “cảm thụ văn học”.",
   "ph": [
    [
-    "有什么感受",
-    "yǒu shénme gǎnshòu",
-    "có cảm nhận gì"
+    "感受到了快乐",
+    "gǎnshòu dào le kuàilè",
+    "cảm nhận được niềm vui"
    ],
    [
     "对方的感受",
@@ -1112,10 +1112,10 @@
     "有什么感受"
    ],
    [
-    "两个人要多关注对方的感受。",
-    "Liǎng gè rén yào duō guānzhù duìfāng de gǎnshòu.",
-    "Hai người phải quan tâm nhiều hơn tới cảm nhận của người kia.",
-    "对方的感受"
+    "第一次上中文课，我感受到了学汉字的快乐，虽然有点儿难。",
+    "Dì yī cì shàng Zhōngwén kè, wǒ gǎnshòu dào le xué hànzì de kuàilè, suīrán yǒudiǎnr nán.",
+    "Buổi học tiếng Trung đầu tiên, tôi cảm nhận được niềm vui học chữ Hán, dù hơi khó.",
+    "感受到了"
    ]
   ]
  },
