@@ -452,15 +452,15 @@
    "v": "Hôm qua tôi dọn phòng và nấu bữa tối."
   },
   {
-   "q": "我＿＿开车上班，今天车坏了。",
+   "q": "在中国，用手机付钱很＿＿。",
    "a": "平常",
    "o": [
-    "由于",
-    "热闹",
+    "毕业",
+    "租",
     "入住"
    ],
-   "p": "Wǒ píngcháng kāichē shàngbān, jīntiān chē huài le.",
-   "v": "Ngày thường tôi lái xe đi làm, hôm nay xe hỏng rồi."
+   "p": "Zài Zhōngguó, yòng shǒujī fùqián hěn píngcháng.",
+   "v": "Ở Trung Quốc, trả tiền bằng điện thoại rất bình thường."
   },
   {
    "q": "我＿＿不回家吃晚饭，都在公司吃。",
@@ -573,15 +573,15 @@
    "v": "Học tiếng Trung phải luyện nói nhiều, đồng thời cũng phải viết chữ Hán nhiều."
   },
   {
-   "q": "我＿＿的房子离公司近，周围很安静，还有一个小花园。",
+   "q": "我的＿＿是在河内开一家自己的咖啡馆。",
    "a": "理想",
    "o": [
-    "查找",
-    "信息",
-    "价格"
+    "种",
+    "工资",
+    "不过"
    ],
-   "p": "Wǒ lǐxiǎng de fángzi lí gōngsī jìn, zhōuwéi hěn ānjìng, hái yǒu yí gè xiǎo huāyuán.",
-   "v": "Căn nhà lý tưởng của tôi gần công ty, xung quanh rất yên tĩnh, còn có một vườn hoa nhỏ."
+   "p": "Wǒ de lǐxiǎng shì zài Hénèi kāi yì jiā zìjǐ de kāfēiguǎn.",
+   "v": "Ước mơ của tôi là mở một quán cà phê của riêng mình ở Hà Nội."
   },
   {
    "q": "＿＿很多人有事，会议下周五再开。",

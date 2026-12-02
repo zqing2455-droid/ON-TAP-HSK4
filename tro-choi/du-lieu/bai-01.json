@@ -62,7 +62,7 @@
   {
    "h": "表现",
    "p": "biǎoxiàn",
-   "v": "thể hiện; biểu hiện (cách học, cách làm việc)",
+   "v": "thể hiện; sự thể hiện (khi học tập, làm việc)",
    "hv": "BIỂU HIỆN",
    "loai": "động từ"
   },
@@ -374,15 +374,15 @@
    "v": "Tôi muốn xin học bổng sang Trung Quốc học thạc sĩ."
   },
   {
-   "q": "经理说我最近＿＿很不错。",
+   "q": "经理说我最近的工作＿＿很不错。",
    "a": "表现",
    "o": [
-    "活动",
-    "食堂",
-    "证件"
+    "研究生",
+    "压力",
+    "知识"
    ],
-   "p": "Jīnglǐ shuō wǒ zuìjìn biǎoxiàn hěn búcuò.",
-   "v": "Giám đốc nói gần đây tôi làm việc rất tốt."
+   "p": "Jīnglǐ shuō wǒ zuìjìn de gōngzuò biǎoxiàn hěn búcuò.",
+   "v": "Giám đốc nói dạo này tôi làm việc rất tốt."
   },
   {
    "q": "兰兰＿＿了三年的奖学金。",
@@ -484,15 +484,15 @@
    "v": "Mai thi rồi, cố lên!"
   },
   {
-   "q": "我学的是中文＿＿，因为我对中国文化感兴趣。",
+   "q": "这个导游很＿＿，我们问她任何问题，她都能回答。",
    "a": "专业",
    "o": [
     "入学",
-    "要是",
-    "成为"
+    "当",
+    "表现"
    ],
-   "p": "Wǒ xué de shì Zhōngwén zhuānyè, yīnwèi wǒ duì Zhōngguó wénhuà gǎn xìngqù.",
-   "v": "Tôi học ngành tiếng Trung, vì tôi thích văn hoá Trung Quốc."
+   "p": "Zhège dǎoyóu hěn zhuānyè, wǒmen wèn tā rènhé wèntí, tā dōu néng huídá.",
+   "v": "Chị hướng dẫn viên này rất chuyên nghiệp, hỏi gì chị ấy cũng trả lời được."
   },
   {
    "q": "你应该多跟中国人＿＿。",

@@ -283,15 +283,15 @@
    "v": "Từ nhà tôi đến sân bay ít nhất phải mất một tiếng."
   },
   {
-   "q": "我＿＿为我妈妈做过一顿越南菜。",
+   "q": "我们公司有＿＿的人负责打扫卫生。",
    "a": "专门",
    "o": [
-    "随意",
-    "聚餐",
-    "重视"
+    "达到",
+    "道",
+    "座位"
    ],
-   "p": "Wǒ zhuānmén wèi wǒ māma zuò guo yí dùn Yuènán cài.",
-   "v": "Tôi đã từng nấu riêng cho mẹ một bữa cơm Việt Nam."
+   "p": "Wǒmen gōngsī yǒu zhuānmén de rén fùzé dǎsǎo wèishēng.",
+   "v": "Công ty tôi có người chuyên lo việc dọn dẹp."
   },
   {
    "q": "我跟他很＿＿，我们是五年的同事了。",
