@@ -1,0 +1,1437 @@
+[
+ {
+  "hz": "堵车",
+  "py": "dǔchē",
+  "pos": "động từ · v.",
+  "vn": "tắc đường, kẹt xe",
+  "hv": "ĐỔ XA",
+  "use": "Dùng khi xe cộ ùn lại không đi được: nêu LÍ DO đến muộn, khuyên ai tránh giờ, tránh đường đó: 路上 / nơi / giờ + (很容易) 堵车, 堵 + thời lượng + 的车, 堵在路上. Động từ li hợp: ✗ 堵车了一个小时 → 堵了一个小时的车. “Tôi bị kẹt xe” → 路上堵车 / 我堵在路上了 (✗ 我被堵车了).",
+  "tip": "堵 (土 đất + 者): đất đắp chặn ngang đường, 车 xe đứng im → kẹt xe. Hán Việt ĐỔ XA.",
+  "ph": [
+   [
+    "路上堵车",
+    "lùshàng dǔchē",
+    "tắc đường trên đường đi"
+   ],
+   [
+    "堵了一个小时的车",
+    "dǔ le yí gè xiǎoshí de chē",
+    "tắc đường mất một tiếng"
+   ]
+  ],
+  "se": [
+   [
+    "对不起，路上堵车，我来晚了。",
+    "Duìbuqǐ, lùshàng dǔchē, wǒ lái wǎn le.",
+    "Xin lỗi, đường tắc, tôi đến muộn.",
+    "路上堵车"
+   ],
+   [
+    "我们这儿下午五点到六点最容易堵车。",
+    "Wǒmen zhèr xiàwǔ wǔ diǎn dào liù diǎn zuì róngyì dǔchē.",
+    "Chỗ chúng tôi từ năm đến sáu giờ chiều là dễ tắc đường nhất.",
+    "最容易堵车"
+   ]
+  ]
+ },
+ {
+  "hz": "乘",
+  "py": "chéng",
+  "pos": "động từ · v.",
+  "vn": "đi (bằng), đáp (tàu, xe, máy bay)",
+  "hv": "THỪA",
+  "use": "Dùng khi VIẾT, hướng dẫn đường, đọc thông báo mà nói đi bằng phương tiện mình NGỒI LÊN cho người khác lái: 乘 + 地铁 / 动车 / 大巴 / 飞机 (+ 去 + nơi), 改乘 + chuyến. Nói hằng ngày hay dùng 坐. Xe đạp, xe máy → 骑 (✗ 乘自行车); tự lái ô tô → 开车.",
+  "tip": "Chữ 乘 thời cổ vẽ một người đứng trên ngọn cây → trèo LÊN trên, rồi thành “đi (xe)”. Hán Việt THỪA.",
+  "ph": [
+   [
+    "改乘下一趟",
+    "gǎi chéng xià yí tàng",
+    "đổi sang đi chuyến sau"
+   ],
+   [
+    "乘地铁",
+    "chéng dìtiě",
+    "đi tàu điện ngầm"
+   ]
+  ],
+  "se": [
+   [
+    "出机场以后，请大家乘大巴去酒店。",
+    "Chū jīchǎng yǐhòu, qǐng dàjiā chéng dàbā qù jiǔdiàn.",
+    "Ra khỏi sân bay, mời mọi người đi xe khách về khách sạn.",
+    "乘大巴去酒店"
+   ],
+   [
+    "我先乘公交车，下车以后再走五分钟。",
+    "Wǒ xiān chéng gōngjiāochē, xiàchē yǐhòu zài zǒu wǔ fēnzhōng.",
+    "Tôi đi xe buýt trước, xuống xe rồi đi bộ thêm năm phút.",
+    "乘公交车"
+   ]
+  ]
+ },
+ {
+  "hz": "难道",
+  "py": "nándào",
+  "pos": "phó từ · adv.",
+  "vn": "chẳng lẽ, lẽ nào",
+  "hv": "NAN ĐẠO",
+  "use": "Dùng khi thấy chuyện LẠ, buột miệng đoán điều mình khó tin; hoặc HỎI VẶN để khẳng định điều ngược lại: 难道 + câu + (吗)？, 难道 + 不 / 没…… + 吗？ (= có, nên). Không dùng để hỏi lấy thông tin (✗ 难道你叫什么？), không đi với 呢. Giọng vặn mạnh — với cấp trên thì hỏi thường.",
+  "tip": "难 (khó) + 道 (nói): khó mà nói thế được — chẳng lẽ lại vậy? Hán Việt NAN ĐẠO.",
+  "ph": [
+   [
+    "难道你忘了吗",
+    "nándào nǐ wàng le ma",
+    "chẳng lẽ bạn quên rồi sao"
+   ],
+   [
+    "难道他不去了",
+    "nándào tā bú qù le",
+    "lẽ nào anh ấy không đi nữa"
+   ]
+  ],
+  "se": [
+   [
+    "今天是你的生日，难道你忘了吗？",
+    "Jīntiān shì nǐ de shēngrì, nándào nǐ wàng le ma?",
+    "Hôm nay là sinh nhật cậu, chẳng lẽ cậu quên rồi sao?",
+    "难道你忘了吗"
+   ],
+   [
+    "我会想：难道他生我的气了？",
+    "Wǒ huì xiǎng: nándào tā shēng wǒ de qì le?",
+    "Tôi sẽ nghĩ: lẽ nào cậu ấy giận mình?",
+    "难道他生我的气了"
+   ]
+  ]
+ },
+ {
+  "hz": "无",
+  "py": "wú",
+  "pos": "động từ · v.",
+  "vn": "không có (văn viết)",
+  "hv": "VÔ",
+  "use": "Dùng khi đọc, viết trên VÉ, biển báo, nhãn hàng, văn bản rằng KHÔNG CÓ thứ gì đó: 无 + N (无座, 无糖, 无人), 无 + N + 的 + N. Văn viết, hay ghép với một chữ. Nói hằng ngày → 没有: ✗ （nói với bạn）我无时间 → 我没有时间. Không thêm 了, 过.",
+  "tip": "Hán–Việt VÔ như “vô danh, vô số” → không có; đã gặp trong 无聊 (Bài 11) · 无论 (Bài 12) · 无法 (Bài 16). Hán Việt VÔ.",
+  "ph": [
+   [
+    "无座票",
+    "wú zuò piào",
+    "vé không có chỗ ngồi (vé đứng)"
+   ],
+   [
+    "无糖饮料",
+    "wú táng yǐnliào",
+    "đồ uống không đường"
+   ]
+  ],
+  "se": [
+   [
+    "房间无人时，请关灯。",
+    "Fángjiān wúrén shí, qǐng guāndēng.",
+    "Khi phòng không có người, xin hãy tắt đèn.",
+    "无人"
+   ],
+   [
+    "要是路不远，我会买无座票。",
+    "Yàoshi lù bù yuǎn, wǒ huì mǎi wúzuòpiào.",
+    "Nếu đường không xa, tôi sẽ mua vé không có chỗ ngồi.",
+    "无座票"
+   ]
+  ]
+ },
+ {
+  "hz": "动车",
+  "py": "dòngchē",
+  "pos": "danh từ · n.",
+  "vn": "tàu cao tốc (loại D)",
+  "hv": "ĐỘNG XA",
+  "use": "Dùng khi nói đi TÀU CHẠY NHANH giữa các thành phố ở Trung Quốc: 坐 / 乘 + 动车, 一列 / 一趟 + 动车, 动车票. Tàu nhanh hơn nữa → 高铁 (HSK3). Lượng từ: 列 (đoàn tàu), 趟 (chuyến).",
+  "tip": "动 (chạy, chuyển động) + 车 (xe): nhiều toa tự có động cơ nên chạy nhanh. Hán Việt ĐỘNG XA.",
+  "ph": [
+   [
+    "坐动车",
+    "zuò dòngchē",
+    "đi tàu cao tốc"
+   ],
+   [
+    "动车票",
+    "dòngchēpiào",
+    "vé tàu cao tốc"
+   ]
+  ],
+  "se": [
+   [
+    "动车车速也挺快啊！",
+    "Dòngchē chēsù yě tǐng kuài a!",
+    "Tàu cao tốc chạy cũng nhanh phết nhỉ!",
+    "动车"
+   ],
+   [
+    "坐动车去上海只要三个小时。",
+    "Zuò dòngchē qù Shànghǎi zhǐyào sān gè xiǎoshí.",
+    "Đi tàu cao tốc tới Thượng Hải chỉ mất ba tiếng.",
+    "坐动车"
+   ]
+  ]
+ },
+ {
+  "hz": "车速",
+  "py": "chēsù",
+  "pos": "danh từ · n.",
+  "vn": "tốc độ xe",
+  "hv": "XA TỐC",
+  "use": "Dùng khi nói xe, tàu chạy NHANH hay CHẬM: 车速 + 快 / 慢, 注意车速. Tả nhanh / chậm, không tả “cao”: 车速很快. Tốc độ nói chung → 速度 (Bài 4).",
+  "tip": "车 (xe) + 速 (tốc độ): tốc độ của xe. Hán Việt XA TỐC.",
+  "ph": [
+   [
+    "车速很快",
+    "chēsù hěn kuài",
+    "xe chạy rất nhanh"
+   ],
+   [
+    "注意车速",
+    "zhùyì chēsù",
+    "chú ý tốc độ xe"
+   ]
+  ],
+  "se": [
+   [
+    "动车车速也挺快啊！",
+    "Dòngchē chēsù yě tǐng kuài a!",
+    "Tàu cao tốc chạy cũng nhanh phết nhỉ!",
+    "车速"
+   ],
+   [
+    "下雨天开车，车速不要太快。",
+    "Xiàyǔ tiān kāichē, chēsù búyào tài kuài.",
+    "Trời mưa lái xe, đừng chạy nhanh quá.",
+    "车速"
+   ]
+  ]
+ },
+ {
+  "hz": "列",
+  "py": "liè",
+  "pos": "lượng từ · m.",
+  "vn": "đoàn (tàu)",
+  "hv": "LIỆT",
+  "use": "Dùng khi ĐẾM những đoàn tàu, dãy dài nối nhau: 一 / 这 / 每 + 列 + 火车 / 动车. Ô tô, xe đạp → 辆 (HSK3). Nhấn “lượt đi” → 趟 (Bài 17).",
+  "tip": "歹 + 刂 (dao): dao chia ra rồi xếp thành hàng → hàng dài, đoàn. Hán Việt LIỆT.",
+  "ph": [
+   [
+    "一列火车",
+    "yí liè huǒchē",
+    "một đoàn tàu"
+   ],
+   [
+    "这列动车",
+    "zhè liè dòngchē",
+    "chuyến tàu cao tốc này"
+   ]
+  ],
+  "se": [
+   [
+    "这列车晚上七点多到杭州。",
+    "Zhè liè chē wǎnshang qī diǎn duō dào Hángzhōu.",
+    "Chuyến tàu này hơn bảy giờ tối tới Hàng Châu.",
+    "列"
+   ],
+   [
+    "一列火车从桥上开过去了。",
+    "Yí liè huǒchē cóng qiáo shang kāi guòqu le.",
+    "Một đoàn tàu chạy qua cầu.",
+    "一列火车"
+   ]
+  ]
+ },
+ {
+  "hz": "晚餐",
+  "py": "wǎncān",
+  "pos": "danh từ · n.",
+  "vn": "bữa tối",
+  "hv": "VÃN XAN",
+  "use": "Dùng khi nói BỮA TỐI, trang trọng hơn 晚饭 (nhà hàng, khách sạn, bài viết): 吃 / 准备 + 晚餐, 一顿晚餐. Nói trong nhà thường dùng 晚饭 (HSK1).",
+  "tip": "晚 (tối) + 餐 (bữa ăn): cùng nhà với 早餐 (Bài 4) · 午餐 (Bài 5). Hán Việt VÃN XAN.",
+  "ph": [
+   [
+    "吃晚餐",
+    "chī wǎncān",
+    "ăn bữa tối"
+   ],
+   [
+    "准备晚餐",
+    "zhǔnbèi wǎncān",
+    "chuẩn bị bữa tối"
+   ]
+  ],
+  "se": [
+   [
+    "咱们在车上吃晚餐吧。",
+    "Zánmen zài chēshàng chī wǎncān ba.",
+    "Bọn mình ăn tối trên tàu đi.",
+    "吃晚餐"
+   ],
+   [
+    "今天的晚餐是爸爸做的。",
+    "Jīntiān de wǎncān shì bàba zuò de.",
+    "Bữa tối hôm nay là bố nấu.",
+    "今天的晚餐"
+   ]
+  ]
+ },
+ {
+  "hz": "夜",
+  "py": "yè",
+  "pos": "danh từ / lượng từ",
+  "vn": "đêm",
+  "hv": "DẠ",
+  "use": "Dùng khi nói khoảng ĐÊM KHUYA; hoặc đếm số đêm: 夜里 + câu, 半夜 (danh từ), 一夜 + 没睡 (lượng từ: cả một đêm). 词语表 cuối sách đánh *. 晚上 = buổi tối, 夜里 = đêm khuya. Đêm ở khách sạn → 住一晚.",
+  "tip": "Chữ 夜 có 夕 (chiều tối) bên trong → ĐÊM; đã gặp trong 熬夜 (Bài 8). Hán Việt DẠ.",
+  "ph": [
+   [
+    "夜里",
+    "yèli",
+    "ban đêm"
+   ],
+   [
+    "一夜没睡",
+    "yí yè méi shuì",
+    "cả đêm không ngủ"
+   ]
+  ],
+  "se": [
+   [
+    "夜里的西湖更美。",
+    "Yèli de Xī Hú gèng měi.",
+    "Tây Hồ về đêm càng đẹp.",
+    "夜里"
+   ],
+   [
+    "昨天我一夜没睡，今天特别累。",
+    "Zuótiān wǒ yí yè méi shuì, jīntiān tèbié lèi.",
+    "Hôm qua mình thức trắng cả đêm, hôm nay mệt lắm.",
+    "一夜没睡"
+   ]
+  ]
+ },
+ {
+  "hz": "大巴",
+  "py": "dàbā",
+  "pos": "danh từ · n.",
+  "vn": "xe khách, xe buýt cỡ lớn",
+  "hv": "ĐẠI BA",
+  "use": "Dùng khi nói XE LỚN chở khách đi tỉnh, đi du lịch, đưa đón sân bay: 坐 / 乘 + 大巴, 一辆大巴, 旅游大巴. Xe buýt chạy tuyến trong phố → 公交车 (HSK2).",
+  "tip": "大 (to) + 巴 (mượn âm “bus”): xe buýt to. Hán Việt ĐẠI BA.",
+  "ph": [
+   [
+    "坐大巴",
+    "zuò dàbā",
+    "đi xe khách"
+   ],
+   [
+    "旅游大巴",
+    "lǚyóu dàbā",
+    "xe du lịch"
+   ]
+  ],
+  "se": [
+   [
+    "后天我们坐大巴去苏州，看苏州园林。",
+    "Hòutiān wǒmen zuò dàbā qù Sūzhōu, kàn Sūzhōu yuánlín.",
+    "Ngày kia bọn mình đi xe khách sang Tô Châu, ngắm vườn cổ Tô Châu.",
+    "坐大巴"
+   ],
+   [
+    "从机场到市区有大巴，很方便。",
+    "Cóng jīchǎng dào shìqū yǒu dàbā, hěn fāngbiàn.",
+    "Từ sân bay vào trung tâm có xe khách, rất tiện.",
+    "大巴"
+   ]
+  ]
+ },
+ {
+  "hz": "登机",
+  "py": "dēngjī",
+  "pos": "động từ · v.",
+  "vn": "lên máy bay",
+  "hv": "ĐĂNG CƠ",
+  "use": "Dùng khi ở sân bay nói về BƯỚC lên máy bay theo quy trình: mấy giờ, cửa nào, đã bắt đầu chưa: 开始 / 准备 + 登机, giờ + 登机, 登机 + 牌 / 口. Không mang tân ngữ: ✗ 登机飞机 → 登机 / 上飞机. “Đi máy bay tới…” → 坐飞机去…… (✗ 我登机去北京).",
+  "tip": "登 (phần trên là hai bàn chân, dưới 豆 như cái bệ: hai chân bước lên bệ) + 机 (máy bay). Hán Việt ĐĂNG CƠ.",
+  "ph": [
+   [
+    "等着登机",
+    "děngzhe dēngjī",
+    "đang chờ lên máy bay"
+   ],
+   [
+    "开始登机",
+    "kāishǐ dēngjī",
+    "bắt đầu lên máy bay"
+   ]
+  ],
+  "se": [
+   [
+    "还没呢，十分钟以后才开始登机。",
+    "Hái méi ne, shí fēn zhōng yǐhòu cái kāishǐ dēngjī.",
+    "Chưa đâu, mười phút nữa mới bắt đầu lên máy bay.",
+    "开始登机"
+   ],
+   [
+    "登机以前，我一般喝杯咖啡，看看手机。",
+    "Dēngjī yǐqián, wǒ yìbān hē bēi kāfēi, kànkan shǒujī.",
+    "Trước khi lên máy bay, tôi thường uống cốc cà phê, xem điện thoại.",
+    "登机以前"
+   ]
+  ]
+ },
+ {
+  "hz": "航班",
+  "py": "hángbān",
+  "pos": "danh từ · n.",
+  "vn": "chuyến bay (theo lịch)",
+  "hv": "HÀNG BAN",
+  "use": "Dùng khi nói MỘT CHUYẾN BAY theo lịch: hỏi giờ, đổi chuyến, chuyến bị hoãn, bị huỷ: 这个 / 一个 + 航班, 去 + nơi + 的航班, 航班 + 推迟 / 取消 + 了, 改 + 航班. 航班 là chuyến bay trong lịch, 飞机 là chiếc máy bay: ✗ 我坐航班去北京 → 我坐飞机去北京.",
+  "tip": "航 (舟 thuyền + 亢): thuyền đi trên nước, nay bay trên trời; 班 như 上班 → chuyến theo ca, theo giờ. Hán Việt HÀNG BAN.",
+  "ph": [
+   [
+    "去西安的航班",
+    "qù Xī'ān de hángbān",
+    "chuyến bay đi Tây An"
+   ],
+   [
+    "航班取消了",
+    "hángbān qǔxiāo le",
+    "chuyến bay bị huỷ"
+   ]
+  ],
+  "se": [
+   [
+    "我的航班推迟了两个小时，你晚点儿来吧。",
+    "Wǒ de hángbān tuīchí le liǎng gè xiǎoshí, nǐ wǎn diǎnr lái ba.",
+    "Chuyến bay của mình lùi hai tiếng, cậu đến muộn một chút nhé.",
+    "我的航班"
+   ],
+   [
+    "我喜欢早上的航班，这样到了以后还能玩儿一天。",
+    "Wǒ xǐhuan zǎoshang de hángbān, zhèyàng dào le yǐhòu hái néng wánr yì tiān.",
+    "Tôi thích chuyến bay buổi sáng, như vậy đến nơi còn chơi được một ngày.",
+    "早上的航班"
+   ]
+  ]
+ },
+ {
+  "hz": "旅客",
+  "py": "lǚkè",
+  "pos": "danh từ · n.",
+  "vn": "hành khách, khách đi đường",
+  "hv": "LỮ KHÁCH",
+  "use": "Dùng khi nhà ga, sân bay, khách sạn gọi hoặc nhắc tới NGƯỜI ĐANG ĐI ĐƯỜNG — hay nghe trên loa: 各位 / 这位 + 旅客, 去 + nơi + 的旅客, 为旅客 + 提供……. Ba loại khách: 旅客 (ga, sân bay, khách sạn) ↔ 乘客 (người đang đi một chuyến xe, taxi, Bài 4) ↔ 游客 (khách tham quan).",
+  "tip": "旅 (đi xa, như 旅行) + 客 (khách): khách đang đi xa. Hán Việt LỮ KHÁCH.",
+  "ph": [
+   [
+    "去西安的旅客",
+    "qù Xī'ān de lǚkè",
+    "hành khách đi Tây An"
+   ],
+   [
+    "各位旅客",
+    "gèwèi lǚkè",
+    "kính thưa quý hành khách"
+   ]
+  ],
+  "se": [
+   [
+    "这位旅客，您的包忘拿了。",
+    "Zhè wèi lǚkè, nín de bāo wàng ná le.",
+    "Anh ơi, anh quên lấy túi rồi.",
+    "这位旅客"
+   ],
+   [
+    "我觉得火车站应该给旅客提供免费的热水。",
+    "Wǒ juéde huǒchēzhàn yīnggāi gěi lǚkè tígōng miǎnfèi de rèshuǐ.",
+    "Tôi thấy nhà ga nên cung cấp nước nóng miễn phí cho hành khách.",
+    "给旅客"
+   ]
+  ]
+ },
+ {
+  "hz": "靠",
+  "py": "kào",
+  "pos": "động từ · v.",
+  "vn": "sát, kề bên; dựa, tựa vào",
+  "hv": "KHÁO",
+  "use": "Dùng khi nói chỗ SÁT NGAY một vật (cửa sổ, lối đi, biển); khi TỰA người; hoặc DỰA VÀO ai, điều gì để làm được việc: 靠 + 窗户 / 门 / 路, 靠着 + N + V, 靠 + 自己 / N + V. 靠 đã là động từ, không thêm 在 phía trước: ✗ 我的座位在靠窗户 → 我的座位靠窗户. Gần mà không sát → 离……近.",
+  "tip": "告 ở trên, 非 ở dưới như hai cánh tựa lưng vào nhau → DỰA, sát bên. Hán Việt KHÁO.",
+  "ph": [
+   [
+    "靠窗户",
+    "kào chuānghu",
+    "sát cửa sổ"
+   ],
+   [
+    "靠自己",
+    "kào zìjǐ",
+    "dựa vào bản thân"
+   ]
+  ],
+  "se": [
+   [
+    "请给我一个靠窗户的座位。",
+    "Qǐng gěi wǒ yí gè kào chuānghu de zuòwèi.",
+    "Cho tôi một chỗ ngồi sát cửa sổ.",
+    "靠窗户"
+   ],
+   [
+    "我靠自己的努力考过了HSK三级。",
+    "Wǒ kào zìjǐ de nǔlì kǎoguò le HSK sānjí.",
+    "Tôi dựa vào nỗ lực của chính mình mà thi đỗ HSK cấp 3.",
+    "靠自己的努力"
+   ]
+  ]
+ },
+ {
+  "hz": "转机",
+  "py": "zhuǎnjī",
+  "pos": "động từ · v.",
+  "vn": "nối chuyến, đổi máy bay",
+  "hv": "CHUYỂN CƠ",
+  "use": "Dùng khi không bay thẳng mà phải ĐỔI MÁY BAY ở một nơi giữa đường: 在 + nơi + 转机, 转 + 一次 + 机, 不用 / 需要 + 转机. Nơi đứng TRƯỚC, có 在: ✗ 转机西安 → 在西安转机. Đổi tàu, xe → 换乘 (HSK4). Đọc zhuǎn, không đọc zhuàn.",
+  "tip": "转 (chuyển sang) + 机 (máy bay): chuyển sang máy bay khác. Hán Việt CHUYỂN CƠ.",
+  "ph": [
+   [
+    "在西安转机",
+    "zài Xī'ān zhuǎnjī",
+    "nối chuyến ở Tây An"
+   ],
+   [
+    "转一次机",
+    "zhuǎn yí cì jī",
+    "đổi máy bay một lần"
+   ]
+  ],
+  "se": [
+   [
+    "我要在上海转机，得等四个小时。",
+    "Wǒ yào zài Shànghǎi zhuǎnjī, děi děng sì gè xiǎoshí.",
+    "Tôi phải nối chuyến ở Thượng Hải, phải đợi bốn tiếng.",
+    "在上海转机"
+   ],
+   [
+    "我不会，我觉得转机太累了。",
+    "Wǒ bú huì, wǒ juéde zhuǎnjī tài lèi le.",
+    "Tôi thì không, tôi thấy nối chuyến mệt quá.",
+    "转机太累了"
+   ]
+  ]
+ },
+ {
+  "hz": "安检",
+  "py": "ānjiǎn",
+  "pos": "động từ · v.",
+  "vn": "kiểm tra an ninh",
+  "hv": "AN KIỂM",
+  "use": "Dùng khi qua CỬA SOI ĐỒ ở sân bay, nhà ga, ga tàu điện: 先 / 要 + 安检, 安检完, 过安检. Khẩu ngữ hay nói 过安检 (đi qua cửa an ninh). Không mang tân ngữ: kiểm tra hành lí → 检查行李.",
+  "tip": "Rút gọn của 安全检查: 安 (an toàn) + 检 (kiểm). Hán Việt AN KIỂM.",
+  "ph": [
+   [
+    "过安检",
+    "guò ānjiǎn",
+    "qua cửa kiểm tra an ninh"
+   ],
+   [
+    "安检完",
+    "ānjiǎn wán",
+    "kiểm tra an ninh xong"
+   ]
+  ],
+  "se": [
+   [
+    "安检完就等着登机了。",
+    "Ānjiǎn wán jiù děngzhe dēngjī le.",
+    "Kiểm tra an ninh xong là chờ lên máy bay thôi.",
+    "安检完"
+   ],
+   [
+    "在中国，坐地铁以前也要安检。",
+    "Zài Zhōngguó, zuò dìtiě yǐqián yě yào ānjiǎn.",
+    "Ở Trung Quốc, trước khi đi tàu điện cũng phải kiểm tra an ninh.",
+    "安检"
+   ]
+  ]
+ },
+ {
+  "hz": "小说",
+  "py": "xiǎoshuō",
+  "pos": "danh từ · n.",
+  "vn": "tiểu thuyết, truyện",
+  "hv": "TIỂU THUYẾT",
+  "use": "Dùng khi nói TRUYỆN viết thành sách, có nhân vật, cốt truyện: 看 / 读 / 写 + 小说, 一本 / 一部 + 小说. Truyện ngắn cũng gọi 小说. Câu chuyện để kể → 故事 (HSK3).",
+  "tip": "小 (nhỏ) + 说 (kể): những chuyện được kể ra → tiểu thuyết. Hán Việt TIỂU THUYẾT.",
+  "ph": [
+   [
+    "读小说",
+    "dú xiǎoshuō",
+    "đọc tiểu thuyết"
+   ],
+   [
+    "一本小说",
+    "yì běn xiǎoshuō",
+    "một cuốn tiểu thuyết"
+   ]
+  ],
+  "se": [
+   [
+    "我在读老舍的小说。",
+    "Wǒ zài dú Lǎo Shě de xiǎoshuō.",
+    "Tớ đang đọc tiểu thuyết của Lão Xá.",
+    "小说"
+   ],
+   [
+    "这本小说我一个晚上就看完了。",
+    "Zhè běn xiǎoshuō wǒ yí gè wǎnshang jiù kàn wán le.",
+    "Cuốn tiểu thuyết này tớ đọc một tối là xong.",
+    "小说"
+   ]
+  ]
+ },
+ {
+  "hz": "值机",
+  "py": "zhíjī",
+  "pos": "động từ · v.",
+  "vn": "làm thủ tục bay (check-in)",
+  "hv": "TRỊ CƠ",
+  "use": "Dùng khi LÀM THỦ TỤC lấy thẻ lên máy bay, ở quầy hoặc trên mạng: 在网上 + 值机, 办 + 值机, 值机员. ◇ Ngoài đề cương (词语表 đánh *). 值 ở đây không phải “đáng” (Bài 12). Nhận phòng khách sạn → 入住 (Bài 2).",
+  "tip": "值 (trực, như trực ca) + 机 (máy bay): chỗ có người trực lo việc lên máy bay. Hán Việt TRỊ CƠ.",
+  "ph": [
+   [
+    "网上值机",
+    "wǎngshàng zhíjī",
+    "check-in trên mạng"
+   ],
+   [
+    "值机员",
+    "zhíjīyuán",
+    "nhân viên làm thủ tục bay"
+   ]
+  ],
+  "se": [
+   [
+    "航班的值机员在叫大家登机呢。",
+    "Hángbān de zhíjīyuán zài jiào dàjiā dēngjī ne.",
+    "Nhân viên của chuyến bay đang gọi mọi người lên máy bay kìa.",
+    "值机员"
+   ],
+   [
+    "我已经在网上值机了，不用再排队。",
+    "Wǒ yǐjīng zài wǎngshàng zhíjī le, búyòng zài páiduì.",
+    "Mình check-in trên mạng rồi, không phải xếp hàng nữa.",
+    "网上值机"
+   ]
+  ]
+ },
+ {
+  "hz": "牌",
+  "py": "pái",
+  "pos": "danh từ · n.",
+  "vn": "thẻ, biển, bảng",
+  "hv": "BÀI",
+  "use": "Dùng khi nói tấm THẺ, tấm BIỂN có ghi chữ, số: 登机牌, 车牌, 门牌 (hay ghép sau danh từ). Đứng một mình thường nói 牌子 (Bài 14: biển; nhãn hiệu). 打牌 = chơi bài.",
+  "tip": "片 (mảnh, tấm) + 卑: một tấm mỏng ghi chữ → thẻ, biển. Hán Việt BÀI.",
+  "ph": [
+   [
+    "登机牌",
+    "dēngjīpái",
+    "thẻ lên máy bay"
+   ],
+   [
+    "车牌",
+    "chēpái",
+    "biển số xe"
+   ]
+  ],
+  "se": [
+   [
+    "请拿好登机牌按顺序排队。",
+    "Qǐng ná hǎo dēngjīpái àn shùnxù páiduì.",
+    "Xin cầm sẵn thẻ lên máy bay và xếp hàng theo thứ tự.",
+    "登机牌"
+   ],
+   [
+    "那辆车的车牌号是多少？",
+    "Nà liàng chē de chēpái hào shì duōshǎo?",
+    "Biển số chiếc xe kia là bao nhiêu?",
+    "车牌"
+   ]
+  ]
+ },
+ {
+  "hz": "窗户",
+  "py": "chuānghu",
+  "pos": "danh từ · n.",
+  "vn": "cửa sổ",
+  "hv": "SONG HỘ",
+  "use": "Dùng khi nói CỬA SỔ của nhà, phòng, xe, máy bay: 打开 / 关上 + 窗户, 把窗户 + 打开 / 关上, 靠窗户. 户 đọc nhẹ. Cửa ra vào → 门.",
+  "tip": "窗 (穴 lỗ trống + 囱): lỗ trống trên tường + 户 (cánh cửa). Hán Việt SONG HỘ.",
+  "ph": [
+   [
+    "打开窗户",
+    "dǎkāi chuānghu",
+    "mở cửa sổ"
+   ],
+   [
+    "关上窗户",
+    "guānshàng chuānghu",
+    "đóng cửa sổ"
+   ]
+  ],
+  "se": [
+   [
+    "终于上来了，我的座位靠窗户。",
+    "Zhōngyú shànglái le, wǒ de zuòwèi kào chuānghu.",
+    "Cuối cùng cũng lên được, chỗ của mình sát cửa sổ.",
+    "靠窗户"
+   ],
+   [
+    "房间里太热了，把窗户打开吧。",
+    "Fángjiān lǐ tài rè le, bǎ chuānghu dǎkāi ba.",
+    "Trong phòng nóng quá, mở cửa sổ ra đi.",
+    "窗户"
+   ]
+  ]
+ },
+ {
+  "hz": "所有",
+  "py": "suǒyǒu",
+  "pos": "tính từ · adj.",
+  "vn": "tất cả, mọi",
+  "hv": "SỞ HỮU",
+  "use": "Dùng khi gom HẾT người, vật trong một phạm vi, không chừa cái nào — đứng trước danh từ: 所有 + (的) + N + 都 + V, 把所有的 + N + V. Bẫy Hán–Việt: không phải “sở hữu” (của riêng). Chỉ đứng TRƯỚC danh từ: ✗ 我们所有都去 → 我们所有人都去. 全部 (Bài 19) thì đứng trước động từ được.",
+  "tip": "所 (những cái mà) + 有 (có): có bao nhiêu gom hết bấy nhiêu → tất cả. Hán Việt SỞ HỮU.",
+  "ph": [
+   [
+    "所有人",
+    "suǒyǒu rén",
+    "tất cả mọi người"
+   ],
+   [
+    "所有的票",
+    "suǒyǒu de piào",
+    "tất cả vé"
+   ]
+  ],
+  "se": [
+   [
+    "所有人都到了，可以出发了。",
+    "Suǒyǒu rén dōu dào le, kěyǐ chūfā le.",
+    "Mọi người đến đủ cả rồi, xuất phát được rồi.",
+    "所有人"
+   ],
+   [
+    "我会把所有的时间都用来睡觉。",
+    "Wǒ huì bǎ suǒyǒu de shíjiān dōu yònglái shuìjiào.",
+    "Tôi sẽ dành tất cả thời gian để ngủ.",
+    "所有的时间"
+   ]
+  ]
+ },
+ {
+  "hz": "意见",
+  "py": "yìjiàn",
+  "pos": "danh từ · n.",
+  "vn": "ý kiến; ý không hài lòng",
+  "hv": "Ý KIẾN",
+  "use": "Dùng khi HỎI / GÓP ý kiến về một việc; và rất hay gặp: khi nói ai KHÔNG HÀI LÒNG (对……有意见): 对 + người / việc + 有 / 没 + 意见, 提 + 意见, 听听 + 大家的 + 意见. Bẫy: 我有意见 thường bị hiểu là “tôi không đồng ý, không vừa lòng”. Muốn phát biểu → 我想说一下我的看法.",
+  "tip": "意 (ý trong lòng) + 见 (thấy): điều lòng mình thấy → ý kiến. Hán Việt Ý KIẾN.",
+  "ph": [
+   [
+    "对计划没意见",
+    "duì jìhuà méi yìjiàn",
+    "không có ý kiến gì về kế hoạch"
+   ],
+   [
+    "提意见",
+    "tí yìjiàn",
+    "góp ý"
+   ]
+  ],
+  "se": [
+   [
+    "星期六去爬山吧，我没意见。",
+    "Xīngqī liù qù páshān ba, wǒ méi yìjiàn.",
+    "Thứ Bảy đi leo núi nhé, tôi không có ý kiến gì.",
+    "没意见"
+   ],
+   [
+    "有，我对楼上的邻居有点儿意见，他们晚上声音太大了。",
+    "Yǒu, wǒ duì lóushàng de línjū yǒu diǎnr yìjiàn, tāmen wǎnshang shēngyīn tài dà le.",
+    "Có, tôi hơi bực hàng xóm tầng trên, buổi tối họ ồn quá.",
+    "有点儿意见"
+   ]
+  ]
+ },
+ {
+  "hz": "百分之",
+  "py": "bǎi fēn zhī",
+  "pos": "cụm cố định",
+  "vn": "… phần trăm",
+  "hv": "BÁCH PHÂN CHI",
+  "use": "Dùng khi ĐỌC số phần trăm, nói tỉ lệ; khi so rẻ hơn, nhiều hơn bao nhiêu phần trăm: 百分之 + số, 百分之…… + 的 + N, A 比 B + Adj + (了) + 百分之……. Ngược tiếng Việt: 百分之 đứng TRƯỚC số: ✗ 四十百分之 → 百分之四十. 100% thường đọc 百分之百.",
+  "tip": "百 (một trăm) + 分 (phần) + 之 (của): “trong trăm phần, lấy …”. Hán Việt BÁCH PHÂN CHI.",
+  "ph": [
+   [
+    "百分之四十",
+    "bǎi fēn zhī sìshí",
+    "bốn mươi phần trăm"
+   ],
+   [
+    "百分之百",
+    "bǎi fēn zhī bǎi",
+    "một trăm phần trăm"
+   ]
+  ],
+  "se": [
+   [
+    "网上买比商场便宜百分之二十。",
+    "Wǎngshàng mǎi bǐ shāngchǎng piányi bǎi fēn zhī èrshí.",
+    "Mua trên mạng rẻ hơn ở trung tâm thương mại hai mươi phần trăm.",
+    "百分之二十"
+   ],
+   [
+    "我手机里百分之六十的照片都是旅行时拍的。",
+    "Wǒ shǒujī lǐ bǎi fēn zhī liùshí de zhàopiān dōu shì lǚxíng shí pāi de.",
+    "Sáu mươi phần trăm ảnh trong điện thoại tôi là chụp lúc đi du lịch.",
+    "百分之六十"
+   ]
+  ]
+ },
+ {
+  "hz": "节省",
+  "py": "jiéshěng",
+  "pos": "động từ · v.",
+  "vn": "tiết kiệm, bớt được",
+  "hv": "TIẾT TỈNH",
+  "use": "Dùng khi nhờ cách làm khéo mà BỚT ĐƯỢC tiền, thời gian, sức lực và giữ lại phần đó: 节省 + 时间 / 钱, 节省 + 了 + số lượng, 节省下来的 + 钱 / 时间. 节省 nhấn phần bớt được (节省下来的钱); 节约 (Bài 10) hay nói ý thức không phí phạm (节约用水). Gửi tiết kiệm ngân hàng → 存钱.",
+  "tip": "节 (chừng mực) + 省 (少 ít + 目 mắt: nhìn kĩ để dùng ít đi) → tiết kiệm. Hán Việt TIẾT TỈNH.",
+  "ph": [
+   [
+    "节省时间",
+    "jiéshěng shíjiān",
+    "tiết kiệm thời gian"
+   ],
+   [
+    "节省下来的钱",
+    "jiéshěng xiàlái de qián",
+    "số tiền tiết kiệm được"
+   ]
+  ],
+  "se": [
+   [
+    "自己带饭，每个月能节省三百块钱。",
+    "Zìjǐ dàifàn, měi gè yuè néng jiéshěng sānbǎi kuài qián.",
+    "Tự mang cơm đi, mỗi tháng tiết kiệm được ba trăm tệ.",
+    "节省三百块钱"
+   ],
+   [
+    "我不住贵的酒店，这样能节省不少钱。",
+    "Wǒ bú zhù guì de jiǔdiàn, zhèyàng néng jiéshěng bùshǎo qián.",
+    "Tôi không ở khách sạn đắt, như vậy tiết kiệm được kha khá tiền.",
+    "节省不少钱"
+   ]
+  ]
+ },
+ {
+  "hz": "当",
+  "py": "dàng",
+  "pos": "động từ · v.",
+  "vn": "coi như, xem là",
+  "hv": "ĐÁNG",
+  "use": "Dùng khi COI một thứ NHƯ thứ khác, dù thật ra không phải: coi như quà, như người nhà, như chưa xảy ra: 就当 + (是) + N / câu, 把 + A + 当 (作) + B. HAI ÂM: dàng (coi như) ↔ dāng (làm nghề; khi): 她当(dāng)导游 · 把他当(dàng)家人.",
+  "tip": "Hán–Việt ĐÁNG, gần “tương đương”: đặt hai thứ ngang nhau rồi COI NHƯ một. Hán Việt ĐÁNG.",
+  "ph": [
+   [
+    "就当是红包",
+    "jiù dàng shì hóngbāo",
+    "cứ coi như là lì xì"
+   ],
+   [
+    "把他当家人",
+    "bǎ tā dàng jiārén",
+    "coi anh ấy như người nhà"
+   ]
+  ],
+  "se": [
+   [
+    "没关系，就当什么都没发生吧。",
+    "Méiguānxì, jiù dàng shénme dōu méi fāshēng ba.",
+    "Không sao, cứ coi như chưa có chuyện gì xảy ra.",
+    "就当什么都没发生"
+   ],
+   [
+    "我把我姐姐当最好的朋友，因为我什么话都可以跟她说。",
+    "Wǒ bǎ wǒ jiějie dàng zuì hǎo de péngyou, yīnwèi wǒ shénme huà dōu kěyǐ gēn tā shuō.",
+    "Tôi coi chị gái như người bạn thân nhất, vì chuyện gì tôi cũng nói được với chị.",
+    "把我姐姐当最好的朋友"
+   ]
+  ]
+ },
+ {
+  "hz": "从中",
+  "py": "cóngzhōng",
+  "pos": "phó từ · adv.",
+  "vn": "từ đó, qua đó",
+  "hv": "TÙNG TRUNG",
+  "use": "Dùng khi nói RÚT RA được gì từ việc vừa nêu ở vế trước: ……，从中 + 了解 / 学到 / 得到……. Đứng TRƯỚC động từ, phải có điều nêu trước. Có danh từ ở giữa → 从……中 (从书中).",
+  "tip": "从 (từ) + 中 (trong): từ trong chuyện đó. Hán Việt TÙNG TRUNG.",
+  "ph": [
+   [
+    "从中了解",
+    "cóngzhōng liǎojiě",
+    "qua đó hiểu được"
+   ],
+   [
+    "从中学到",
+    "cóngzhōng xuédào",
+    "từ đó học được"
+   ]
+  ],
+  "se": [
+   [
+    "白家月、安妮和陈天中常外出旅行，从中了解中国。",
+    "Bái Jiāyuè, Ānnī hé Chén Tiānzhōng cháng wàichū lǚxíng, cóngzhōng liǎojiě Zhōngguó.",
+    "Gia Nguyệt, Annie và Thiên Trung hay đi du lịch đây đó, qua đó hiểu thêm về Trung Quốc.",
+    "从中了解"
+   ],
+   [
+    "我听了他的经历，从中学到了很多。",
+    "Wǒ tīng le tā de jīnglì, cóngzhōng xuédào le hěn duō.",
+    "Nghe chuyện anh ấy trải qua, mình học được rất nhiều.",
+    "从中学到"
+   ]
+  ]
+ },
+ {
+  "hz": "总结",
+  "py": "zǒngjié",
+  "pos": "động từ · v.",
+  "vn": "tổng kết, đúc rút",
+  "hv": "TỔNG KẾT",
+  "use": "Dùng khi nhìn lại việc đã làm rồi RÚT RA mấy điểm: 总结 + 经验 / 问题, 总结出 + số + 点, 总结一下. Cũng làm danh từ: 写总结 (viết bản tổng kết).",
+  "tip": "总 (gom lại) + 结 (thắt nút): gom lại rồi thắt thành nút → tổng kết. Hán Việt TỔNG KẾT.",
+  "ph": [
+   [
+    "总结经验",
+    "zǒngjié jīngyàn",
+    "đúc rút kinh nghiệm"
+   ],
+   [
+    "总结一下",
+    "zǒngjié yíxià",
+    "tổng kết lại một chút"
+   ]
+  ],
+  "se": [
+   [
+    "他们还总结出几点旅行经验。",
+    "Tāmen hái zǒngjié chū jǐ diǎn lǚxíng jīngyàn.",
+    "Họ còn đúc rút được mấy kinh nghiệm du lịch.",
+    "总结出几点"
+   ],
+   [
+    "考试以后，我会总结一下自己的问题。",
+    "Kǎoshì yǐhòu, wǒ huì zǒngjié yíxià zìjǐ de wèntí.",
+    "Sau khi thi, mình sẽ xem lại một lượt các lỗi của mình.",
+    "总结一下"
+   ]
+  ]
+ },
+ {
+  "hz": "道路",
+  "py": "dàolù",
+  "pos": "danh từ · n.",
+  "vn": "đường sá, con đường",
+  "hv": "ĐẠO LỘ",
+  "use": "Dùng khi nói ĐƯỜNG SÁ một cách trang trọng (tin tức, thông báo); hoặc “con đường” nghĩa bóng: 道路 + 交通, 道路 + 很宽 / 不好走, 人生的道路. Nói hằng ngày chỉ dùng 路: 路上堵车 (✗ 道路上堵车 nghe cứng).",
+  "tip": "道 (đường) + 路 (đường): hai chữ cùng nghĩa ghép lại. Hán Việt ĐẠO LỘ.",
+  "ph": [
+   [
+    "道路交通",
+    "dàolù jiāotōng",
+    "đường sá giao thông"
+   ],
+   [
+    "城市道路",
+    "chéngshì dàolù",
+    "đường sá thành phố"
+   ]
+  ],
+  "se": [
+   [
+    "旅行前，要了解目的地天气、道路交通特点等。",
+    "Lǚxíng qián, yào liǎojiě mùdìdì tiānqì, dàolù jiāotōng tèdiǎn děng.",
+    "Trước khi đi cần tìm hiểu thời tiết, đặc điểm đường sá giao thông nơi đến…",
+    "道路交通"
+   ],
+   [
+    "前面的道路正在修，请慢点儿开。",
+    "Qiánmiàn de dàolù zhèngzài xiū, qǐng màn diǎnr kāi.",
+    "Đường phía trước đang sửa, xin lái chậm lại.",
+    "道路"
+   ]
+  ]
+ },
+ {
+  "hz": "特点",
+  "py": "tèdiǎn",
+  "pos": "danh từ · n.",
+  "vn": "đặc điểm",
+  "hv": "ĐẶC ĐIỂM",
+  "use": "Dùng khi nêu NÉT RIÊNG dễ nhận ra của người, vật, nơi chốn: ……的特点是……, 有 + 特点, 最大的特点. Không hẳn là tốt hay xấu: điểm tốt → 优点, điểm xấu → 缺点 (Bài 7).",
+  "tip": "特 (đặc biệt) + 点 (điểm): điểm đặc biệt. Hán Việt ĐẶC ĐIỂM.",
+  "ph": [
+   [
+    "最大的特点",
+    "zuì dà de tèdiǎn",
+    "đặc điểm lớn nhất"
+   ],
+   [
+    "交通特点",
+    "jiāotōng tèdiǎn",
+    "đặc điểm giao thông"
+   ]
+  ],
+  "se": [
+   [
+    "旅行前，要了解目的地天气、道路交通特点等。",
+    "Lǚxíng qián, yào liǎojiě mùdìdì tiānqì, dàolù jiāotōng tèdiǎn děng.",
+    "Trước khi đi cần tìm hiểu thời tiết, đặc điểm đường sá giao thông nơi đến…",
+    "交通特点"
+   ],
+   [
+    "这个城市最大的特点是小吃多。",
+    "Zhège chéngshì zuì dà de tèdiǎn shì xiǎochī duō.",
+    "Đặc điểm lớn nhất của thành phố này là nhiều món ăn vặt.",
+    "最大的特点"
+   ]
+  ]
+ },
+ {
+  "hz": "细",
+  "py": "xì",
+  "pos": "tính từ · adj.",
+  "vn": "kĩ, tỉ mỉ; nhỏ, mảnh",
+  "hv": "TẾ",
+  "use": "Dùng khi khen chuẩn bị, làm việc KĨ từng chút; hoặc tả vật MẢNH, nhỏ (sợi, cây): 准备 / 做事 + 很细, 又细又长. Đã gặp trong 细心 (Bài 7) · 仔细 (Bài 14) · 详细 (Bài 16). Trước động từ thường dùng 仔细: 仔细看.",
+  "tip": "纟 (sợi tơ) + 田: sợi tơ nhỏ xíu → mảnh; làm kĩ từng sợi → tỉ mỉ. Hán Việt TẾ.",
+  "ph": [
+   [
+    "准备得很细",
+    "zhǔnbèi de hěn xì",
+    "chuẩn bị rất kĩ"
+   ],
+   [
+    "做事很细",
+    "zuòshì hěn xì",
+    "làm việc tỉ mỉ"
+   ]
+  ],
+  "se": [
+   [
+    "准备越细，烦恼越少。",
+    "Zhǔnbèi yuè xì, fánnǎo yuè shǎo.",
+    "Chuẩn bị càng kĩ, phiền lòng càng ít.",
+    "细"
+   ],
+   [
+    "她做事很细，从来不出错。",
+    "Tā zuòshì hěn xì, cónglái bù chūcuò.",
+    "Chị ấy làm việc kĩ lắm, chưa bao giờ sai.",
+    "做事很细"
+   ]
+  ]
+ },
+ {
+  "hz": "烦恼",
+  "py": "fánnǎo",
+  "pos": "tính từ · adj.",
+  "vn": "phiền muộn; điều phiền lòng",
+  "hv": "PHIỀN NÃO",
+  "use": "Dùng khi nói chuyện làm mình LO NGHĨ, khó chịu kéo dài: 有 / 没有 + 烦恼, 忘记 + 烦恼, 为……烦恼. Sách ghi là tính từ, nhưng thực tế hay làm danh từ. 烦 = bực ngay lúc đó; 烦恼 = nỗi phiền lâu hơn.",
+  "tip": "烦 (bực, Bài 12) + 恼 (忄 lòng: lòng rối) → phiền não. Hán Việt PHIỀN NÃO.",
+  "ph": [
+   [
+    "没有烦恼",
+    "méiyǒu fánnǎo",
+    "không có phiền muộn"
+   ],
+   [
+    "忘记烦恼",
+    "wàngjì fánnǎo",
+    "quên muộn phiền"
+   ]
+  ],
+  "se": [
+   [
+    "准备越细，烦恼越少。",
+    "Zhǔnbèi yuè xì, fánnǎo yuè shǎo.",
+    "Chuẩn bị càng kĩ, phiền lòng càng ít.",
+    "烦恼"
+   ],
+   [
+    "跟朋友聊聊天儿，就能忘记烦恼。",
+    "Gēn péngyou liáoliao tiānr, jiù néng wàngjì fánnǎo.",
+    "Tán chuyện với bạn bè một lúc là quên hết muộn phiền.",
+    "忘记烦恼"
+   ]
+  ]
+ },
+ {
+  "hz": "红包",
+  "py": "hóngbāo",
+  "pos": "danh từ · n.",
+  "vn": "bao lì xì, phong bao mừng",
+  "hv": "HỒNG BAO",
+  "use": "Dùng khi tặng / nhận TIỀN MỪNG dịp Tết, đám cưới, sinh nhật: 给 / 发 / 收到 + 红包, 一个红包. Chỉ cả phong bao lẫn tiền bên trong; nay còn có 红包 gửi qua điện thoại.",
+  "tip": "红 (đỏ) + 包 (bao): cái bao đỏ. Hán Việt HỒNG BAO.",
+  "ph": [
+   [
+    "发红包",
+    "fā hóngbāo",
+    "phát lì xì"
+   ],
+   [
+    "收到红包",
+    "shōudào hóngbāo",
+    "nhận được lì xì"
+   ]
+  ],
+  "se": [
+   [
+    "节省下来的钱就当是给自己的大“红包”了。",
+    "Jiéshěng xiàlái de qián jiù dàng shì gěi zìjǐ de dà “hóngbāo” le.",
+    "Tiền tiết kiệm được thì coi như “lì xì” lớn cho chính mình.",
+    "红包"
+   ],
+   [
+    "过年的时候，奶奶给了我一个红包。",
+    "Guònián de shíhou, nǎinai gěi le wǒ yí gè hóngbāo.",
+    "Tết, bà cho mình một bao lì xì.",
+    "一个红包"
+   ]
+  ]
+ },
+ {
+  "hz": "要是",
+  "py": "yàoshi",
+  "pos": "liên từ · conj.",
+  "vn": "nếu",
+  "hv": "YẾU THỊ",
+  "use": "Dùng khi TRÒ CHUYỆN mà nêu một giả thiết rồi nói cách làm, kết quả hoặc hậu quả: 要是……(的话)，S + 就……, 要是……，(就)……，否则……. 就 đứng SAU chủ ngữ vế hai: ✗ 要是下雨，就我不去 → 要是下雨，我就不去. 是 đọc nhẹ. Văn viết → 如果. (Từ đã gặp ở Bài 1.)",
+  "tip": "要 + 是: “giả mà là…” → nếu. Hán Việt YẾU THỊ.",
+  "ph": [
+   [
+    "要是有时间",
+    "yàoshi yǒu shíjiān",
+    "nếu có thời gian"
+   ],
+   [
+    "要是……，否则……",
+    "yàoshi……, fǒuzé……",
+    "nếu …, nếu không thì …"
+   ]
+  ],
+  "se": [
+   [
+    "你要是来河内，一定要给我打电话。",
+    "Nǐ yàoshi lái Hénèi, yídìng yào gěi wǒ dǎ diànhuà.",
+    "Nếu cậu đến Hà Nội, nhất định phải gọi cho mình.",
+    "要是来河内"
+   ],
+   [
+    "要是有一个月的假，我想坐火车去中国各地看看。",
+    "Yàoshi yǒu yí gè yuè de jiǎ, wǒ xiǎng zuò huǒchē qù Zhōngguó gèdì kànkan.",
+    "Nếu được nghỉ một tháng, tôi muốn đi tàu hoả khắp các nơi ở Trung Quốc.",
+    "要是有一个月的假"
+   ]
+  ]
+ },
+ {
+  "hz": "导游",
+  "py": "dǎoyóu",
+  "pos": "danh từ · n.",
+  "vn": "hướng dẫn viên du lịch; hướng dẫn du lịch",
+  "hv": "ĐẠO DU",
+  "use": "Dùng khi nói NGƯỜI dẫn khách đi tham quan, giới thiệu cảnh đẹp, lịch sử; hoặc nghề đó: 一位 + 导游, 当 / 请 + 导游, 给 + người + 当导游, 跟着导游. ✗ 我导游你 → 我给你当导游. Khách tham quan → 游客. “Đạo diễn” là 导演, không phải 导游.",
+  "tip": "导 (巳 + 寸 bàn tay: tay chỉ đường) + 游 (đi chơi): người dẫn đi chơi. Hán Việt ĐẠO DU.",
+  "ph": [
+   [
+    "当导游",
+    "dāng dǎoyóu",
+    "làm hướng dẫn viên"
+   ],
+   [
+    "跟着导游",
+    "gēnzhe dǎoyóu",
+    "đi theo hướng dẫn viên"
+   ]
+  ],
+  "se": [
+   [
+    "别担心，我给你当导游。",
+    "Bié dānxīn, wǒ gěi nǐ dāng dǎoyóu.",
+    "Đừng lo, mình làm hướng dẫn viên cho cậu.",
+    "给你当导游"
+   ],
+   [
+    "要是我当导游，我会带客人去吃我们那儿的小吃。",
+    "Yàoshi wǒ dāng dǎoyóu, wǒ huì dài kèrén qù chī wǒmen nàr de xiǎochī.",
+    "Nếu tôi làm hướng dẫn viên, tôi sẽ đưa khách đi ăn các món ăn vặt quê tôi.",
+    "当导游"
+   ]
+  ]
+ },
+ {
+  "hz": "解释",
+  "py": "jiěshì",
+  "pos": "động từ · v.",
+  "vn": "giải thích",
+  "hv": "GIẢI THÍCH",
+  "use": "Dùng khi làm rõ CHỖ NGƯỜI TA CHƯA HIỂU (nghĩa, nguyên nhân); hoặc nói lí do để người ta KHỎI HIỂU LẦM: 向 / 给 / 跟 + người + 解释 (+ việc), 解释一下, 解释清楚. Người nghe không đứng ngay sau: ✗ 解释我 → 给我解释. 说明 nghiêng về trình bày cho rõ.",
+  "tip": "解 (角 sừng + 刀 dao + 牛 bò: lấy dao tách ra) + 释 (gỡ ra): gỡ từng mối cho người ta hiểu. Hán Việt GIẢI THÍCH.",
+  "ph": [
+   [
+    "向他们解释",
+    "xiàng tāmen jiěshì",
+    "giải thích với họ"
+   ],
+   [
+    "解释清楚",
+    "jiěshì qīngchu",
+    "giải thích rõ ràng"
+   ]
+  ],
+  "se": [
+   [
+    "你别生气，先听我解释一下。",
+    "Nǐ bié shēngqì, xiān tīng wǒ jiěshì yíxià.",
+    "Cậu đừng giận, nghe mình giải thích đã.",
+    "听我解释一下"
+   ],
+   [
+    "我会解释说，红包表示新的一年健康、幸福。",
+    "Wǒ huì jiěshì shuō, hóngbāo biǎoshì xīn de yì nián jiànkāng, xìngfú.",
+    "Tôi sẽ giải thích rằng bao lì xì tượng trưng cho một năm mới khoẻ mạnh, hạnh phúc.",
+    "解释说"
+   ]
+  ]
+ },
+ {
+  "hz": "流利",
+  "py": "liúlì",
+  "pos": "tính từ · adj.",
+  "vn": "lưu loát, trôi chảy",
+  "hv": "LƯU LỢI",
+  "use": "Dùng khi nhận xét ai NÓI / ĐỌC một thứ tiếng, một bài nào đó trơn tru, không ngắc ngứ: 说 / 读 + 得 + 很流利, 流利地 + 说 / 读, 说一口流利的 + tiếng. Chỉ dùng cho nói, đọc. Công việc, chuyến đi trôi chảy → 顺利 (Bài 2): ✗ 工作很流利 → 工作很顺利.",
+  "tip": "流 (氵: nước chảy) + 利 (thuận): lời nói chảy như nước → trôi chảy. Hán Việt LƯU LỢI.",
+  "ph": [
+   [
+    "说得很流利",
+    "shuō de hěn liúlì",
+    "nói rất lưu loát"
+   ],
+   [
+    "流利地说出",
+    "liúlì de shuōchū",
+    "nói ra trôi chảy"
+   ]
+  ],
+  "se": [
+   [
+    "说得还不够流利，我要多练习。",
+    "Shuō de hái búgòu liúlì, wǒ yào duō liànxí.",
+    "Nói vẫn chưa đủ trôi chảy, tôi phải luyện nhiều hơn.",
+    "不够流利"
+   ],
+   [
+    "我觉得每天大声读课文，就能说得更流利。",
+    "Wǒ juéde měi tiān dàshēng dú kèwén, jiù néng shuō de gèng liúlì.",
+    "Tôi thấy ngày nào cũng đọc to bài khoá thì sẽ nói lưu loát hơn.",
+    "更流利"
+   ]
+  ]
+ },
+ {
+  "hz": "卷",
+  "py": "juàn",
+  "pos": "lượng từ · m.",
+  "vn": "quyển (sách)",
+  "hv": "QUYỂN",
+  "use": "Dùng khi gặp trong câu cổ, thành ngữ, hoặc đếm các TẬP của một bộ sách lớn: 万卷书, 一共 + số + 卷, 第一卷. ◇ HSK6 (词语表 đánh *). Sách thường → 本: ✗ 买了三卷书 → 三本书. HAI ÂM: juàn (quyển) ↔ juǎn (cuộn).",
+  "tip": "Nhớ hình: sách thời xưa cuộn tròn lại thành cuộn → QUYỂN. Hán Việt QUYỂN.",
+  "ph": [
+   [
+    "万卷书",
+    "wàn juàn shū",
+    "vạn quyển sách"
+   ],
+   [
+    "一共三卷",
+    "yígòng sān juàn",
+    "tổng cộng ba quyển"
+   ]
+  ],
+  "se": [
+   [
+    "读万卷书，行万里路。",
+    "Dú wàn juàn shū, xíng wàn lǐ lù.",
+    "Đọc vạn quyển sách, đi vạn dặm đường.",
+    "万卷书"
+   ],
+   [
+    "这部书一共有三卷，我刚看完第一卷。",
+    "Zhè bù shū yígòng yǒu sān juàn, wǒ gāng kànwán dì yī juàn.",
+    "Bộ sách này có ba quyển, mình vừa đọc xong quyển một.",
+    "第一卷"
+   ]
+  ]
+ },
+ {
+  "hz": "里",
+  "py": "lǐ",
+  "pos": "lượng từ · m.",
+  "vn": "dặm Trung Quốc (bằng nửa cây số)",
+  "hv": "LÝ",
+  "use": "Dùng khi nói QUÃNG ĐƯỜNG theo cách truyền thống, hay gặp trong câu cổ, tên riêng: số + 里 + 路, 万里长城, 几里地. 词语表 đánh *. 一里 = 500 m; 公里 (Bài 10) = 1 km. Khác 里 “bên trong” (HSK1), cùng chữ cùng âm.",
+  "tip": "田 (ruộng) + 土 (đất): đo đường làng qua ruộng đất → dặm. Hán Việt LÝ.",
+  "ph": [
+   [
+    "一里路",
+    "yì lǐ lù",
+    "nửa cây số đường"
+   ],
+   [
+    "万里长城",
+    "Wànlǐ Chángchéng",
+    "Vạn Lý Trường Thành"
+   ]
+  ],
+  "se": [
+   [
+    "读万卷书，行万里路。",
+    "Dú wàn juàn shū, xíng wàn lǐ lù.",
+    "Đọc vạn quyển sách, đi vạn dặm đường.",
+    "里"
+   ],
+   [
+    "从我家到学校有两里路，走十五分钟就到了。",
+    "Cóng wǒ jiā dào xuéxiào yǒu liǎng lǐ lù, zǒu shíwǔ fēnzhōng jiù dào le.",
+    "Từ nhà mình đến trường khoảng một cây số, đi bộ mười lăm phút là tới.",
+    "里"
+   ]
+  ]
+ },
+ {
+  "hz": "少数",
+  "py": "shǎoshù",
+  "pos": "danh từ · n.",
+  "vn": "số ít, thiểu số",
+  "hv": "THIỂU SỐ",
+  "use": "Dùng khi nói PHẦN ÍT trong một nhóm người, vật: 少数 + N, 只有少数 + 人, 少数民族. 少 đọc shǎo (≠ shào trong 少年, Bài 19). Trái nghĩa: 多数 (HSK4).",
+  "tip": "少 (ít) + 数 (số): số ít. Hán Việt THIỂU SỐ.",
+  "ph": [
+   [
+    "少数民族",
+    "shǎoshù mínzú",
+    "dân tộc thiểu số"
+   ],
+   [
+    "少数人",
+    "shǎoshù rén",
+    "số ít người"
+   ]
+  ],
+  "se": [
+   [
+    "白家月等人想了解少数民族泼水节，就去了西双版纳。",
+    "Bái Jiāyuè děng rén xiǎng liǎojiě shǎoshù mínzú Pōshuǐ Jié, jiù qù le Xīshuāngbǎnnà.",
+    "Nhóm Gia Nguyệt muốn tìm hiểu lễ té nước của dân tộc thiểu số nên đã đến Tây Song Bản Nạp.",
+    "少数民族"
+   ],
+   [
+    "只有少数人不同意这个计划。",
+    "Zhǐyǒu shǎoshù rén bù tóngyì zhège jìhuà.",
+    "Chỉ có số ít người không đồng ý kế hoạch này.",
+    "只有少数"
+   ]
+  ]
+ },
+ {
+  "hz": "民族",
+  "py": "mínzú",
+  "pos": "danh từ · n.",
+  "vn": "dân tộc",
+  "hv": "DÂN TỘC",
+  "use": "Dùng khi nói các DÂN TỘC trong một nước, văn hoá của từng dân tộc: 少数民族, số + 个民族, 民族 + 文化 / 节日. Lượng từ 个. Trật tự ngược tiếng Việt: “dân tộc thiểu số” → 少数民族.",
+  "tip": "民 (dân) + 族 (nhóm cùng gốc): dân tộc. Hán Việt DÂN TỘC.",
+  "ph": [
+   [
+    "少数民族",
+    "shǎoshù mínzú",
+    "dân tộc thiểu số"
+   ],
+   [
+    "民族文化",
+    "mínzú wénhuà",
+    "văn hoá dân tộc"
+   ]
+  ],
+  "se": [
+   [
+    "白家月等人想了解少数民族泼水节，就去了西双版纳。",
+    "Bái Jiāyuè děng rén xiǎng liǎojiě shǎoshù mínzú Pōshuǐ Jié, jiù qù le Xīshuāngbǎnnà.",
+    "Nhóm Gia Nguyệt muốn tìm hiểu lễ té nước của dân tộc thiểu số nên đã đến Tây Song Bản Nạp.",
+    "少数民族"
+   ],
+   [
+    "越南有五十四个民族，每个民族都有自己的文化。",
+    "Yuènán yǒu wǔshísì gè mínzú, měi gè mínzú dōu yǒu zìjǐ de wénhuà.",
+    "Việt Nam có năm mươi tư dân tộc, dân tộc nào cũng có văn hoá riêng.",
+    "民族"
+   ]
+  ]
+ },
+ {
+  "hz": "泼",
+  "py": "pō",
+  "pos": "động từ · v.",
+  "vn": "hắt, té (nước)",
+  "hv": "BÁT",
+  "use": "Dùng khi HẮT mạnh cả vốc, cả chậu nước ra xa: 泼 + 水, 泼 + 到 / 在 + nơi, 被……泼了一身水. ◇ HSK6 (词语表 đánh *). Rót nước → 倒 (Bài 5: 倒一杯水), không dùng 泼.",
+  "tip": "氵 (nước) + 发 (toả ra): nước tung ra → hắt. Hán Việt BÁT.",
+  "ph": [
+   [
+    "泼水",
+    "pōshuǐ",
+    "té nước"
+   ],
+   [
+    "互相泼水",
+    "hùxiāng pōshuǐ",
+    "té nước vào nhau"
+   ]
+  ],
+  "se": [
+   [
+    "被泼的水越多，新的一年就会越健康、幸福。",
+    "Bèi pō de shuǐ yuè duō, xīn de yì nián jiù huì yuè jiànkāng, xìngfú.",
+    "Được té càng nhiều nước thì năm mới càng khoẻ mạnh, hạnh phúc.",
+    "泼"
+   ],
+   [
+    "那天大家互相泼水，玩儿得特别开心。",
+    "Nà tiān dàjiā hùxiāng pōshuǐ, wánr de tèbié kāixīn.",
+    "Hôm đó mọi người té nước vào nhau, chơi vui ơi là vui.",
+    "互相泼水"
+   ]
+  ]
+ }
+]

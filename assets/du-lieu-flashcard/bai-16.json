@@ -1,0 +1,1437 @@
+[
+ {
+  "hz": "本来",
+  "py": "běnlái",
+  "pos": "phó từ · adv.",
+  "vn": "vốn (định), lúc đầu; vốn có, ban đầu",
+  "hv": "BẢN LAI",
+  "use": "Dùng khi kể dự định hoặc tình hình LÚC ĐẦU mà về sau đã ĐỔI KHÁC (vế sau hay có 可是 / 后来 / 但): (S) + 本来 + 打算 / 想 / 要 + V，可是……, 本来 + 都 + V + 好了，……. “Hoá ra” (vừa phát hiện sự thật) → 原来: ✗ 本来是你啊！ → 原来是你啊！",
+  "tip": "本 (木 cây + một gạch ở gốc: cái gốc) + 来 (đến): tính từ gốc mà đến → VỐN, lúc đầu. Hán Việt BẢN LAI.",
+  "ph": [
+   [
+    "本来打算去旅行",
+    "běnlái dǎsuan qù lǚxíng",
+    "vốn định đi du lịch"
+   ],
+   [
+    "本来都计划好了",
+    "běnlái dōu jìhuà hǎo le",
+    "vốn đã lên kế hoạch xong cả rồi"
+   ]
+  ],
+  "se": [
+   [
+    "我本来打算五点回家，可是经理说要开会。",
+    "Wǒ běnlái dǎsuan wǔ diǎn huíjiā, kěshì jīnglǐ shuō yào kāihuì.",
+    "Tôi vốn định năm giờ về nhà, nhưng giám đốc bảo phải họp.",
+    "本来打算五点回家"
+   ],
+   [
+    "我本来想当医生，后来当了老师。",
+    "Wǒ běnlái xiǎng dāng yīshēng, hòulái dāng le lǎoshī.",
+    "Tôi vốn muốn làm bác sĩ, sau lại thành giáo viên.",
+    "本来想当医生"
+   ]
+  ]
+ },
+ {
+  "hz": "只好",
+  "py": "zhǐhǎo",
+  "pos": "phó từ · adv.",
+  "vn": "đành, đành phải",
+  "hv": "CHỈ HẢO",
+  "use": "Dùng khi HẾT cách, chỉ còn MỘT lối nên đành chọn lối đó — kể chuyện hằng ngày: (vì…… / 没有……)，(S) + 只好 + V + (了), 只好不 + V + 了. Sau 只好 là CÁCH mình chọn khi hết cách. Không phủ định bằng 不 ở trước: ✗ 我不只好去 → 我只好不去了. Không dùng cho việc mình thích.",
+  "tip": "只 (chỉ) + 好 (tốt, được): chỉ còn mỗi cách này là được → ĐÀNH. Hán Việt CHỈ HẢO.",
+  "ph": [
+   [
+    "只好在家复习",
+    "zhǐhǎo zài jiā fùxí",
+    "đành ở nhà ôn bài"
+   ],
+   [
+    "只好走路回家",
+    "zhǐhǎo zǒulù huíjiā",
+    "đành đi bộ về nhà"
+   ]
+  ],
+  "se": [
+   [
+    "我忘带钥匙了，只好在咖啡店等家人回来。",
+    "Wǒ wàng dài yàoshi le, zhǐhǎo zài kāfēi diàn děng jiārén huílái.",
+    "Tôi quên mang chìa khoá, đành ngồi ở quán cà phê đợi người nhà về.",
+    "只好在咖啡店等家人回来"
+   ],
+   [
+    "我只好在公司等一会儿，雨小了再走。",
+    "Wǒ zhǐhǎo zài gōngsī děng yíhuìr, yǔ xiǎo le zài zǒu.",
+    "Tôi đành ở lại công ty đợi một lát, mưa nhỏ rồi mới về.",
+    "只好在公司等一会儿"
+   ]
+  ]
+ },
+ {
+  "hz": "推迟",
+  "py": "tuīchí",
+  "pos": "động từ · v.",
+  "vn": "hoãn, lùi lại",
+  "hv": "THÔI TRÌ",
+  "use": "Dùng khi một việc ĐÃ ĐỊNH ngày giờ được LÙI sang lúc muộn hơn — vẫn làm, chưa bỏ: 把 + việc + 推迟 + 到 + thời điểm, việc + 推迟 + 了, 推迟 + thời lượng (一天 / 一个星期). 推迟 nói về VIỆC; NGƯỜI đến muộn → 迟到: ✗ 我推迟了十分钟 → 我迟到了十分钟. Bỏ hẳn, không làm nữa → 取消.",
+  "tip": "推 (扌 tay: đẩy) + 迟 (辶 đi + 尺: đi chậm từng thước): đẩy cho chậm lại → HOÃN. Hán Việt THÔI TRÌ.",
+  "ph": [
+   [
+    "推迟到下周",
+    "tuīchí dào xià zhōu",
+    "hoãn sang tuần sau"
+   ],
+   [
+    "把会议推迟一天",
+    "bǎ huìyì tuīchí yì tiān",
+    "lùi cuộc họp một ngày"
+   ]
+  ],
+  "se": [
+   [
+    "星期五的考试推迟到下星期一了。",
+    "Xīngqī wǔ de kǎoshì tuīchí dào xià xīngqī yī le.",
+    "Bài thi thứ Sáu hoãn sang thứ Hai tuần sau rồi.",
+    "推迟到下星期一了"
+   ],
+   [
+    "我最近太忙了，把搬家的时间推迟了一个月。",
+    "Wǒ zuìjìn tài máng le, bǎ bān jiā de shíjiān tuīchí le yí gè yuè.",
+    "Dạo này tôi bận quá, đã lùi ngày chuyển nhà lại một tháng.",
+    "推迟了一个月"
+   ]
+  ]
+ },
+ {
+  "hz": "取消",
+  "py": "qǔxiāo",
+  "pos": "động từ · v.",
+  "vn": "huỷ, huỷ bỏ",
+  "hv": "THỦ TIÊU",
+  "use": "Dùng khi một việc đã định, đã đặt (vé, phòng, cuộc họp, chuyến đi) bị BỎ HẲN: 取消 + 会议 / 活动 / 计划, 把 + O + 取消了, việc + 取消了. Bẫy Hán–Việt: “thủ tiêu” tiếng Việt là giết, phá bỏ; 取消 chỉ là huỷ lịch, huỷ vé. Lùi ngày mà vẫn làm → 推迟.",
+  "tip": "取 (耳 tai + 又 bàn tay: lấy) + 消 (氵 nước: tan mất): lấy ra, cho tan mất → HUỶ. Hán Việt THỦ TIÊU.",
+  "ph": [
+   [
+    "取消机票和酒店",
+    "qǔxiāo jīpiào hé jiǔdiàn",
+    "huỷ vé máy bay và khách sạn"
+   ],
+   [
+    "会议取消了",
+    "huìyì qǔxiāo le",
+    "cuộc họp bị huỷ rồi"
+   ]
+  ],
+  "se": [
+   [
+    "您好，我想取消今天晚上订的座位。",
+    "Nínhǎo, wǒ xiǎng qǔxiāo jīntiān wǎnshang dìng de zuòwèi.",
+    "Chào chị, tôi muốn huỷ bàn đã đặt tối nay.",
+    "取消今天晚上订的座位"
+   ],
+   [
+    "去年夏天我病了，就把去北京的计划取消了。",
+    "Qùnián xiàtiān wǒ bìng le, jiù bǎ qù Běijīng de jìhuà qǔxiāo le.",
+    "Mùa hè năm ngoái tôi bị ốm, nên huỷ luôn kế hoạch đi Bắc Kinh.",
+    "把去北京的计划取消了"
+   ]
+  ]
+ },
+ {
+  "hz": "可惜",
+  "py": "kěxī",
+  "pos": "tính từ · adj.",
+  "vn": "đáng tiếc, tiếc là",
+  "hv": "KHẢ TÍCH",
+  "use": "Dùng khi thấy TIẾC vì việc hay không thành, cơ hội bị lỡ, đồ tốt bị bỏ phí: 很 / 太 / 有点儿 / 真 + 可惜, 可惜 + câu (可惜我没去成), ……，真可惜. Nói về SỰ VIỆC, không lấy “tôi” làm chủ ngữ để kể lòng mình: ✗ 我很可惜没好好学习 → 我很后悔没好好学习 (Bài 10: tự trách).",
+  "tip": "可 (đáng) + 惜 (忄 lòng + 昔 ngày xưa: lòng cứ nghĩ mãi về cái đã qua): ĐÁNG TIẾC. Hán Việt KHẢ TÍCH.",
+  "ph": [
+   [
+    "有点儿可惜",
+    "yǒudiǎnr kěxī",
+    "hơi tiếc"
+   ],
+   [
+    "可惜我没去成",
+    "kěxī wǒ méi qù chéng",
+    "tiếc là tôi không đi được"
+   ]
+  ],
+  "se": [
+   [
+    "真可惜，我昨天病了，没看成。",
+    "Zhēn kěxī, wǒ zuótiān bìng le, méi kàn chéng.",
+    "Tiếc thật, hôm qua mình ốm, không xem được.",
+    "真可惜"
+   ],
+   [
+    "我小时候学过三年钢琴，后来没继续学，真可惜。",
+    "Wǒ xiǎoshíhou xué guo sān nián gāngqín, hòulái méi jìxù xué, zhēn kěxī.",
+    "Hồi nhỏ tôi học piano ba năm, sau không học tiếp nữa, tiếc thật.",
+    "真可惜"
+   ]
+  ]
+ },
+ {
+  "hz": "赶上",
+  "py": "gǎnshàng",
+  "pos": "động từ · v.",
+  "vn": "đuổi kịp; kịp (giờ, xe)",
+  "hv": "CẢN THƯỢNG",
+  "use": "Dùng khi nói ĐUỔI KỊP người, việc đi trước; hoặc KỊP chuyến xe, kịp giờ: 赶上 + 车 / 时间 / người, 赶得上 / 赶不上, 没赶上. Chen 得 / 不 vào giữa: 赶得上 / 赶不上. Kịp thời gian để LÀM một việc → 来得及 (Bài 4).",
+  "tip": "赶 (走 chạy + 干: chạy gấp, Bài 6 赶快) + 上 (tới): chạy cho tới nơi → KỊP. Hán Việt CẢN THƯỢNG.",
+  "ph": [
+   [
+    "赶上火车",
+    "gǎnshàng huǒchē",
+    "kịp chuyến tàu"
+   ],
+   [
+    "赶不上变化",
+    "gǎn bu shàng biànhuà",
+    "không theo kịp thay đổi"
+   ]
+  ],
+  "se": [
+   [
+    "真是计划赶不上变化啊！",
+    "Zhēnshì jìhuà gǎn bu shàng biànhuà a!",
+    "Đúng là kế hoạch không theo kịp thay đổi nhỉ!",
+    "赶不上变化"
+   ],
+   [
+    "我跑得很快，终于赶上了最后一班车。",
+    "Wǒ pǎo de hěn kuài, zhōngyú gǎnshàng le zuìhòu yì bān chē.",
+    "Mình chạy thật nhanh, cuối cùng cũng kịp chuyến xe cuối.",
+    "赶上了最后一班车"
+   ]
+  ]
+ },
+ {
+  "hz": "旅行",
+  "py": "lǚxíng",
+  "pos": "động từ · v.",
+  "vn": "du lịch, đi xa",
+  "hv": "LỮ HÀNH",
+  "use": "Dùng khi nói ĐI XA chơi, thăm thú một nơi (nhấn vào chuyến đi): 去 + nơi + 旅行, 旅行计划, 一次旅行. Không mang tân ngữ chỉ nơi: ✗ 旅行北京 → 去北京旅行. Gần như thay được cho 旅游 (HSK2).",
+  "tip": "旅 (đi xa, như 旅游) + 行 (đi): đi xa → du lịch. Hán Việt LỮ HÀNH.",
+  "ph": [
+   [
+    "旅行计划",
+    "lǚxíng jìhuà",
+    "kế hoạch du lịch"
+   ],
+   [
+    "一个人旅行",
+    "yí gè rén lǚxíng",
+    "du lịch một mình"
+   ]
+  ],
+  "se": [
+   [
+    "看来你的旅行计划只能推迟了。",
+    "Kànlái nǐ de lǚxíng jìhuà zhǐnéng tuīchí le.",
+    "Xem ra kế hoạch du lịch của cậu chỉ còn cách hoãn lại thôi.",
+    "旅行计划"
+   ],
+   [
+    "我想一个人去中国旅行。",
+    "Wǒ xiǎng yí gè rén qù Zhōngguó lǚxíng.",
+    "Mình muốn một mình đi Trung Quốc du lịch.",
+    "旅行"
+   ]
+  ]
+ },
+ {
+  "hz": "确实",
+  "py": "quèshí",
+  "pos": "phó từ · adv.",
+  "vn": "quả thật, đúng là",
+  "hv": "XÁC THỰC",
+  "use": "Dùng khi ĐỒNG Ý, XÁC NHẬN điều người kia vừa nói là đúng: 确实 + Adj / V, 确实要 / 确实是. Đứng trước tính từ / động từ. Vế sau hay chuyển ý: 确实不错，不过……. ≠ 其实 (thật ra — nêu điều người ta chưa biết).",
+  "tip": "确 (石 đá + 角 sừng: chắc như đá) + 实 (thật): chắc chắn là thật. Hán Việt XÁC THỰC.",
+  "ph": [
+   [
+    "确实不错",
+    "quèshí búcuò",
+    "quả thật không tồi"
+   ],
+   [
+    "确实很重要",
+    "quèshí hěn zhòngyào",
+    "đúng là rất quan trọng"
+   ]
+  ],
+  "se": [
+   [
+    "学习确实要放在第一位。",
+    "Xuéxí quèshí yào fàngzài dìyī wèi.",
+    "Việc học đúng là phải đặt lên hàng đầu.",
+    "确实"
+   ],
+   [
+    "你说得对，今天确实很冷。",
+    "Nǐ shuō de duì, jīntiān quèshí hěn lěng.",
+    "Cậu nói đúng, hôm nay lạnh thật.",
+    "确实"
+   ]
+  ]
+ },
+ {
+  "hz": "等到",
+  "py": "děngdào",
+  "pos": "giới từ · prep.",
+  "vn": "đợi đến khi, đến lúc",
+  "hv": "ĐẲNG ĐÁO",
+  "use": "Dùng khi nói ĐẾN MỘT LÚC trong tương lai thì mới làm việc kia: 等到 + câu / thời điểm + (后 / 的时候)，S + 再 / 就 + V. Vế sau hay có 再 / 就. Giống giới từ 等 (Bài 5). Đợi một người → động từ 等 (等你).",
+  "tip": "等 (đợi) + 到 (đến): đợi đến lúc ấy. Hán Việt ĐẲNG ĐÁO.",
+  "ph": [
+   [
+    "等到考试结束",
+    "děngdào kǎoshì jiéshù",
+    "đợi đến khi thi xong"
+   ],
+   [
+    "等到放假",
+    "děngdào fàngjià",
+    "đợi đến kì nghỉ"
+   ]
+  ],
+  "se": [
+   [
+    "等到考试结束后，你再找个时间去。",
+    "Děngdào kǎoshì jiéshù hòu, nǐ zài zhǎo gè shíjiān qù.",
+    "Đợi thi xong, cậu tìm lúc khác rồi đi.",
+    "等到考试结束"
+   ],
+   [
+    "等到工作不忙了，我想回老家看看。",
+    "Děngdào gōngzuò bù máng le, wǒ xiǎng huí lǎojiā kànkan.",
+    "Đến lúc công việc bớt bận, mình muốn về quê một chuyến.",
+    "等到"
+   ]
+  ]
+ },
+ {
+  "hz": "忽然",
+  "py": "hūrán",
+  "pos": "phó từ · adv.",
+  "vn": "bỗng nhiên, chợt",
+  "hv": "HỐT NHIÊN",
+  "use": "Dùng khi một việc đến NHANH trong lúc không ai để ý (trời đổi, chợt nhớ ra, chợt nghe thấy): S + 忽然 + V, 忽然 + câu, 忽然想起 / 想不起来. Chỉ làm PHÓ TỪ, đứng trước động từ hoặc đầu câu. Làm vị ngữ, làm định ngữ → 突然 (HSK3): ✗ 这件事很忽然 → 这件事很突然.",
+  "tip": "忽 (勿 đừng + 心 lòng: lòng chưa để ý) + 然: lòng chưa kịp để ý thì việc đã đến. Hán Việt HỐT NHIÊN.",
+  "ph": [
+   [
+    "忽然要改时间",
+    "hūrán yào gǎi shíjiān",
+    "bỗng phải đổi giờ"
+   ],
+   [
+    "忽然下雨了",
+    "hūrán xiàyǔ le",
+    "bỗng đổ mưa"
+   ]
+  ],
+  "se": [
+   [
+    "我忽然想起来，家里的空调还没关。",
+    "Wǒ hūrán xiǎng qǐlái, jiālǐ de kōngtiáo hái méi guān.",
+    "Tôi chợt nhớ ra điều hoà ở nhà vẫn chưa tắt.",
+    "忽然想起来"
+   ],
+   [
+    "有，昨天见到小学同学，我忽然想不起他的名字了。",
+    "Yǒu, zuótiān jiàndào xiǎoxué tóngxué, wǒ hūrán xiǎng bu qǐ tā de míngzi le.",
+    "Có, hôm qua gặp bạn tiểu học, tôi bỗng không nhớ ra tên cậu ấy.",
+    "忽然想不起他的名字了"
+   ]
+  ]
+ },
+ {
+  "hz": "调整",
+  "py": "tiáozhěng",
+  "pos": "động từ · v.",
+  "vn": "điều chỉnh",
+  "hv": "ĐIỀU CHỈNH",
+  "use": "Dùng khi SỬA LẠI một thứ đang có (kế hoạch, giờ giấc, cách học) cho HỢP với tình hình mới: 调整 + 计划 / 时间 / 安排 / 内容, 把 + O + 调整 + 一下, 根据情况 + 调整. ◇ Ngoài cấp (HSK5) nhưng là từ chủ đề. Chữ sai, câu sai thì 改: ✗ 调整这个错字 → 改一下这个错字. 调 đọc tiáo (≠ 调查 diàochá, Bài 7).",
+  "tip": "调 (讠 lời + 周 chu đáo: bàn cho đều) + 整 (ở dưới là 正 ngay ngắn): bàn lại rồi sắp cho ngay ngắn. Hán Việt ĐIỀU CHỈNH.",
+  "ph": [
+   [
+    "调整计划",
+    "tiáozhěng jìhuà",
+    "điều chỉnh kế hoạch"
+   ],
+   [
+    "调整一下时间",
+    "tiáozhěng yíxià shíjiān",
+    "điều chỉnh lại thời gian"
+   ]
+  ],
+  "se": [
+   [
+    "经理，下午有客人来，会议时间可以调整一下吗？",
+    "Jīnglǐ, xiàwǔ yǒu kèrén lái, huìyì shíjiān kěyǐ tiáozhěng yíxià ma?",
+    "Giám đốc ơi, chiều nay có khách đến, giờ họp có thể điều chỉnh một chút không ạ?",
+    "调整一下"
+   ],
+   [
+    "我会调整学习计划，每天多复习一个小时。",
+    "Wǒ huì tiáozhěng xuéxí jìhuà, měi tiān duō fùxí yí gè xiǎoshí.",
+    "Tôi sẽ điều chỉnh kế hoạch học, mỗi ngày ôn thêm một tiếng.",
+    "调整学习计划"
+   ]
+  ]
+ },
+ {
+  "hz": "并且",
+  "py": "bìngqiě",
+  "pos": "liên từ · conj.",
+  "vn": "và còn, hơn nữa",
+  "hv": "TỊNH THẢ",
+  "use": "Dùng khi nói xong một ý rồi THÊM một ý nữa, sâu hơn hoặc cao hơn (báo cáo, nhận xét, bài viết): ……，并且 + V / Adj / câu, ……，并且 + 还 / 也 + ……. Nối động từ, tính từ, vế câu; KHÔNG nối hai danh từ: ✗ 我喜欢茶并且咖啡 → 我喜欢茶和咖啡.",
+  "tip": "并 (hai thứ đặt cạnh nhau) + 且 (lại còn, như 而且): đặt thêm một ý bên cạnh. Hán Việt TỊNH THẢ.",
+  "ph": [
+   [
+    "按时完成，并且做得很好",
+    "ànshí wánchéng, bìngqiě zuò de hěn hǎo",
+    "hoàn thành đúng hạn, hơn nữa làm rất tốt"
+   ],
+   [
+    "检查错误，并且增加例子",
+    "jiǎnchá cuòwù, bìngqiě zēngjiā lìzi",
+    "kiểm tra lỗi, và còn thêm ví dụ"
+   ]
+  ],
+  "se": [
+   [
+    "新同事中文说得很好，并且工作很认真。",
+    "Xīn tóngshì Zhōngwén shuō de hěn hǎo, bìngqiě gōngzuò hěn rènzhēn.",
+    "Đồng nghiệp mới nói tiếng Trung rất giỏi, hơn nữa làm việc rất nghiêm túc.",
+    "并且"
+   ],
+   [
+    "我的中文老师很有耐心，并且讲课很有意思。",
+    "Wǒ de Zhōngwén lǎoshī hěn yǒu nàixīn, bìngqiě jiǎngkè hěn yǒu yìsi.",
+    "Thầy dạy tiếng Trung của tôi rất kiên nhẫn, hơn nữa giảng bài rất thú vị.",
+    "并且"
+   ]
+  ]
+ },
+ {
+  "hz": "关键",
+  "py": "guānjiàn",
+  "pos": "danh từ / tính từ",
+  "vn": "mấu chốt, then chốt",
+  "hv": "QUAN KIỆN",
+  "use": "Dùng khi chỉ ra điều QUYẾT ĐỊNH việc thành hay không thành giữa nhiều điều khác: 关键是 + câu / V, ……的关键 (danh từ), 很关键, 关键的 + 时候 / 一步 (tính từ). 关键 mạnh hơn 重要: nhiều thứ 重要, nhưng chỉ một hai thứ là 关键. Nêu mấu chốt phải có 是: ✗ 关键坚持复习 → 关键是坚持复习.",
+  "tip": "关 (đóng) + 键 (钅 kim loại + 建: cái chốt): cái chốt để đóng cửa → THEN CHỐT. Hán Việt QUAN KIỆN.",
+  "ph": [
+   [
+    "关键是适应变化",
+    "guānjiàn shì shìyìng biànhuà",
+    "mấu chốt là thích nghi với thay đổi"
+   ],
+   [
+    "很关键",
+    "hěn guānjiàn",
+    "rất then chốt"
+   ]
+  ],
+  "se": [
+   [
+    "想说好中文，关键是每天都要开口说。",
+    "Xiǎng shuōhǎo Zhōngwén, guānjiàn shì měi tiān dōu yào kāikǒu shuō.",
+    "Muốn nói tiếng Trung giỏi, mấu chốt là ngày nào cũng phải mở miệng nói.",
+    "关键"
+   ],
+   [
+    "我觉得关键是坚持，不能做几天就不做了。",
+    "Wǒ juéde guānjiàn shì jiānchí, bù néng zuò jǐ tiān jiù bú zuò le.",
+    "Tôi thấy mấu chốt là kiên trì, không được làm vài hôm rồi bỏ.",
+    "关键"
+   ]
+  ]
+ },
+ {
+  "hz": "早晨",
+  "py": "zǎochen",
+  "pos": "danh từ · n.",
+  "vn": "sáng sớm",
+  "hv": "TẢO THẦN",
+  "use": "Dùng khi nói lúc SÁNG SỚM, trời vừa sáng: 明天早晨, 早晨 + giờ, 早晨的 + N. 晨 đọc nhẹ: zǎochen. Sớm hơn và hẹp hơn 上午; nói thường ngày → 早上 (HSK1).",
+  "tip": "早 (sớm) + 晨 (日 mặt trời ở trên: buổi sớm): sáng sớm. Hán Việt TẢO THẦN.",
+  "ph": [
+   [
+    "明天早晨",
+    "míngtiān zǎochen",
+    "sáng sớm mai"
+   ],
+   [
+    "早晨的空气",
+    "zǎochen de kōngqì",
+    "không khí buổi sớm"
+   ]
+  ],
+  "se": [
+   [
+    "刚接到通知，明天早晨的会议，时间改到下周了。",
+    "Gāng jiēdào tōngzhī, míngtiān zǎochen de huìyì, shíjiān gǎi dào xià zhōu le.",
+    "Vừa nhận thông báo, cuộc họp sáng mai đổi sang tuần sau rồi.",
+    "明天早晨"
+   ],
+   [
+    "我爷爷每天早晨都去公园散步。",
+    "Wǒ yéye měi tiān zǎochen dōu qù gōngyuán sànbù.",
+    "Sáng sớm nào ông mình cũng ra công viên đi bộ.",
+    "早晨"
+   ]
+  ]
+ },
+ {
+  "hz": "增加",
+  "py": "zēngjiā",
+  "pos": "động từ · v.",
+  "vn": "tăng thêm, thêm vào",
+  "hv": "TĂNG GIA",
+  "use": "Dùng khi SỐ LƯỢNG nhiều lên hoặc THÊM vào thứ đã có: 增加 + 内容 / 例子 / 时间, 增加了 + số lượng, 增加到. Bẫy Hán–Việt: “tăng gia” (sản xuất) trong tiếng Việt. Trình độ, chất lượng lên → 提高 (HSK3): ✗ 增加水平 → 提高水平.",
+  "tip": "增 (土 đất + 曾: đất đắp thêm từng lớp) + 加 (cộng): thêm vào. Hán Việt TĂNG GIA.",
+  "ph": [
+   [
+    "增加内容",
+    "zēngjiā nèiróng",
+    "thêm nội dung"
+   ],
+   [
+    "增加一些例子",
+    "zēngjiā yìxiē lìzi",
+    "thêm một vài ví dụ"
+   ]
+  ],
+  "se": [
+   [
+    "那再看看有没有新的安排，或者增加的会议内容。",
+    "Nà zài kànkan yǒu méiyǒu xīn de ānpái, huòzhě zēngjiā de huìyì nèiróng.",
+    "Thế xem lại có sắp xếp gì mới, hay nội dung họp nào thêm vào không.",
+    "增加"
+   ],
+   [
+    "今年来这儿学中文的学生增加了不少。",
+    "Jīnnián lái zhèr xué Zhōngwén de xuésheng zēngjiā le bùshǎo.",
+    "Năm nay học sinh đến đây học tiếng Trung tăng lên khá nhiều.",
+    "增加"
+   ]
+  ]
+ },
+ {
+  "hz": "错误",
+  "py": "cuòwù",
+  "pos": "danh từ / tính từ",
+  "vn": "lỗi sai; sai lầm",
+  "hv": "THÁC NGỘ",
+  "use": "Dùng khi gọi tên CÁI SAI trong bài viết, việc làm, suy nghĩ (trang trọng hơn 错): 一个 + 错误, 有 / 没有 + 错误 (danh từ), 错误的 + 想法 / 答案 (tính từ). Là danh từ / tính từ, không làm bổ ngữ: ✗ 我写错误了 → 我写错了.",
+  "tip": "错 (sai) + 误 (讠 lời: lầm, Bài 10 误会): chỗ sai, chỗ lầm. Hán Việt THÁC NGỘ.",
+  "ph": [
+   [
+    "检查错误",
+    "jiǎnchá cuòwù",
+    "kiểm tra lỗi"
+   ],
+   [
+    "错误的想法",
+    "cuòwù de xiǎngfǎ",
+    "suy nghĩ sai lầm"
+   ]
+  ],
+  "se": [
+   [
+    "再检查一下有没有细节上的错误。",
+    "Zài jiǎnchá yíxià yǒu méiyǒu xìjié shàng de cuòwù.",
+    "Kiểm tra lại xem có lỗi nào ở chi tiết không.",
+    "错误"
+   ],
+   [
+    "“学中文太难了”，这是一个错误的想法。",
+    "“Xué Zhōngwén tài nán le”, zhè shì yí gè cuòwù de xiǎngfǎ.",
+    "“Học tiếng Trung khó quá” — đó là một suy nghĩ sai lầm.",
+    "错误的想法"
+   ]
+  ]
+ },
+ {
+  "hz": "例子",
+  "py": "lìzi",
+  "pos": "danh từ · n.",
+  "vn": "ví dụ",
+  "hv": "LỆ TỬ",
+  "use": "Dùng khi nói một VÍ DỤ cụ thể để người nghe dễ hiểu: 一个 + 例子, 举 (一个) 例子, 用例子 + V. 例子 là danh từ (một ví dụ); 例如 (Bài 15) là “ví dụ như…”, đứng trước phần liệt kê.",
+  "tip": "例 (亻 + 列 hàng: kéo ra một cái trong hàng, Bài 15 例如) + 子: cái ví dụ. Hán Việt LỆ TỬ.",
+  "ph": [
+   [
+    "一个例子",
+    "yí gè lìzi",
+    "một ví dụ"
+   ],
+   [
+    "用例子说明",
+    "yòng lìzi shuōmíng",
+    "dùng ví dụ để giải thích"
+   ]
+  ],
+  "se": [
+   [
+    "试着增加一些例子，把内容准备得更全一些。",
+    "Shìzhe zēngjiā yìxiē lìzi, bǎ nèiróng zhǔnbèi de gèng quán yìxiē.",
+    "Thử thêm vài ví dụ, chuẩn bị nội dung đầy đủ hơn một chút.",
+    "增加一些例子"
+   ],
+   [
+    "老师，您能给我们一个例子吗？",
+    "Lǎoshī, nín néng gěi wǒmen yí gè lìzi ma?",
+    "Cô ơi, cô cho chúng em một ví dụ được không ạ?",
+    "一个例子"
+   ]
+  ]
+ },
+ {
+  "hz": "把握",
+  "py": "bǎwò",
+  "pos": "danh từ · n.",
+  "vn": "sự chắc chắn, phần chắc",
+  "hv": "BẢ ÁC",
+  "use": "Dùng khi nói mình CHẮC hay CHƯA CHẮC về kết quả của một việc sắp làm: 有 / 没有 + 把握 + (V), 对 + N + 有把握, 很 / 更 + 有把握. ◇ Ngoài cấp (HSK5). Bài này là DANH TỪ, đi với 有 / 没有: ✗ 我很把握 → 我很有把握. (Nghĩa động từ “nắm lấy”: 把握机会 ◇.)",
+  "tip": "把 (扌 tay nắm) + 握 (扌 tay + 屋 nhà: nắm kín như giữ trong nhà): nắm trong tay rồi → CHẮC. Hán Việt BẢ ÁC.",
+  "ph": [
+   [
+    "更有把握",
+    "gèng yǒu bǎwò",
+    "chắc chắn hơn"
+   ],
+   [
+    "没有把握",
+    "méiyǒu bǎwò",
+    "không dám chắc"
+   ]
+  ],
+  "se": [
+   [
+    "任务太多了，我没有把握这周能完成。",
+    "Rènwu tài duō le, wǒ méiyǒu bǎwò zhè zhōu néng wánchéng.",
+    "Việc nhiều quá, mình không dám chắc tuần này làm xong.",
+    "没有把握"
+   ],
+   [
+    "我很有把握，因为我每天都坚持复习。",
+    "Wǒ hěn yǒu bǎwò, yīnwèi wǒ měi tiān dōu jiānchí fùxí.",
+    "Tôi rất chắc chắn, vì ngày nào tôi cũng kiên trì ôn bài.",
+    "很有把握"
+   ]
+  ]
+ },
+ {
+  "hz": "相反",
+  "py": "xiāngfǎn",
+  "pos": "liên từ / tính từ",
+  "vn": "trái lại; trái ngược",
+  "hv": "TƯƠNG PHẢN",
+  "use": "Dùng khi nêu một ý, một nhóm người NGƯỢC HẲN với điều vừa nói; hoặc nói hai thứ trái ngược nhau: ……。相反，…… (liên từ), A + 跟 / 和 + B + 相反, 正好相反, 相反的 + N (tính từ). Là tính từ / liên từ, KHÔNG mang tân ngữ: ✗ 他的意见相反我 → 他的意见跟我相反. Không tán thành ai → 反对 (HSK4).",
+  "tip": "相 (lẫn nhau) + 反 (又 bàn tay lật lại): hai bên lật ngược nhau. Hán Việt TƯƠNG PHẢN.",
+  "ph": [
+   [
+    "正好相反",
+    "zhènghǎo xiāngfǎn",
+    "ngược hẳn nhau"
+   ],
+   [
+    "相反，……",
+    "xiāngfǎn,……",
+    "trái lại, …"
+   ]
+  ],
+  "se": [
+   [
+    "我不讨厌下雨，相反，我很喜欢，因为很凉快。",
+    "Wǒ bù tǎoyàn xiàyǔ, xiāngfǎn, wǒ hěn xǐhuan, yīnwèi hěn liángkuai.",
+    "Tôi không ghét trời mưa, trái lại tôi rất thích, vì mát mẻ.",
+    "相反"
+   ],
+   [
+    "我们的性格正好相反，我爱说话，他很安静。",
+    "Wǒmen de xìnggé zhènghǎo xiāngfǎn, wǒ ài shuōhuà, tā hěn ānjìng.",
+    "Tính hai đứa ngược hẳn nhau: mình hay nói, cậu ấy rất trầm.",
+    "正好相反"
+   ]
+  ]
+ },
+ {
+  "hz": "轻松",
+  "py": "qīngsōng",
+  "pos": "tính từ · adj.",
+  "vn": "nhẹ nhõm, thoải mái",
+  "hv": "KHINH TÙNG",
+  "use": "Dùng khi lòng NHẸ NHÕM vì không có áp lực; hoặc công việc, cuộc sống, bản nhạc không gây mệt: 感觉 / 觉得 + 很 / 比较 + 轻松, 轻松的 + 工作 / 生活 / 音乐, 轻松地 + V. 轻松 là tính từ (trạng thái). Làm cho mình bớt căng → động từ 放松 (Bài 8): ✗ 听音乐可以轻松自己 → 听音乐可以放松自己. Vật nhẹ cân → 轻.",
+  "tip": "轻 (车 xe: xe không chở nặng) + 松 (nới lỏng, Bài 8 放松): xe nhẹ, dây nới → NHẸ NHÕM. Hán Việt KHINH TÙNG.",
+  "ph": [
+   [
+    "感觉比较轻松",
+    "gǎnjué bǐjiào qīngsōng",
+    "thấy khá nhẹ nhõm"
+   ],
+   [
+    "轻松的音乐",
+    "qīngsōng de yīnyuè",
+    "âm nhạc thư thái"
+   ]
+  ],
+  "se": [
+   [
+    "终于考完了，现在我感觉很轻松。",
+    "Zhōngyú kǎo wán le, xiànzài wǒ gǎnjué hěn qīngsōng.",
+    "Cuối cùng cũng thi xong, giờ tôi thấy nhẹ cả người.",
+    "感觉很轻松"
+   ],
+   [
+    "周末跟朋友一起爬山的时候，我觉得最轻松。",
+    "Zhōumò gēn péngyou yìqǐ páshān de shíhou, wǒ juéde zuì qīngsōng.",
+    "Lúc cùng bạn bè leo núi cuối tuần là lúc tôi thấy thoải mái nhất.",
+    "最轻松"
+   ]
+  ]
+ },
+ {
+  "hz": "说不定",
+  "py": "shuōbudìng",
+  "pos": "phó từ · adv.",
+  "vn": "biết đâu, có khi",
+  "hv": "THUYẾT BẤT ĐỊNH",
+  "use": "Dùng khi nói một việc CÓ KHẢ NĂNG mà mình không chắc, hay để động viên “biết đâu được” hoặc nhắc đề phòng: ……，说不定 + (S) + 会 / 能 + V, ……，说不定就……了. Không đặt trong câu hỏi: ✗ 明天说不定会下雨吗？ Có căn cứ để ước → 估计.",
+  "tip": "说 (nói) + 不定 (chưa định): nói cũng chưa định được → BIẾT ĐÂU. Hán Việt THUYẾT BẤT ĐỊNH.",
+  "ph": [
+   [
+    "说不定会下雨",
+    "shuōbudìng huì xiàyǔ",
+    "biết đâu trời sẽ mưa"
+   ],
+   [
+    "说不定就成功了",
+    "shuōbudìng jiù chénggōng le",
+    "biết đâu lại thành công"
+   ]
+  ],
+  "se": [
+   [
+    "你试着申请一下吧，说不定能拿到奖学金。",
+    "Nǐ shìzhe shēnqǐng yíxià ba, shuōbudìng néng nádào jiǎngxuéjīn.",
+    "Cậu cứ thử nộp đơn đi, biết đâu lại giành được học bổng.",
+    "说不定能拿到奖学金"
+   ],
+   [
+    "十年以后，我说不定会去中国工作。",
+    "Shí nián yǐhòu, wǒ shuōbudìng huì qù Zhōngguó gōngzuò.",
+    "Mười năm nữa, biết đâu tôi sẽ sang Trung Quốc làm việc.",
+    "说不定会去中国工作"
+   ]
+  ]
+ },
+ {
+  "hz": "详细",
+  "py": "xiángxì",
+  "pos": "tính từ · adj.",
+  "vn": "chi tiết, tỉ mỉ",
+  "hv": "TƯỜNG TẾ",
+  "use": "Dùng khi lời nói, bài viết, kế hoạch nói RÕ TỪNG ĐIỂM: 很 + 详细, 详细的 + 计划 / 时间表, 详细地 + 介绍, 说得很详细. 详细 tả lời nói, nội dung. NGƯỜI làm việc cẩn thận → 细心 (Bài 7) / 仔细 (Bài 14). “Chi tiết” danh từ → 细节 (Bài 15).",
+  "tip": "详 (讠 lời + 羊: kể kĩ từng con cừu) + 细 (nhỏ, kĩ): kể kĩ → chi tiết. Hán Việt TƯỜNG TẾ.",
+  "ph": [
+   [
+    "详细的时间表",
+    "xiángxì de shíjiānbiǎo",
+    "thời gian biểu chi tiết"
+   ],
+   [
+    "说得很详细",
+    "shuō de hěn xiángxì",
+    "nói rất tỉ mỉ"
+   ]
+  ],
+  "se": [
+   [
+    "然后按照详细的时间表去完成任务，觉得这样做更有把握。",
+    "Ránhòu ànzhào xiángxì de shíjiānbiǎo qù wánchéng rènwu, juéde zhèyàng zuò gèng yǒu bǎwò.",
+    "Rồi làm việc theo thời gian biểu chi tiết, thấy làm như vậy chắc chắn hơn.",
+    "详细的时间表"
+   ],
+   [
+    "你能说得详细一点儿吗？",
+    "Nǐ néng shuō de xiángxì yìdiǎnr ma?",
+    "Cậu nói chi tiết hơn một chút được không?",
+    "详细"
+   ]
+  ]
+ },
+ {
+  "hz": "时间表",
+  "py": "shíjiānbiǎo",
+  "pos": "danh từ · n.",
+  "vn": "thời gian biểu, lịch",
+  "hv": "THỜI GIAN BIỂU",
+  "use": "Dùng khi nói BẢNG ghi giờ nào làm việc gì (học, họp, tàu xe): 做 / 看 + 时间表, 按照时间表 + V, 一张时间表. 表 có nghĩa “bảng”, cũng là “đồng hồ đeo tay” (手表). Kế hoạch nói chung → 计划 (Bài 7).",
+  "tip": "时间 (thời gian) + 表 (bảng): bảng thời gian. Hán Việt THỜI GIAN BIỂU.",
+  "ph": [
+   [
+    "做时间表",
+    "zuò shíjiānbiǎo",
+    "lập thời gian biểu"
+   ],
+   [
+    "按照时间表学习",
+    "ànzhào shíjiānbiǎo xuéxí",
+    "học theo thời gian biểu"
+   ]
+  ],
+  "se": [
+   [
+    "然后按照详细的时间表去完成任务。",
+    "Ránhòu ànzhào xiángxì de shíjiānbiǎo qù wánchéng rènwu.",
+    "Rồi hoàn thành công việc theo thời gian biểu chi tiết.",
+    "时间表"
+   ],
+   [
+    "你把会议的时间表发给我吧。",
+    "Nǐ bǎ huìyì de shíjiānbiǎo fāgěi wǒ ba.",
+    "Cậu gửi cho mình lịch họp nhé.",
+    "时间表"
+   ]
+  ]
+ },
+ {
+  "hz": "部分",
+  "py": "bùfen",
+  "pos": "danh từ · n.",
+  "vn": "phần, một phần",
+  "hv": "BỘ PHẬN",
+  "use": "Dùng khi nói MỘT PHẦN trong cái chung (người, sách, thời gian): 一部分 + N, 大部分 + N, 这 / 前 / 后 + 部分. 分 đọc nhẹ: bùfen. Phòng ban trong công ty → 部门 (Bài 15), không dùng 部分.",
+  "tip": "部 (phần) + 分 (chia): phần được chia ra. Hán Việt BỘ PHẬN.",
+  "ph": [
+   [
+    "一部分人",
+    "yí bùfen rén",
+    "một bộ phận người, một số người"
+   ],
+   [
+    "大部分时间",
+    "dà bùfen shíjiān",
+    "phần lớn thời gian"
+   ]
+  ],
+  "se": [
+   [
+    "相反，也有一部分人不爱做计划。",
+    "Xiāngfǎn, yě yǒu yí bùfen rén bú ài zuò jìhuà.",
+    "Ngược lại, cũng có một số người không thích lập kế hoạch.",
+    "一部分人"
+   ],
+   [
+    "我大部分时间都在学习。",
+    "Wǒ dà bùfen shíjiān dōu zài xuéxí.",
+    "Phần lớn thời gian mình đều học.",
+    "大部分时间"
+   ]
+  ]
+ },
+ {
+  "hz": "标准",
+  "py": "biāozhǔn",
+  "pos": "tính từ / danh từ",
+  "vn": "chuẩn; tiêu chuẩn",
+  "hv": "TIÊU CHUẨN",
+  "use": "Dùng khi nói ĐÚNG CHUẨN (phát âm, đáp án); hoặc mức đặt ra để so, để chọn: 很 + 标准, 标准答案, 达到 + 标准, ……的标准. Đúng GIỜ → 准时 (Bài 11): ✗ 他来得很标准 → 他来得很准时. Trình độ cao thấp → 水平.",
+  "tip": "标 (木 gỗ: cọc mốc, như 目标) + 准 (chuẩn): cái mốc để so. Hán Việt TIÊU CHUẨN.",
+  "ph": [
+   [
+    "标准答案",
+    "biāozhǔn dá’àn",
+    "đáp án chuẩn"
+   ],
+   [
+    "说得很标准",
+    "shuō de hěn biāozhǔn",
+    "nói rất chuẩn"
+   ]
+  ],
+  "se": [
+   [
+    "其实，事前做计划是好是坏没有标准答案。",
+    "Qíshí, shìqián zuò jìhuà shì hǎo shì huài méiyǒu biāozhǔn dá’àn.",
+    "Thực ra, lập kế hoạch trước là tốt hay xấu thì không có đáp án chuẩn.",
+    "标准答案"
+   ],
+   [
+    "她的普通话说得很标准。",
+    "Tā de pǔtōnghuà shuō de hěn biāozhǔn.",
+    "Tiếng phổ thông của cô ấy nói rất chuẩn.",
+    "说得很标准"
+   ]
+  ]
+ },
+ {
+  "hz": "严格",
+  "py": "yángé",
+  "pos": "tính từ · adj.",
+  "vn": "nghiêm khắc, nghiêm ngặt",
+  "hv": "NGHIÊM CÁCH",
+  "use": "Dùng khi nói YÊU CẦU cao, làm đúng từng li (thầy cô, quy định, kế hoạch): 对 + người + 很严格, 严格按照 + N + V, 严格的 + 要求 / 规定. 严格 = yêu cầu chặt; 严重 (Bài 6) = tình hình nặng, nghiêm trọng: ✗ 老师很严重. Đề cương ghi thêm động từ (严格纪律 — siết chặt kỷ luật), ít dùng.",
+  "tip": "严 (chặt, Bài 6 严重) + 格 (木 gỗ + 各: ô, khuôn, Bài 2 价格): chặt như trong khuôn. Hán Việt NGHIÊM CÁCH.",
+  "ph": [
+   [
+    "严格按照计划",
+    "yángé ànzhào jìhuà",
+    "nghiêm ngặt theo kế hoạch"
+   ],
+   [
+    "对学生很严格",
+    "duì xuésheng hěn yángé",
+    "rất nghiêm khắc với học sinh"
+   ]
+  ],
+  "se": [
+   [
+    "严格按照计划做事，常常能取得不错的效果。",
+    "Yángé ànzhào jìhuà zuòshì, chángcháng néng qǔdé búcuò de xiàoguǒ.",
+    "Làm việc đúng theo kế hoạch thường đạt hiệu quả khá tốt.",
+    "严格按照计划"
+   ],
+   [
+    "我们老师对学生很严格，大家都按时交作业。",
+    "Wǒmen lǎoshī duì xuésheng hěn yángé, dàjiā dōu ànshí jiāo zuòyè.",
+    "Cô giáo mình rất nghiêm, mọi người đều nộp bài đúng hạn.",
+    "对学生很严格"
+   ]
+  ]
+ },
+ {
+  "hz": "取得",
+  "py": "qǔdé",
+  "pos": "động từ · v.",
+  "vn": "đạt được, giành được",
+  "hv": "THỦ ĐẮC",
+  "use": "Dùng khi qua cố gắng mà ĐẠT ĐƯỢC thành tích, hiệu quả, thành công: 取得 + 成绩 / 成功 / 效果, 取得了 + (很好的) + N. Tân ngữ là điều trừu tượng tốt đẹp. Giải thưởng, cơ hội → 获得 (Bài 1) hay hơn. Nhận đồ vật → 收到 / 拿到.",
+  "tip": "取 (lấy) + 得 (được): lấy được về tay. Hán Việt THỦ ĐẮC.",
+  "ph": [
+   [
+    "取得成功",
+    "qǔdé chénggōng",
+    "giành được thành công"
+   ],
+   [
+    "取得好成绩",
+    "qǔdé hǎo chéngjì",
+    "đạt thành tích tốt"
+   ]
+  ],
+  "se": [
+   [
+    "严格按照计划做事，常常能取得不错的效果。",
+    "Yángé ànzhào jìhuà zuòshì, chángcháng néng qǔdé búcuò de xiàoguǒ.",
+    "Làm việc đúng theo kế hoạch thường đạt hiệu quả khá tốt.",
+    "取得不错的效果"
+   ],
+   [
+    "经过努力，他取得了很好的成绩。",
+    "Jīngguò nǔlì, tā qǔdé le hěn hǎo de chéngjì.",
+    "Nhờ cố gắng, anh ấy đạt thành tích rất tốt.",
+    "取得"
+   ]
+  ]
+ },
+ {
+  "hz": "灵活",
+  "py": "línghuó",
+  "pos": "tính từ · adj.",
+  "vn": "linh hoạt",
+  "hv": "LINH HOẠT",
+  "use": "Dùng khi nói BIẾT ĐỔI theo tình hình, không cứng nhắc; hoặc tay chân, đầu óc nhanh nhẹn: 很 + 灵活, 灵活地 + V, 灵活 + 安排 / 调整. ◇ Ngoài cấp (HSK5; 词语表 cuối sách đánh *). Dùng giống tiếng Việt.",
+  "tip": "灵 (nhanh nhạy) + 活 (sống động): sống động, nhanh nhạy → linh hoạt. Hán Việt LINH HOẠT.",
+  "ph": [
+   [
+    "灵活调整",
+    "línghuó tiáozhěng",
+    "điều chỉnh linh hoạt"
+   ],
+   [
+    "灵活安排时间",
+    "línghuó ānpái shíjiān",
+    "sắp xếp thời gian linh hoạt"
+   ]
+  ],
+  "se": [
+   [
+    "只要既能按时完成任务，又能根据情况灵活调整，就是适合自己的方式。",
+    "Zhǐyào jì néng ànshí wánchéng rènwu, yòu néng gēnjù qíngkuàng línghuó tiáozhěng, jiùshì shìhé zìjǐ de fāngshì.",
+    "Chỉ cần vừa xong việc đúng hạn, vừa điều chỉnh linh hoạt theo tình hình, thì đó là cách hợp với mình.",
+    "灵活调整"
+   ],
+   [
+    "我们公司的上班时间很灵活。",
+    "Wǒmen gōngsī de shàngbān shíjiān hěn línghuó.",
+    "Giờ làm ở công ty mình rất linh hoạt.",
+    "灵活"
+   ]
+  ]
+ },
+ {
+  "hz": "却",
+  "py": "què",
+  "pos": "phó từ · adv.",
+  "vn": "lại, mà lại (trái với điều tưởng)",
+  "hv": "KHƯỚC",
+  "use": "Dùng khi vế sau TRÁI với điều người ta tưởng ở vế trước — kể, viết gọn, hơi bất ngờ: ……，(S) + 却 + V / Adj, 虽然……，S + 却……. Là phó từ, đứng SAU chủ ngữ: ✗ 却他不去 → 他却不去. Liên từ 但是 / 可是 thì đứng TRƯỚC chủ ngữ.",
+  "tip": "去 (đi) + 卩 (hình người quỳ): đang định đi thì lại khựng → MÀ LẠI. Hán Việt KHƯỚC.",
+  "ph": [
+   [
+    "却突然出现新情况",
+    "què tūrán chūxiàn xīn qíngkuàng",
+    "vậy mà bỗng xảy ra tình huống mới"
+   ],
+   [
+    "性格却完全不同",
+    "xìnggé què wánquán bùtóng",
+    "tính cách lại hoàn toàn khác"
+   ]
+  ],
+  "se": [
+   [
+    "弟弟很少复习，却每次都考得很好。",
+    "Dìdi hěnshǎo fùxí, què měi cì dōu kǎo de hěn hǎo.",
+    "Em trai ít khi ôn bài, vậy mà lần nào cũng thi tốt.",
+    "却每次都考得很好"
+   ],
+   [
+    "我很想学游泳，却一直没有时间。",
+    "Wǒ hěn xiǎng xué yóuyǒng, què yìzhí méiyǒu shíjiān.",
+    "Tôi rất muốn học bơi, mà mãi vẫn không có thời gian.",
+    "却一直没有时间"
+   ]
+  ]
+ },
+ {
+  "hz": "不得不",
+  "py": "bùdébù",
+  "pos": "phó từ · adv.",
+  "vn": "buộc phải, không thể không",
+  "hv": "BẤT ĐẮC BẤT",
+  "use": "Dùng khi hoàn cảnh ÉP mình làm một việc vốn KHÔNG muốn làm: S + 不得不 + V, ……，让 + người + 不得不 + V. 得 đọc dé. Đã gặp ở Bài 12 (双重否定). Không dùng cho việc mình thích: ✗ 放假了，我不得不去旅行 → 放假了，我要去旅行.",
+  "tip": "不得 (không được) + 不 (không làm): không làm thì không được → BUỘC PHẢI. Hán Việt BẤT ĐẮC BẤT.",
+  "ph": [
+   [
+    "不得不改变计划",
+    "bùdébù gǎibiàn jìhuà",
+    "buộc phải thay đổi kế hoạch"
+   ],
+   [
+    "不得不请假",
+    "bùdébù qǐng jià",
+    "buộc phải xin nghỉ"
+   ]
+  ],
+  "se": [
+   [
+    "我的腿很疼，不得不休息一个月。",
+    "Wǒ de tuǐ hěn téng, bùdébù xiūxi yí gè yuè.",
+    "Chân tôi rất đau, buộc phải nghỉ một tháng.",
+    "不得不休息一个月"
+   ],
+   [
+    "我不喜欢早起，但为了上班不得不六点起床。",
+    "Wǒ bù xǐhuan zǎoqǐ, dàn wèile shàngbān bùdébù liù diǎn qǐchuáng.",
+    "Tôi không thích dậy sớm, nhưng vì đi làm nên buộc phải sáu giờ dậy.",
+    "不得不六点起床"
+   ]
+  ]
+ },
+ {
+  "hz": "约",
+  "py": "yuē",
+  "pos": "động từ · v.",
+  "vn": "hẹn; (phó từ) khoảng",
+  "hv": "ƯỚC",
+  "use": "Dùng khi HẸN trước với ai để gặp, ăn, đi đâu: 约 + người + V (约你喝咖啡), 跟 / 和 + người + 约好 + (thời gian) + V. 约 là động từ. Danh từ “buổi hẹn” → 约会: ✗ 我有一个约 → 我有一个约会. 约 + số (khoảng) ≈ 大约, văn viết — bài này chỉ dạy động từ.",
+  "tip": "纟 (sợi tơ) + 勺 (cái muôi): lấy sợi dây buộc lời hứa lại → HẸN. Hán Việt ƯỚC.",
+  "ph": [
+   [
+    "约好见朋友",
+    "yuēhǎo jiàn péngyou",
+    "hẹn gặp bạn"
+   ],
+   [
+    "约你喝咖啡",
+    "yuē nǐ hē kāfēi",
+    "hẹn bạn đi uống cà phê"
+   ]
+  ],
+  "se": [
+   [
+    "我现在要去上班，周末我约你一起吃饭吧。",
+    "Wǒ xiànzài yào qù shàngbān, zhōumò wǒ yuē nǐ yìqǐ chīfàn ba.",
+    "Giờ mình phải đi làm, cuối tuần mình hẹn cậu đi ăn nhé.",
+    "约你一起吃饭"
+   ],
+   [
+    "周末我喜欢约同事去打羽毛球。",
+    "Zhōumò wǒ xǐhuan yuē tóngshì qù dǎ yǔmáoqiú.",
+    "Cuối tuần tôi thích rủ đồng nghiệp đi đánh cầu lông.",
+    "约同事去打羽毛球"
+   ]
+  ]
+ },
+ {
+  "hz": "失望",
+  "py": "shīwàng",
+  "pos": "tính từ / động từ",
+  "vn": "thất vọng",
+  "hv": "THẤT VỌNG",
+  "use": "Dùng khi kết quả hoặc người nào đó KHÔNG NHƯ mình mong, lòng hụt hẫng: 对 + người / việc + (很) 失望, 让 + người + (感到) 失望, 有点儿 / 很 + 失望. “Thất vọng về ai” → 对……失望: ✗ 我很失望你 → 我对你很失望. Đau lòng vì mất mát, bị đối xử tệ → 伤心 (Bài 12).",
+  "tip": "失 (mất, Bài 8 失去) + 望 (mong, như 希望): mất điều đang mong → THẤT VỌNG. Hán Việt THẤT VỌNG.",
+  "ph": [
+   [
+    "让人感到失望",
+    "ràng rén gǎndào shīwàng",
+    "khiến người ta thất vọng"
+   ],
+   [
+    "对结果很失望",
+    "duì jiéguǒ hěn shīwàng",
+    "rất thất vọng về kết quả"
+   ]
+  ],
+  "se": [
+   [
+    "网上都说那家饭馆很好，可是菜很一般，我很失望。",
+    "Wǎngshàng dōu shuō nà jiā fànguǎn hěn hǎo, kěshì cài hěn yìbān, wǒ hěn shīwàng.",
+    "Trên mạng ai cũng khen quán đó, mà món ăn bình thường thôi, tôi rất thất vọng.",
+    "很失望"
+   ],
+   [
+    "努力了很久却没考好，会让我很失望。",
+    "Nǔlì le hěn jiǔ què méi kǎo hǎo, huì ràng wǒ hěn shīwàng.",
+    "Cố gắng bao lâu mà vẫn thi không tốt sẽ khiến tôi rất thất vọng.",
+    "很失望"
+   ]
+  ]
+ },
+ {
+  "hz": "接受",
+  "py": "jiēshòu",
+  "pos": "động từ · v.",
+  "vn": "chấp nhận, tiếp nhận",
+  "hv": "TIẾP THỤ",
+  "use": "Dùng khi trong lòng ĐỒNG Ý NHẬN điều người khác đưa ra (ý kiến, lời mời) hoặc điều không đổi được (kết quả, thay đổi): 接受 + 变化 / 建议 / 批评 / 结果, 很难接受. Cầm được thư, tin nhắn, hàng → 收到: ✗ 我接受了你的短信 → 我收到了你的短信.",
+  "tip": "接 (扌 tay đón) + 受 (trên 爫 tay trao, dưới 又 tay nhận): đưa tay ra đón nhận. Hán Việt TIẾP THỤ.",
+  "ph": [
+   [
+    "接受变化",
+    "jiēshòu biànhuà",
+    "chấp nhận thay đổi"
+   ],
+   [
+    "接受建议",
+    "jiēshòu jiànyì",
+    "tiếp nhận góp ý"
+   ]
+  ],
+  "se": [
+   [
+    "谢谢老师，我接受您的建议，马上改。",
+    "Xièxie lǎoshī, wǒ jiēshòu nín de jiànyì, mǎshàng gǎi.",
+    "Em cảm ơn cô, em xin nhận góp ý của cô và sửa ngay.",
+    "接受您的建议"
+   ],
+   [
+    "只要他说得对，我就能接受。",
+    "Zhǐyào tā shuō de duì, wǒ jiù néng jiēshòu.",
+    "Chỉ cần anh ấy nói đúng, tôi đều có thể chấp nhận.",
+    "能接受"
+   ]
+  ]
+ },
+ {
+  "hz": "一切",
+  "py": "yíqiè",
+  "pos": "đại từ · pron.",
+  "vn": "tất cả, mọi thứ",
+  "hv": "NHẤT THIẾT",
+  "use": "Dùng khi nói TOÀN BỘ mọi việc, mọi thứ, không trừ cái nào: 一切 + 都 + Adj / V, 一切 + N, V + 一切. Bẫy Hán–Việt: “nhất thiết phải” tiếng Việt → 一定要 / 必须. Đi với 都. 一 đọc yí trước thanh 4.",
+  "tip": "一 (một) + 切 (cắt): gom hết mọi miếng đã cắt lại làm một → tất cả. Hán Việt NHẤT THIẾT.",
+  "ph": [
+   [
+    "一切都很顺利",
+    "yíqiè dōu hěn shùnlì",
+    "mọi thứ đều suôn sẻ"
+   ],
+   [
+    "准备好一切",
+    "zhǔnbèi hǎo yíqiè",
+    "chuẩn bị xong mọi thứ"
+   ]
+  ],
+  "se": [
+   [
+    "有时候，你准备好了一切，却突然出现了新情况。",
+    "Yǒushíhou, nǐ zhǔnbèi hǎo le yíqiè, què tūrán chūxiàn le xīn qíngkuàng.",
+    "Có lúc bạn đã chuẩn bị xong mọi thứ, vậy mà bỗng có tình huống mới.",
+    "一切"
+   ],
+   [
+    "我在这儿一切都好，你们放心吧。",
+    "Wǒ zài zhèr yíqiè dōu hǎo, nǐmen fàngxīn ba.",
+    "Con ở đây mọi thứ đều ổn, bố mẹ yên tâm nhé.",
+    "一切"
+   ]
+  ]
+ },
+ {
+  "hz": "不便",
+  "py": "búbiàn",
+  "pos": "tính từ / động từ",
+  "vn": "bất tiện; không tiện (làm gì)",
+  "hv": "BẤT TIỆN",
+  "use": "Dùng khi nói điều gây PHIỀN, không thuận tiện (thông báo, văn viết); hoặc KHÔNG TIỆN làm gì: 给 + người + 带来 + 不便, 很 / 有些 + 不便, 不便 + V. Trang trọng, hay gặp trong thông báo; nói thường → 不方便. 便 đọc biàn (≠ 便宜 piányi).",
+  "tip": "不 (không) + 便 (tiện, như 方便): không tiện. Hán Việt BẤT TIỆN.",
+  "ph": [
+   [
+    "带来不便",
+    "dàilái búbiàn",
+    "gây bất tiện"
+   ],
+   [
+    "不便回答",
+    "búbiàn huídá",
+    "không tiện trả lời"
+   ]
+  ],
+  "se": [
+   [
+    "虽然变化经常打乱计划，给我们带来不便，甚至让人感到失望。",
+    "Suīrán biànhuà jīngcháng dǎluàn jìhuà, gěi wǒmen dàilái búbiàn, shènzhì ràng rén gǎndào shīwàng.",
+    "Tuy thay đổi hay làm xáo trộn kế hoạch, gây bất tiện, thậm chí khiến người ta thất vọng.",
+    "带来不便"
+   ],
+   [
+    "这是别人的事，我不便多说。",
+    "Zhè shì biérén de shì, wǒ búbiàn duō shuō.",
+    "Đây là chuyện của người khác, mình không tiện nói nhiều.",
+    "不便"
+   ]
+  ]
+ },
+ {
+  "hz": "也许",
+  "py": "yěxǔ",
+  "pos": "phó từ · adv.",
+  "vn": "có lẽ",
+  "hv": "DÃ HỨA",
+  "use": "Dùng khi ĐOÁN một cách nhẹ nhàng, không chắc, dùng cả nói lẫn viết: 也许 + câu, S + 也许 + 会 / 能 / 已经 + V. 也许 trung tính; 说不定 khẩu ngữ hơn, hay để động viên; 恐怕 (Bài 2) là lo điều không hay.",
+  "tip": "也 (cũng) + 许 (cho phép, Bài 12 允许): cũng có thể cho là thế → CÓ LẼ. Hán Việt DÃ HỨA.",
+  "ph": [
+   [
+    "也许会下雨",
+    "yěxǔ huì xiàyǔ",
+    "có lẽ trời sẽ mưa"
+   ],
+   [
+    "他也许忘了",
+    "tā yěxǔ wàng le",
+    "có lẽ anh ấy quên rồi"
+   ]
+  ],
+  "se": [
+   [
+    "但这些变化也许会给生活带来新的可能。",
+    "Dàn zhèxiē biànhuà yěxǔ huì gěi shēnghuó dàilái xīn de kěnéng.",
+    "Nhưng những thay đổi ấy có lẽ sẽ đem đến khả năng mới cho cuộc sống.",
+    "也许"
+   ],
+   [
+    "他没接电话，也许在开会。",
+    "Tā méi jiē diànhuà, yěxǔ zài kāihuì.",
+    "Anh ấy không nghe máy, có lẽ đang họp.",
+    "也许"
+   ]
+  ]
+ },
+ {
+  "hz": "逛",
+  "py": "guàng",
+  "pos": "động từ · v.",
+  "vn": "dạo, đi dạo (phố, cửa hàng)",
+  "hv": "CUỐNG",
+  "use": "Dùng khi ĐI DẠO xem ngắm (phố, cửa hàng, công viên), không có mục đích gấp: 逛 + 商场 / 公园 / 书店, 逛了逛, 去逛逛. Mang tân ngữ chỉ nơi: 逛商场. Đi bộ cho khoẻ → 散步 (Bài 11), không mang tân ngữ.",
+  "tip": "辶 (bước đi) + 狂 (tha hồ): tha hồ bước đi → DẠO chơi. Hán Việt CUỐNG.",
+  "ph": [
+   [
+    "逛商场",
+    "guàng shāngchǎng",
+    "dạo trung tâm thương mại"
+   ],
+   [
+    "出去逛逛",
+    "chūqù guàngguang",
+    "ra ngoài dạo một vòng"
+   ]
+  ],
+  "se": [
+   [
+    "于是在家门口的小公园逛了逛，发现那里也很有趣。",
+    "Yúshì zài jiā ménkǒu de xiǎo gōngyuán guàng le guàng, fāxiàn nàlǐ yě hěn yǒuqù.",
+    "Thế là dạo một vòng công viên nhỏ trước nhà, thấy ở đó cũng thú vị.",
+    "逛"
+   ],
+   [
+    "下班以后，我们去书店逛逛吧。",
+    "Xiàbān yǐhòu, wǒmen qù shūdiàn guàngguang ba.",
+    "Tan làm bọn mình đi dạo hiệu sách nhé.",
+    "逛"
+   ]
+  ]
+ },
+ {
+  "hz": "有趣",
+  "py": "yǒuqù",
+  "pos": "tính từ · adj.",
+  "vn": "thú vị, hay",
+  "hv": "HỮU THÚ",
+  "use": "Dùng khi khen chuyện, sách, người, nơi chốn GỢI HỨNG, làm mình thích: 很 / 特别 + 有趣, 有趣的 + 故事 / 人 / 书. Gần với 有意思 (HSK2), hay viết hơn. Nói MÌNH thích gì → 对……感兴趣, không nói 我很有趣看书.",
+  "tip": "有 (có) + 趣 (走 đi + 取 lấy: đi tìm lấy cái vui): có cái vui → thú vị. Hán Việt HỮU THÚ.",
+  "ph": [
+   [
+    "很有趣",
+    "hěn yǒuqù",
+    "rất thú vị"
+   ],
+   [
+    "有趣的故事",
+    "yǒuqù de gùshì",
+    "câu chuyện thú vị"
+   ]
+  ],
+  "se": [
+   [
+    "发现那里也很有趣。",
+    "Fāxiàn nàlǐ yě hěn yǒuqù.",
+    "Thấy ở đó cũng rất thú vị.",
+    "很有趣"
+   ],
+   [
+    "他讲的故事很有趣，孩子们都喜欢听。",
+    "Tā jiǎng de gùshì hěn yǒuqù, háizimen dōu xǐhuan tīng.",
+    "Chuyện anh ấy kể rất thú vị, bọn trẻ đều thích nghe.",
+    "很有趣"
+   ]
+  ]
+ },
+ {
+  "hz": "观看",
+  "py": "guānkàn",
+  "pos": "động từ · v.",
+  "vn": "xem, theo dõi",
+  "hv": "QUAN KHÁN",
+  "use": "Dùng khi VIẾT hoặc thông báo về việc XEM phim, trận đấu, buổi diễn: 观看 + 电影 / 比赛 / 演出 / 节目. Trang trọng; nói thường → 看. Không dùng cho sách báo: ✗ 观看书 → 看书.",
+  "tip": "观 (又 + 见 thấy: nhìn kĩ, Bài 8 参观) + 看 (xem): xem. Hán Việt QUAN KHÁN.",
+  "ph": [
+   [
+    "观看比赛",
+    "guānkàn bǐsài",
+    "xem thi đấu"
+   ],
+   [
+    "观看演出",
+    "guānkàn yǎnchū",
+    "xem biểu diễn"
+   ]
+  ],
+  "se": [
+   [
+    "没见到朋友，于是在家观看了一部电影，心情也变得很愉快。",
+    "Méi jiàndào péngyou, yúshì zàijiā guānkàn le yí bù diànyǐng, xīnqíng yě biàn de hěn yúkuài.",
+    "Không gặp được bạn, thế là ở nhà xem một bộ phim, lòng cũng vui hẳn lên.",
+    "观看"
+   ],
+   [
+    "昨天有很多人来观看这场比赛。",
+    "Zuótiān yǒu hěn duō rén lái guānkàn zhè chǎng bǐsài.",
+    "Hôm qua có rất nhiều người đến xem trận đấu này.",
+    "观看"
+   ]
+  ]
+ },
+ {
+  "hz": "部",
+  "py": "bù",
+  "pos": "lượng từ · m.",
+  "vn": "bộ, cuốn (lượng từ)",
+  "hv": "BỘ",
+  "use": "Dùng khi ĐẾM phim, phim truyền hình, tác phẩm dài: 一 / 这 / 那 + 部 + 电影 / 小说 / 手机. Đã gặp 部 “bộ phận” ở Bài 6 và 部门 (Bài 15); ở đây là LƯỢNG TỪ. Sách thường → 本; một buổi chiếu, trận đấu → 场.",
+  "tip": "部 (立 + 口 + 阝: phần, bộ): một bộ trọn vẹn. Hán Việt BỘ.",
+  "ph": [
+   [
+    "一部电影",
+    "yí bù diànyǐng",
+    "một bộ phim"
+   ],
+   [
+    "这部小说",
+    "zhè bù xiǎoshuō",
+    "cuốn tiểu thuyết này"
+   ]
+  ],
+  "se": [
+   [
+    "于是在家观看了一部电影。",
+    "Yúshì zàijiā guānkàn le yí bù diànyǐng.",
+    "Thế là ở nhà xem một bộ phim.",
+    "一部电影"
+   ],
+   [
+    "这部电影我已经看过三遍了。",
+    "Zhè bù diànyǐng wǒ yǐjīng kànguo sān biàn le.",
+    "Bộ phim này mình đã xem ba lần rồi.",
+    "部"
+   ]
+  ]
+ },
+ {
+  "hz": "无法",
+  "py": "wúfǎ",
+  "pos": "động từ · v.",
+  "vn": "không thể, không có cách nào",
+  "hv": "VÔ PHÁP",
+  "use": "Dùng khi VIẾT hoặc nói trang trọng rằng KHÔNG CÓ CÁCH làm được việc gì: S + 无法 + V (hai âm tiết), 让 + người + 无法 + V. Nói thường → 不能 / 没办法. Phía sau là động từ hai âm tiết (✗ 无法去 nghe cụt → 不能去).",
+  "tip": "无 (không, Bài 11 无聊) + 法 (cách, như 办法): không có cách. Hán Việt VÔ PHÁP.",
+  "ph": [
+   [
+    "无法参加",
+    "wúfǎ cānjiā",
+    "không thể tham gia"
+   ],
+   [
+    "无法解决",
+    "wúfǎ jiějué",
+    "không có cách giải quyết"
+   ]
+  ],
+  "se": [
+   [
+    "生活中很多变化是无法提前知道的。",
+    "Shēnghuó zhōng hěn duō biànhuà shì wúfǎ tíqián zhīdào de.",
+    "Trong cuộc sống, có nhiều thay đổi không thể biết trước.",
+    "无法提前知道"
+   ],
+   [
+    "我明天有事，无法参加会议。",
+    "Wǒ míngtiān yǒu shì, wúfǎ cānjiā huìyì.",
+    "Ngày mai tôi có việc, không thể dự họp.",
+    "无法参加"
+   ]
+  ]
+ }
+]

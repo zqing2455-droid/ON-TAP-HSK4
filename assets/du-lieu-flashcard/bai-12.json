@@ -1,0 +1,1507 @@
+[
+ {
+  "hz": "适合",
+  "py": "shìhé",
+  "pos": "động từ · v.",
+  "vn": "hợp với, thích hợp với",
+  "hv": "THÍCH HỢP",
+  "use": "Dùng khi nhận xét một món đồ, màu sắc, công việc, nơi ở HỢP hay KHÔNG HỢP VỚI AI (nói rõ người đó ngay sau động từ): S + (很 / 不太 / 不怎么) 适合 + người, 适合 + người + V. Động từ, có tân ngữ: 适合你. 合适 (HSK3) là tính từ, KHÔNG mang tân ngữ: ✗ 这个颜色很合适你 → 很适合你 / 对你很合适.",
+  "tip": "适 (辶 bước đi + 舌 lưỡi) + 合 (khớp lại): chân đi vừa, miệng nếm vừa, khớp với MÌNH. Hán Việt THÍCH HỢP.",
+  "ph": [
+   [
+    "不怎么适合她",
+    "bù zěnme shìhé tā",
+    "không hợp với bà lắm"
+   ],
+   [
+    "适合老人穿",
+    "shìhé lǎorén chuān",
+    "hợp cho người già mặc"
+   ]
+  ],
+  "se": [
+   [
+    "你喜欢跟人聊天儿，这个工作很适合你。",
+    "Nǐ xǐhuan gēn rén liáotiānr, zhège gōngzuò hěn shìhé nǐ.",
+    "Cậu thích trò chuyện với mọi người, công việc này rất hợp với cậu.",
+    "适合"
+   ],
+   [
+    "我喜欢孩子，我觉得当老师很适合我。",
+    "Wǒ xǐhuan háizi, wǒ juéde dāng lǎoshī hěn shìhé wǒ.",
+    "Tôi thích trẻ con, tôi thấy làm giáo viên rất hợp với mình.",
+    "适合"
+   ]
+  ]
+ },
+ {
+  "hz": "质量",
+  "py": "zhìliàng",
+  "pos": "danh từ · n.",
+  "vn": "chất lượng",
+  "hv": "CHẤT LƯỢNG",
+  "use": "Dùng khi đánh giá một món hàng, bữa ăn, giấc ngủ… TỐT hay KÉM ở bên trong (bền, kĩ, đáng tin), không phải đẹp hay xấu: 质量 + 好 / 不错 / 差 / 有问题, N + 的质量, 保证 / 提高 + 质量. 质量 là danh từ, cần tính từ theo sau: ✗ 这件衣服很质量 → 质量很好. Nói kiểu dáng bên ngoài → 样子.",
+  "tip": "质 (trên che, dưới 贝 tiền: thứ đáng tiền ở bên trong) + 量 (đo): đo xem bên trong đáng giá bao nhiêu. Hán Việt CHẤT LƯỢNG.",
+  "ph": [
+   [
+    "质量特别好",
+    "zhìliàng tèbié hǎo",
+    "chất lượng rất tốt"
+   ],
+   [
+    "质量有问题",
+    "zhìliàng yǒu wèntí",
+    "chất lượng có vấn đề"
+   ]
+  ],
+  "se": [
+   [
+    "便宜的东西，要先看看质量怎么样。",
+    "Piányi de dōngxi, yào xiān kànkan zhìliàng zěnmeyàng.",
+    "Đồ rẻ thì phải xem chất lượng thế nào trước đã.",
+    "质量"
+   ],
+   [
+    "我更重视质量，质量好的东西能用很多年。",
+    "Wǒ gèng zhòngshì zhìliàng, zhìliàng hǎo de dōngxi néng yòng hěn duō nián.",
+    "Tôi coi trọng chất lượng hơn, đồ chất lượng tốt dùng được nhiều năm.",
+    "质量"
+   ]
+  ]
+ },
+ {
+  "hz": "打折",
+  "py": "dǎzhé",
+  "pos": "động từ · v.",
+  "vn": "giảm giá",
+  "hv": "ĐẢ CHIẾT",
+  "use": "Dùng khi cửa hàng GIẢM GIÁ theo phần của giá gốc; khi hỏi người bán có giảm không: (店 / 东西) + 打折, 打 + số + 折, 全场打折, 能打折吗？. BẪY SỐ: 打七折 = trả 70% (giảm 30%), KHÔNG phải giảm 70%. Con số đứng GIỮA: ✗ 打折七 → 打七折.",
+  "tip": "打 + 折 (扌 tay + 斤 rìu: tay cầm rìu chặt gãy): chặt bớt một khúc của giá tiền. Hán Việt ĐẢ CHIẾT.",
+  "ph": [
+   [
+    "全场打七折",
+    "quánchǎng dǎ qī zhé",
+    "toàn bộ cửa hàng giảm còn 70%"
+   ],
+   [
+    "正在打折",
+    "zhèngzài dǎzhé",
+    "đang giảm giá"
+   ]
+  ],
+  "se": [
+   [
+    "别急，这家店周末打折，我们等两天再买吧。",
+    "Bié jí, zhè jiā diàn zhōumò dǎzhé, wǒmen děng liǎng tiān zài mǎi ba.",
+    "Đừng vội, cửa hàng này cuối tuần giảm giá, đợi hai hôm nữa hãy mua.",
+    "周末打折"
+   ],
+   [
+    "商场打折的时候，我一般买衣服和鞋。",
+    "Shāngchǎng dǎzhé de shíhou, wǒ yìbān mǎi yīfu hé xié.",
+    "Lúc trung tâm thương mại giảm giá, tôi thường mua quần áo và giày.",
+    "商场打折的时候"
+   ]
+  ]
+ },
+ {
+  "hz": "值",
+  "py": "zhí",
+  "pos": "tính từ / động từ",
+  "vn": "đáng (tiền, công); trị giá",
+  "hv": "TRỊ",
+  "use": "Dùng khi cân TIỀN / CÔNG bỏ ra với thứ nhận được rồi kết luận ĐÁNG hay KHÔNG ĐÁNG; hoặc nói vật trị giá bao nhiêu: 很 / 挺 / 太 + 值 (的 / 了), 不值, 值 + số tiền / 多少钱. 值 tự làm vị ngữ, đứng cuối (太值了). “Đáng LÀM gì” → 值得 + V: ✗ 这本书很值看 → 很值得看.",
+  "tip": "亻 người + 直 (thẳng): người ta nói thẳng món này đáng bao nhiêu. Hán Việt TRỊ.",
+  "ph": [
+   [
+    "挺值的",
+    "tǐng zhí de",
+    "khá đáng tiền"
+   ],
+   [
+    "值多少钱",
+    "zhí duōshǎo qián",
+    "đáng giá bao nhiêu tiền"
+   ]
+  ],
+  "se": [
+   [
+    "为了省两百块，在机场等十个小时，不值。",
+    "Wèile shěng liǎng bǎi kuài, zài jīchǎng děng shí gè xiǎoshí, bù zhí.",
+    "Để tiết kiệm hai trăm tệ mà phải ngồi đợi ở sân bay mười tiếng thì không đáng.",
+    "不值"
+   ],
+   [
+    "我的自行车最值，已经骑了八年了。",
+    "Wǒ de zìxíngchē zuì zhí, yǐjīng qí le bā nián le.",
+    "Chiếc xe đạp của tôi là đáng tiền nhất, đã đi được tám năm rồi.",
+    "最值"
+   ]
+  ]
+ },
+ {
+  "hz": "毛衣",
+  "py": "máoyī",
+  "pos": "danh từ · n.",
+  "vn": "áo len",
+  "hv": "MAO Y",
+  "use": "Dùng khi nói chiếc ÁO LEN mặc lúc trời lạnh: 穿 / 买 + 毛衣, 一件毛衣. Lượng từ là 件 (✗ 一个毛衣). Áo khoác ngoài → 外套 (HSK4).",
+  "tip": "毛 (lông) + 衣 (áo): áo dệt từ lông cừu → áo len. Hán Việt MAO Y.",
+  "ph": [
+   [
+    "一件毛衣",
+    "yí jiàn máoyī",
+    "một chiếc áo len"
+   ],
+   [
+    "穿毛衣",
+    "chuān máoyī",
+    "mặc áo len"
+   ]
+  ],
+  "se": [
+   [
+    "你觉得老妈穿这件毛衣怎么样？",
+    "Nǐ juéde lǎomā chuān zhè jiàn máoyī zěnmeyàng?",
+    "Anh thấy mẹ mặc chiếc áo len này thế nào?",
+    "毛衣"
+   ],
+   [
+    "今天很冷，出门多穿一件毛衣吧。",
+    "Jīntiān hěn lěng, chūmén duō chuān yí jiàn máoyī ba.",
+    "Hôm nay lạnh, ra ngoài mặc thêm chiếc áo len nhé.",
+    "一件毛衣"
+   ]
+  ]
+ },
+ {
+  "hz": "样子",
+  "py": "yàngzi",
+  "pos": "danh từ · n.",
+  "vn": "kiểu dáng; bộ dạng",
+  "hv": "DẠNG TỬ",
+  "use": "Dùng khi nói KIỂU DÁNG của đồ vật, hoặc vẻ ngoài, bộ dạng của người lúc đó: 样子 + 好看 / 不错, ……的样子, 什么样子. 子 đọc nhẹ. 样子 = nhìn bên ngoài; tốt hay kém bên trong → 质量.",
+  "tip": "样 (木 + 羊: mẫu, kiểu — đã gặp trong 怎么样) + 子: cái kiểu. Hán Việt DẠNG TỬ.",
+  "ph": [
+   [
+    "样子不错",
+    "yàngzi búcuò",
+    "kiểu dáng được đấy"
+   ],
+   [
+    "生气的样子",
+    "shēngqì de yàngzi",
+    "bộ dạng tức giận"
+   ]
+  ],
+  "se": [
+   [
+    "样子不错，就是颜色好像不怎么适合她。",
+    "Yàngzi búcuò, jiùshì yánsè hǎoxiàng bù zěnme shìhé tā.",
+    "Kiểu thì được đấy, chỉ là màu hình như không hợp với mẹ lắm.",
+    "样子不错"
+   ],
+   [
+    "她笑的样子很像她妈妈。",
+    "Tā xiào de yàngzi hěn xiàng tā māma.",
+    "Dáng vẻ lúc cười của cô ấy rất giống mẹ.",
+    "样子"
+   ]
+  ]
+ },
+ {
+  "hz": "售货员",
+  "py": "shòuhuòyuán",
+  "pos": "danh từ · n.",
+  "vn": "nhân viên bán hàng",
+  "hv": "THỤ HOÁ VIÊN",
+  "use": "Dùng khi nói NGƯỜI BÁN HÀNG trong cửa hàng, trung tâm thương mại: 问 / 找 + 售货员, 商场的售货员. ◇ Ngoài đề cương (词语表 cuối sách đánh *). Gọi trực tiếp ở cửa hàng → “您好”, không gọi “售货员！”.",
+  "tip": "售 (bán) + 货 (hàng) + 员 (người làm việc): người bán hàng. Hán Việt THỤ HOÁ VIÊN.",
+  "ph": [
+   [
+    "问问售货员",
+    "wènwen shòuhuòyuán",
+    "hỏi nhân viên bán hàng"
+   ],
+   [
+    "商场的售货员",
+    "shāngchǎng de shòuhuòyuán",
+    "nhân viên bán hàng ở trung tâm thương mại"
+   ]
+  ],
+  "se": [
+   [
+    "售货员认为老人穿那件毛衣怎么样？",
+    "Shòuhuòyuán rènwéi lǎorén chuān nà jiàn máoyī zěnmeyàng?",
+    "Cô bán hàng thấy người lớn tuổi mặc chiếc áo len đó thế nào?",
+    "售货员"
+   ],
+   [
+    "你去问问售货员，有没有大一点儿的。",
+    "Nǐ qù wènwen shòuhuòyuán, yǒu méiyǒu dà yìdiǎnr de.",
+    "Cậu hỏi nhân viên bán hàng xem có cỡ to hơn không.",
+    "问问售货员"
+   ]
+  ]
+ },
+ {
+  "hz": "强",
+  "py": "qiáng",
+  "pos": "tính từ · adj.",
+  "vn": "hơn, khá hơn; mạnh",
+  "hv": "CƯỜNG",
+  "use": "Dùng khi so sánh và nói bên nào KHÁ HƠN, HƠN HẲN (năng lực, cuộc sống); hoặc khả năng mạnh: A + 比 + B + 强 (多了), 比什么都强, 能力 + 很强. 比什么都强 = “hơn bất cứ thứ gì”. Mưa to, gió to → 大 (雨很大), không dùng 强.",
+  "tip": "弓 (cây cung) + 虽: kéo được cây cung cứng → mạnh, hơn người. Hán Việt CƯỜNG.",
+  "ph": [
+   [
+    "比什么都强",
+    "bǐ shénme dōu qiáng",
+    "hơn tất cả mọi thứ"
+   ],
+   [
+    "能力很强",
+    "nénglì hěn qiáng",
+    "năng lực rất mạnh"
+   ]
+  ],
+  "se": [
+   [
+    "老妈高兴比什么都强。",
+    "Lǎomā gāoxìng bǐ shénme dōu qiáng.",
+    "Mẹ vui là hơn hết thảy.",
+    "比什么都强"
+   ],
+   [
+    "他的口语比我强多了。",
+    "Tā de kǒuyǔ bǐ wǒ qiáng duō le.",
+    "Khẩu ngữ của cậu ấy hơn mình nhiều.",
+    "比我强多了"
+   ]
+  ]
+ },
+ {
+  "hz": "年底",
+  "py": "niándǐ",
+  "pos": "danh từ · n.",
+  "vn": "cuối năm",
+  "hv": "NIÊN ĐỂ",
+  "use": "Dùng khi nói khoảng thời gian CUỐI NĂM (tháng 11–12): 年底 + câu, 到年底, 今年年底. Cuối tháng → 月底. Đặt thẳng trước câu, không cần 在: 年底我回老家. Đầu năm → 年初 (◇).",
+  "tip": "年 (năm) + 底 (đáy): đáy của năm → cuối năm. Hán Việt NIÊN ĐỂ.",
+  "ph": [
+   [
+    "今年年底",
+    "jīnnián niándǐ",
+    "cuối năm nay"
+   ],
+   [
+    "到年底",
+    "dào niándǐ",
+    "đến cuối năm"
+   ]
+  ],
+  "se": [
+   [
+    "我们店正好年底有活动，全场打七折呢，挺值的。",
+    "Wǒmen diàn zhènghǎo niándǐ yǒu huódòng, quánchǎng dǎ qī zhé ne, tǐng zhí de.",
+    "Cửa hàng em vừa hay cuối năm có chương trình, toàn bộ giảm còn 70%, đáng tiền lắm ạ.",
+    "年底"
+   ],
+   [
+    "年底工作特别忙，我常常加班。",
+    "Niándǐ gōngzuò tèbié máng, wǒ chángcháng jiābān.",
+    "Cuối năm việc rất bận, mình hay phải tăng ca.",
+    "年底"
+   ]
+  ]
+ },
+ {
+  "hz": "全",
+  "py": "quán",
+  "pos": "tính từ / phó từ",
+  "vn": "toàn, cả; hoàn toàn, hết cả",
+  "hv": "TOÀN",
+  "use": "Dùng khi nói TRỌN một tập thể, một nơi (tính từ); hoặc TẤT CẢ đều như thế (phó từ): 全 + N (tính từ: 全家 / 全班 / 全场), 全 + V + 了 (phó từ: 全忘了). 全 + N đi liền, không thêm 的 (✗ 全的家). Tất cả mọi người → 大家都…….",
+  "tip": "人 (người) + 王 (vua, ngọc): người giữ viên ngọc nguyên vẹn → TOÀN vẹn. Hán Việt TOÀN.",
+  "ph": [
+   [
+    "全场",
+    "quánchǎng",
+    "toàn bộ cửa hàng / cả hội trường"
+   ],
+   [
+    "全忘了",
+    "quán wàng le",
+    "quên hết cả"
+   ]
+  ],
+  "se": [
+   [
+    "全场打七折呢，挺值的。",
+    "Quánchǎng dǎ qī zhé ne, tǐng zhí de.",
+    "Toàn bộ cửa hàng giảm còn 70%, đáng tiền lắm.",
+    "全场"
+   ],
+   [
+    "昨天学的生词，我今天全忘了。",
+    "Zuótiān xué de shēngcí, wǒ jīntiān quán wàng le.",
+    "Từ mới học hôm qua, hôm nay mình quên sạch.",
+    "全忘了"
+   ]
+  ]
+ },
+ {
+  "hz": "估计",
+  "py": "gūjì",
+  "pos": "động từ · v.",
+  "vn": "đoán chừng, ước chừng",
+  "hv": "CỔ KẾ",
+  "use": "Dùng khi ĐOÁN về việc chưa chắc (giờ giấc, số lượng, kết quả) dựa vào tình hình mình biết: “chắc là…”: (S) + 估计 + câu (估计他快到了), 估计 + 要 / 会 / 得 + V. Dùng cho việc CHƯA BIẾT. Nêu cảm nhận về thứ đã thử → 觉得: (đang ăn) ✗ 我估计这个菜很好吃 → 我觉得这个菜很好吃.",
+  "tip": "估 (亻 người + 古 xưa: nhìn chuyện cũ) + 计 (讠 + 十: đếm tính): nhìn chuyện cũ mà tính ra → đoán chừng. Hán Việt CỔ KẾ.",
+  "ph": [
+   [
+    "估计快了",
+    "gūjì kuài le",
+    "chắc sắp rồi"
+   ],
+   [
+    "估计要等很久",
+    "gūjì yào děng hěn jiǔ",
+    "chắc phải đợi lâu"
+   ]
+  ],
+  "se": [
+   [
+    "会议刚开始，估计还要一个小时。",
+    "Huìyì gāng kāishǐ, gūjì hái yào yí gè xiǎoshí.",
+    "Cuộc họp mới bắt đầu, chắc phải một tiếng nữa.",
+    "估计还要一个小时"
+   ],
+   [
+    "我估计明年六月能考过。",
+    "Wǒ gūjì míngnián liù yuè néng kǎoguò.",
+    "Tôi đoán tháng Sáu năm sau là thi đỗ được.",
+    "我估计"
+   ]
+  ]
+ },
+ {
+  "hz": "烦",
+  "py": "fán",
+  "pos": "tính từ / động từ",
+  "vn": "bực bội, bực mình; làm phiền",
+  "hv": "PHIỀN",
+  "use": "Dùng khi trong lòng RỐI, BỰC vì nhiều việc dồn lại hoặc bị quấy mãi; (động từ) khi bảo người thân đừng quấy mình: 心里 + 很 / 有点儿 + 烦, V + 得 + 很烦, 烦 + người (别烦我). ≠ 麻烦 (phiền phức; nhờ vả lịch sự: 麻烦您……). 别烦我 rất gắt, không nói với người lạ, đồng nghiệp.",
+  "tip": "火 lửa + 页 cái đầu: đầu nóng như lửa đốt → BỰC. Hán Việt PHIỀN.",
+  "ph": [
+   [
+    "心里有点儿烦",
+    "xīnli yǒudiǎnr fán",
+    "trong lòng hơi bực bội"
+   ],
+   [
+    "别烦我",
+    "bié fán wǒ",
+    "đừng làm phiền tôi"
+   ]
+  ],
+  "se": [
+   [
+    "最近工作太多了，我心里很烦。",
+    "Zuìjìn gōngzuò tài duō le, wǒ xīnli hěn fán.",
+    "Dạo này việc nhiều quá, trong lòng tôi rất bực bội.",
+    "烦"
+   ],
+   [
+    "每天上班都堵车，我觉得很烦。",
+    "Měi tiān shàngbān dōu dǔchē, wǒ juéde hěn fán.",
+    "Ngày nào đi làm cũng tắc đường, tôi thấy bực mình lắm.",
+    "烦"
+   ]
+  ]
+ },
+ {
+  "hz": "脾气",
+  "py": "píqi",
+  "pos": "danh từ · n.",
+  "vn": "tính khí; tính nóng, cơn cáu",
+  "hv": "TỲ KHÍ",
+  "use": "Dùng khi nói ai DỄ NÓNG hay HIỀN; hoặc kể ai NỔI CÁU với người khác (发脾气): 脾气 + 好 / 不好 / 大 / 急, 对 + người + 发脾气, 别发脾气. “Nổi cáu với ai” → 对 + người + 发脾气 (✗ 发脾气奶奶). Tính cách nói chung (vui vẻ, trầm) → 性格 (Bài 9).",
+  "tip": "脾 (月 cơ thể + 卑: lá lách) + 气 (hơi): nhớ là “hơi trong người bốc lên” → nổi nóng. Hán Việt TỲ KHÍ.",
+  "ph": [
+   [
+    "对奶奶发脾气",
+    "duì nǎinai fā píqi",
+    "nổi cáu với bà"
+   ],
+   [
+    "脾气很好",
+    "píqi hěn hǎo",
+    "tính tình rất hiền"
+   ]
+  ],
+  "se": [
+   [
+    "新老师脾气很好，从来不对学生发脾气。",
+    "Xīn lǎoshī píqi hěn hǎo, cónglái bú duì xuésheng fā píqi.",
+    "Thầy giáo mới tính rất hiền, chưa bao giờ cáu với học sinh.",
+    "脾气很好"
+   ],
+   [
+    "我奶奶的脾气最好，我从来没见她生过气。",
+    "Wǒ nǎinai de píqi zuì hǎo, wǒ cónglái méi jiàn tā shēngguo qì.",
+    "Bà tôi tính hiền nhất, tôi chưa từng thấy bà nổi giận.",
+    "脾气最好"
+   ]
+  ]
+ },
+ {
+  "hz": "批评",
+  "py": "pīpíng",
+  "pos": "động từ · v.",
+  "vn": "phê bình, trách (vì làm sai)",
+  "hv": "PHÊ BÌNH",
+  "use": "Dùng khi người lớn, thầy cô, cấp trên nói thẳng cái SAI của ai để người đó sửa: 批评 + người, 被 + (người) + 批评 + 了, 因为……批评. “Phê bình” tiếng Việt nghe như họp kiểm điểm; 批评 dùng cả ở nhà: mẹ trách con → 批评. Góp ý với cấp trên → 提建议 / 意见.",
+  "tip": "批 (扌 tay + 比 so) + 评 (讠 lời + 平 bằng): so cái sai với chuẩn rồi nói lời công bằng. Hán Việt PHÊ BÌNH.",
+  "ph": [
+   [
+    "批评孩子",
+    "pīpíng háizi",
+    "trách mắng con"
+   ],
+   [
+    "被老师批评了",
+    "bèi lǎoshī pīpíng le",
+    "bị thầy cô phê bình"
+   ]
+  ],
+  "se": [
+   [
+    "我今天又迟到了，被经理批评了。",
+    "Wǒ jīntiān yòu chídào le, bèi jīnglǐ pīpíng le.",
+    "Hôm nay tôi lại đến muộn, bị giám đốc phê bình.",
+    "被经理批评了"
+   ],
+   [
+    "小时候，我因为不爱吃饭被父母批评过。",
+    "Xiǎoshíhou, wǒ yīnwèi bú ài chīfàn bèi fùmǔ pīpíngguo.",
+    "Hồi nhỏ, tôi từng bị bố mẹ trách vì không chịu ăn cơm.",
+    "被父母批评过"
+   ]
+  ]
+ },
+ {
+  "hz": "道歉",
+  "py": "dàoqiàn",
+  "pos": "động từ · v.",
+  "vn": "xin lỗi, nhận lỗi",
+  "hv": "ĐẠO KHIỂM",
+  "use": "Dùng khi KỂ, KHUYÊN hoặc YÊU CẦU ai đó nhận lỗi với người bị làm buồn; còn khi xin lỗi trực tiếp thì nói 对不起: 向 / 跟 + người + 道歉, 应该道歉, 因为……道歉. Không mang tân ngữ: ✗ 道歉奶奶 → 向奶奶道歉. Lỡ va nhẹ vào ai → 对不起 / 不好意思, đừng nói “我道歉”.",
+  "tip": "道 (ở đây là “nói”) + 歉 (兼 + 欠 thiếu): nói ra chỗ mình còn thiếu với người ta → xin lỗi. Hán Việt ĐẠO KHIỂM.",
+  "ph": [
+   [
+    "向奶奶道歉",
+    "xiàng nǎinai dàoqiàn",
+    "xin lỗi bà"
+   ],
+   [
+    "应该道歉",
+    "yīnggāi dàoqiàn",
+    "nên xin lỗi"
+   ]
+  ],
+  "se": [
+   [
+    "你说错话了，应该去跟她道歉。",
+    "Nǐ shuōcuò huà le, yīnggāi qù gēn tā dàoqiàn.",
+    "Cậu nói sai rồi, nên sang xin lỗi cô ấy đi.",
+    "跟她道歉"
+   ],
+   [
+    "我上个星期向朋友道歉了，因为我忘了她的生日。",
+    "Wǒ shàng gè xīngqī xiàng péngyou dàoqiàn le, yīnwèi wǒ wàng le tā de shēngrì.",
+    "Tuần trước tôi đã xin lỗi bạn, vì tôi quên mất sinh nhật cô ấy.",
+    "向朋友道歉了"
+   ]
+  ]
+ },
+ {
+  "hz": "期",
+  "py": "qī",
+  "pos": "lượng từ · m.",
+  "vn": "kỳ, đợt, khoá, số",
+  "hv": "KỲ",
+  "use": "Dùng khi đếm những việc tổ chức theo TỪNG ĐỢT (lớp, hoạt động, chương trình, tạp chí): 一 / 这 / 每 + 期 + 活动 / 节目. Đếm số lần làm → 次 (✗ 我去过一期北京 → 去过一次).",
+  "tip": "其 + 月 (trăng): tính theo kỳ trăng → kỳ, đợt. Chữ đã gặp trong 星期 (HSK1). Hán Việt KỲ.",
+  "ph": [
+   [
+    "一期活动",
+    "yì qī huódòng",
+    "một đợt hoạt động"
+   ],
+   [
+    "这一期节目",
+    "zhè yì qī jiémù",
+    "số chương trình này"
+   ]
+  ],
+  "se": [
+   [
+    "下午老年班举办一期听力保护活动，他们去参加活动了。",
+    "Xiàwǔ lǎoniánbān jǔbàn yì qī tīnglì bǎohù huódòng, tāmen qù cānjiā huódòng le.",
+    "Chiều nay lớp người cao tuổi mở một buổi chuyên đề bảo vệ thính lực, ông bà đi dự rồi.",
+    "期"
+   ],
+   [
+    "这一期节目特别有意思。",
+    "Zhè yì qī jiémù tèbié yǒu yìsi.",
+    "Số chương trình này hay lắm.",
+    "这一期节目"
+   ]
+  ]
+ },
+ {
+  "hz": "听力",
+  "py": "tīnglì",
+  "pos": "danh từ · n.",
+  "vn": "thính lực; kĩ năng nghe",
+  "hv": "THÍNH LỰC",
+  "use": "Dùng khi nói khả năng NGHE của tai (thính lực), hoặc KĨ NĂNG NGHE trong học ngoại ngữ: 听力 + 好 / 不好 / 差, 保护听力, 听力考试. Một từ hai nghĩa — bài này là “thính lực”. “Kĩ năng nói” → 口语 (Bài 11).",
+  "tip": "听 (nghe) + 力 (sức): sức nghe. Hán Việt THÍNH LỰC.",
+  "ph": [
+   [
+    "保护听力",
+    "bǎohù tīnglì",
+    "bảo vệ thính lực"
+   ],
+   [
+    "听力考试",
+    "tīnglì kǎoshì",
+    "bài thi nghe"
+   ]
+  ],
+  "se": [
+   [
+    "下午老年班举办一期听力保护活动。",
+    "Xiàwǔ lǎoniánbān jǔbàn yì qī tīnglì bǎohù huódòng.",
+    "Chiều nay lớp người cao tuổi mở một buổi chuyên đề bảo vệ thính lực.",
+    "听力"
+   ],
+   [
+    "我的口语还可以，听力不太好。",
+    "Wǒ de kǒuyǔ hái kěyǐ, tīnglì bú tài hǎo.",
+    "Khẩu ngữ của mình tạm được, nghe thì kém.",
+    "听力不太好"
+   ]
+  ]
+ },
+ {
+  "hz": "脱",
+  "py": "tuō",
+  "pos": "động từ · v.",
+  "vn": "cởi (quần áo, giày)",
+  "hv": "THOÁT",
+  "use": "Dùng khi CỞI quần áo, giày, tất khỏi người: 脱 + 衣服 / 鞋, 脱下 (来), 把……脱了. Trái nghĩa 穿. Bỏ mũ, kính, đồng hồ → 摘 zhāi (◇), vì chúng đi với 戴 (Bài 8).",
+  "tip": "月 (cơ thể) + 兑 (đổi): thay lớp áo trên người → cởi ra. Hán Việt THOÁT.",
+  "ph": [
+   [
+    "脱衣服",
+    "tuō yīfu",
+    "cởi quần áo"
+   ],
+   [
+    "脱鞋",
+    "tuōxié",
+    "cởi giày"
+   ]
+  ],
+  "se": [
+   [
+    "昨天因为脱、挂衣服这点儿小事，就对奶奶发脾气了。",
+    "Zuótiān yīnwèi tuō, guà yīfu zhè diǎnr xiǎoshì, jiù duì nǎinai fā píqi le.",
+    "Hôm qua vì chuyện cởi áo, treo áo cỏn con mà nổi cáu với bà.",
+    "脱"
+   ],
+   [
+    "进门以前请先脱鞋。",
+    "Jìnmén yǐqián qǐng xiān tuōxié.",
+    "Trước khi vào nhà xin cởi giày ra.",
+    "脱鞋"
+   ]
+  ]
+ },
+ {
+  "hz": "挂",
+  "py": "guà",
+  "pos": "động từ · v.",
+  "vn": "treo",
+  "hv": "QUẢI",
+  "use": "Dùng khi TREO đồ lên móc, lên tường: 把 + O + 挂 + 在…… / 好 / 起来, 挂着. Chữ đã gặp trong 挂号 (Bài 6: lấy số khám). 挂电话 = cúp máy.",
+  "tip": "扌 (tay) + 圭 (hai chữ 土 chồng lên nhau): tay đưa vật lên cao → treo. Hán Việt QUẢI.",
+  "ph": [
+   [
+    "挂衣服",
+    "guà yīfu",
+    "treo quần áo"
+   ],
+   [
+    "挂在门后面",
+    "guà zài mén hòumiàn",
+    "treo ở sau cửa"
+   ]
+  ],
+  "se": [
+   [
+    "昨天因为脱、挂衣服这点儿小事，就对奶奶发脾气了。",
+    "Zuótiān yīnwèi tuō, guà yīfu zhè diǎnr xiǎoshì, jiù duì nǎinai fā píqi le.",
+    "Hôm qua vì chuyện cởi áo, treo áo cỏn con mà nổi cáu với bà.",
+    "挂衣服"
+   ],
+   [
+    "请把大衣挂在门后面。",
+    "Qǐng bǎ dàyī guà zài mén hòumiàn.",
+    "Cậu treo áo khoác ra sau cửa nhé.",
+    "挂在门后面"
+   ]
+  ]
+ },
+ {
+  "hz": "伤心",
+  "py": "shāngxīn",
+  "pos": "tính từ · adj.",
+  "vn": "đau lòng, buồn",
+  "hv": "THƯƠNG TÂM",
+  "use": "Dùng khi lòng ĐAU, buồn nhiều vì người thân, chuyện mất mát, bị đối xử không tốt: 很 / 特别 + 伤心, 让 + người + 伤心, 伤心地 + V. Bẫy Hán–Việt: “vụ việc thương tâm” tả SỰ VIỆC; 伤心 tả LÒNG NGƯỜI. Buồn nhẹ → 难过 (HSK3) / 不高兴.",
+  "tip": "伤 (亻 + 力: người bị thương) + 心 (lòng): lòng bị thương. Hán Việt THƯƠNG TÂM.",
+  "ph": [
+   [
+    "让父母伤心",
+    "ràng fùmǔ shāngxīn",
+    "làm bố mẹ đau lòng"
+   ],
+   [
+    "别伤心",
+    "bié shāngxīn",
+    "đừng buồn"
+   ]
+  ],
+  "se": [
+   [
+    "他这样做老人该伤心了。",
+    "Tā zhèyàng zuò lǎorén gāi shāngxīn le.",
+    "Nó làm vậy thì bà buồn mất.",
+    "伤心"
+   ],
+   [
+    "听到这个消息，她伤心地哭了。",
+    "Tīngdào zhège xiāoxi, tā shāngxīn de kū le.",
+    "Nghe tin ấy, cô ấy đau lòng bật khóc.",
+    "伤心地哭了"
+   ]
+  ]
+ },
+ {
+  "hz": "无论",
+  "py": "wúlùn",
+  "pos": "liên từ · conj.",
+  "vn": "bất kể, dù",
+  "hv": "VÔ LUẬN",
+  "use": "Dùng khi khẳng định kết quả KHÔNG ĐỔI dù điều kiện ra sao — trang trọng hơn 不管: 无论 + 谁 / 什么 / 哪儿 / 多 + Adj，(S) 都 / 也 + V, 无论 A 还是 B, 无论 V 不 V. Sau 无论 phải có “lựa chọn”, vế sau phải có 都 / 也: ✗ 无论下雨，我去.",
+  "tip": "无 (không) + 论 (讠 lời + 仑: bàn luận): khỏi bàn điều kiện — kết quả vẫn thế. Hán Việt VÔ LUẬN.",
+  "ph": [
+   [
+    "无论多忙",
+    "wúlùn duō máng",
+    "dù bận đến mấy"
+   ],
+   [
+    "无论你去哪儿",
+    "wúlùn nǐ qù nǎr",
+    "dù bạn đi đâu"
+   ]
+  ],
+  "se": [
+   [
+    "无论你考多少分，我们都为你高兴。",
+    "Wúlùn nǐ kǎo duōshǎo fēn, wǒmen dōu wèi nǐ gāoxìng.",
+    "Dù em thi được bao nhiêu điểm, cả nhà đều vui vì em.",
+    "无论你考多少分"
+   ],
+   [
+    "无论多忙，我每天都会给妈妈发信息。",
+    "Wúlùn duō máng, wǒ měi tiān dōu huì gěi māma fā xìnxī.",
+    "Dù bận đến mấy, ngày nào tôi cũng nhắn tin cho mẹ.",
+    "无论多忙"
+   ]
+  ]
+ },
+ {
+  "hz": "允许",
+  "py": "yǔnxǔ",
+  "pos": "động từ · v.",
+  "vn": "cho phép",
+  "hv": "DOÃN HỨA",
+  "use": "Dùng khi người có quyền (bố mẹ, thầy cô, quy định) CHO / KHÔNG CHO làm gì; hoặc thời gian, điều kiện “cho phép”: 允许 / 不允许 + (người) + V, 时间 / 条件 + 允许. Xin phép trực tiếp → 我可以……吗？ Trong nhà hay nói 让: 妈妈不让我去.",
+  "tip": "允 (厶 + 儿: hình người thuận lòng) + 许 (讠 lời + 午): thuận lòng rồi nói lời đồng ý → cho phép. Hán Việt DOÃN HỨA.",
+  "ph": [
+   [
+    "条件允许",
+    "tiáojiàn yǔnxǔ",
+    "điều kiện cho phép"
+   ],
+   [
+    "不允许停车",
+    "bù yǔnxǔ tíngchē",
+    "không được phép đỗ xe"
+   ]
+  ],
+  "se": [
+   [
+    "如果时间允许，我一定跟你们一起去。",
+    "Rúguǒ shíjiān yǔnxǔ, wǒ yídìng gēn nǐmen yìqǐ qù.",
+    "Nếu thời gian cho phép, mình nhất định đi cùng các cậu.",
+    "时间允许"
+   ],
+   [
+    "小时候，父母不允许我一个人去游泳。",
+    "Xiǎoshíhou, fùmǔ bù yǔnxǔ wǒ yí gè rén qù yóuyǒng.",
+    "Hồi nhỏ, bố mẹ không cho tôi đi bơi một mình.",
+    "不允许我一个人去游泳"
+   ]
+  ]
+ },
+ {
+  "hz": "另外",
+  "py": "lìngwài",
+  "pos": "phó từ / đại từ / liên từ",
+  "vn": "riêng, thêm; (cái) khác; ngoài ra",
+  "hv": "LÁNH NGOẠI",
+  "use": "Dùng khi làm THÊM / làm RIÊNG một việc ngoài cái đang có; chỉ cái CÒN LẠI; hoặc nối thêm ý “ngoài ra”: 另外 + V (另外找时间), 另外 + số + lượng từ (另外一个), ……，另外，……. 另 (Bài 1) không đứng đầu vế để nối ý: ✗ ……，另，…… → 另外.",
+  "tip": "另 (khác, riêng) + 外 (ngoài): ngoài cái này còn cái khác. Hán Việt LÁNH NGOẠI.",
+  "ph": [
+   [
+    "另外找时间",
+    "lìngwài zhǎo shíjiān",
+    "tìm lúc khác"
+   ],
+   [
+    "另外一个",
+    "lìngwài yí gè",
+    "một cái khác"
+   ]
+  ],
+  "se": [
+   [
+    "这个房间有人了，我们另外找一个吧。",
+    "Zhège fángjiān yǒu rén le, wǒmen lìngwài zhǎo yí gè ba.",
+    "Phòng này có người rồi, mình tìm phòng khác nhé.",
+    "另外找一个"
+   ],
+   [
+    "除了学中文，我另外还想学游泳。",
+    "Chúle xué Zhōngwén, wǒ lìngwài hái xiǎng xué yóuyǒng.",
+    "Ngoài học tiếng Trung, tôi còn muốn học bơi nữa.",
+    "另外还想学游泳"
+   ]
+  ]
+ },
+ {
+  "hz": "待",
+  "py": "dāi",
+  "pos": "động từ · v.",
+  "vn": "ở (yên một chỗ), nán lại",
+  "hv": "ĐÃI",
+  "use": "Dùng khi nói Ở YÊN một chỗ trong một khoảng thời gian, không đi đâu (ở nhà, trong phòng, bên ai): 待 + 在 + nơi / 身边, 在 + nơi + 待着, 待 + thời lượng. HAI ÂM: dāi (ở lại) ↔ dài (接待, 期待 ◇). Nơi cư trú → 住: ✗ （giới thiệu）我待在河内 → 我住在河内.",
+  "tip": "彳 bước chân + 寺 chùa: bước chân dừng ở chùa → NÁN LẠI, ở yên. Hán Việt ĐÃI.",
+  "ph": [
+   [
+    "待在家里",
+    "dāi zài jiā lǐ",
+    "ở yên trong nhà"
+   ],
+   [
+    "待一会儿",
+    "dāi yíhuìr",
+    "ở lại một lúc"
+   ]
+  ],
+  "se": [
+   [
+    "我还要在公司待一个小时。",
+    "Wǒ hái yào zài gōngsī dāi yí gè xiǎoshí.",
+    "Mình còn phải ở lại công ty một tiếng nữa.",
+    "待"
+   ],
+   [
+    "我喜欢待在家里看电影。",
+    "Wǒ xǐhuan dāi zài jiā lǐ kàn diànyǐng.",
+    "Tôi thích ở nhà xem phim.",
+    "待在家里"
+   ]
+  ]
+ },
+ {
+  "hz": "老家",
+  "py": "lǎojiā",
+  "pos": "danh từ · n.",
+  "vn": "quê, quê nhà",
+  "hv": "LÃO GIA",
+  "use": "Dùng khi nói NƠI gia đình mình gốc ở đó, nơi bố mẹ còn sống, mà mình đã đi xa: 老家 + 在 + nơi, 回老家, 从老家 + 寄来. Không phải “lão gia” (ông chủ) trong phim. Trang trọng hơn: 家乡 (HSK4).",
+  "tip": "老 (cũ, lâu) + 家 (nhà): ngôi nhà từ xưa → quê nhà. Hán Việt LÃO GIA.",
+  "ph": [
+   [
+    "回老家",
+    "huí lǎojiā",
+    "về quê"
+   ],
+   [
+    "老家在上海",
+    "lǎojiā zài Shànghǎi",
+    "quê ở Thượng Hải"
+   ]
+  ],
+  "se": [
+   [
+    "杨同乐的老家在上海，他自毕业后一直在北京工作。",
+    "Yáng Tónglè de lǎojiā zài Shànghǎi, tā zì bìyè hòu yìzhí zài Běijīng gōngzuò.",
+    "Quê Dương Đồng Lạc ở Thượng Hải, từ khi tốt nghiệp anh vẫn làm việc ở Bắc Kinh.",
+    "老家在上海"
+   ],
+   [
+    "今年春节你回老家吗？",
+    "Jīnnián Chūnjié nǐ huí lǎojiā ma?",
+    "Tết năm nay cậu có về quê không?",
+    "回老家"
+   ]
+  ]
+ },
+ {
+  "hz": "自",
+  "py": "zì",
+  "pos": "giới từ · prep.",
+  "vn": "từ, kể từ (văn viết)",
+  "hv": "TỰ",
+  "use": "Dùng khi VIẾT mốc bắt đầu về thời gian (từ khi tốt nghiệp, từ năm ấy): 自 + thời điểm + 后 / 起 / 以来, 自 + năm + 就……. Nói hằng ngày → 从. Chữ đã gặp trong 自己 (HSK2), 来自 (HSK3: đến từ).",
+  "tip": "Chữ 自 vẽ cái mũi — chỉ vào mũi là “tôi”, điểm bắt đầu → TỪ. Hán Việt TỰ.",
+  "ph": [
+   [
+    "自毕业后",
+    "zì bìyè hòu",
+    "từ sau khi tốt nghiệp"
+   ],
+   [
+    "自去年起",
+    "zì qùnián qǐ",
+    "kể từ năm ngoái"
+   ]
+  ],
+  "se": [
+   [
+    "他自毕业后一直在北京工作。",
+    "Tā zì bìyè hòu yìzhí zài Běijīng gōngzuò.",
+    "Từ khi tốt nghiệp anh ấy vẫn làm việc ở Bắc Kinh.",
+    "自毕业后"
+   ],
+   [
+    "自去年起，他每天早上跑步。",
+    "Zì qùnián qǐ, tā měi tiān zǎoshang pǎobù.",
+    "Từ năm ngoái, sáng nào anh ấy cũng chạy bộ.",
+    "自去年起"
+   ]
+  ]
+ },
+ {
+  "hz": "父母",
+  "py": "fùmǔ",
+  "pos": "danh từ · n.",
+  "vn": "bố mẹ",
+  "hv": "PHỤ MẪU",
+  "use": "Dùng khi nói chung CẢ BỐ LẪN MẸ (kể, viết): 我 / 他 + 父母, 关心 / 陪 + 父母. Nhắc tới bố mẹ của người khác → 您父母. Gọi trực tiếp vẫn là 爸 · 妈.",
+  "tip": "父 (cha) + 母 (mẹ). “Phụ mẫu” trong “phụ mẫu tại thượng”. Hán Việt PHỤ MẪU.",
+  "ph": [
+   [
+    "关心父母",
+    "guānxīn fùmǔ",
+    "quan tâm bố mẹ"
+   ],
+   [
+    "陪父母",
+    "péi fùmǔ",
+    "ở bên bố mẹ"
+   ]
+  ],
+  "se": [
+   [
+    "虽然没和父母生活在一起，但父子、母子关系特别好。",
+    "Suīrán méi hé fùmǔ shēnghuó zài yìqǐ, dàn fùzǐ, mǔzǐ guānxi tèbié hǎo.",
+    "Tuy không sống cùng bố mẹ nhưng quan hệ cha con, mẹ con rất tốt.",
+    "父母"
+   ],
+   [
+    "我每个周末都回家陪父母吃饭。",
+    "Wǒ měi gè zhōumò dōu huíjiā péi fùmǔ chīfàn.",
+    "Cuối tuần nào mình cũng về ăn cơm với bố mẹ.",
+    "陪父母"
+   ]
+  ]
+ },
+ {
+  "hz": "父子",
+  "py": "fùzǐ",
+  "pos": "danh từ · n.",
+  "vn": "bố và con trai",
+  "hv": "PHỤ TỬ",
+  "use": "Dùng khi nói BỐ và CON TRAI như một cặp: 父子 + 关系, 他们父子, 父子两人. 子 đọc zǐ, không nhẹ (≠ 儿子 érzi). Bố và con gái → 父女 (HSK4).",
+  "tip": "父 (cha) + 子 (con trai). Hán Việt PHỤ TỬ.",
+  "ph": [
+   [
+    "父子关系",
+    "fùzǐ guānxi",
+    "quan hệ cha con"
+   ],
+   [
+    "他们父子",
+    "tāmen fùzǐ",
+    "hai bố con họ"
+   ]
+  ],
+  "se": [
+   [
+    "虽然没和父母生活在一起，但父子、母子关系特别好。",
+    "Suīrán méi hé fùmǔ shēnghuó zài yìqǐ, dàn fùzǐ, mǔzǐ guānxi tèbié hǎo.",
+    "Tuy không sống cùng bố mẹ nhưng quan hệ cha con, mẹ con rất tốt.",
+    "父子"
+   ],
+   [
+    "他们父子都喜欢踢足球。",
+    "Tāmen fùzǐ dōu xǐhuan tī zúqiú.",
+    "Hai bố con họ đều thích đá bóng.",
+    "他们父子"
+   ]
+  ]
+ },
+ {
+  "hz": "母子",
+  "py": "mǔzǐ",
+  "pos": "danh từ · n.",
+  "vn": "mẹ và con trai",
+  "hv": "MẪU TỬ",
+  "use": "Dùng khi nói MẸ và CON TRAI như một cặp: 母子 + 关系, 他们母子, 母子两人. Mẹ và con gái → 母女 (HSK4), không dùng 母子.",
+  "tip": "母 (mẹ) + 子 (con trai). “Tình mẫu tử” tiếng Việt gồm cả con gái. Hán Việt MẪU TỬ.",
+  "ph": [
+   [
+    "母子关系",
+    "mǔzǐ guānxi",
+    "quan hệ mẹ con"
+   ],
+   [
+    "他们母子",
+    "tāmen mǔzǐ",
+    "hai mẹ con họ"
+   ]
+  ],
+  "se": [
+   [
+    "虽然没和父母生活在一起，但父子、母子关系特别好。",
+    "Suīrán méi hé fùmǔ shēnghuó zài yìqǐ, dàn fùzǐ, mǔzǐ guānxi tèbié hǎo.",
+    "Tuy không sống cùng bố mẹ nhưng quan hệ cha con, mẹ con rất tốt.",
+    "母子关系"
+   ],
+   [
+    "他们母子长得真像。",
+    "Tāmen mǔzǐ zhǎng de zhēn xiàng.",
+    "Hai mẹ con họ giống nhau thật.",
+    "他们母子"
+   ]
+  ]
+ },
+ {
+  "hz": "条件",
+  "py": "tiáojiàn",
+  "pos": "danh từ · n.",
+  "vn": "điều kiện",
+  "hv": "ĐIỀU KIỆN",
+  "use": "Dùng khi nói ĐIỀU KIỆN sống, học, làm việc; hoặc yêu cầu đặt ra: 条件 + 好 / 不好 / 差, 条件允许, 生活 / 工作 + 条件. Giống tiếng Việt, dễ dùng. “Nếu có điều kiện” → 如果条件允许.",
+  "tip": "条 (điều, mục) + 件 (món, việc): từng mục, từng việc cần có → điều kiện. Hán Việt ĐIỀU KIỆN.",
+  "ph": [
+   [
+    "生活条件",
+    "shēnghuó tiáojiàn",
+    "điều kiện sống"
+   ],
+   [
+    "条件很好",
+    "tiáojiàn hěn hǎo",
+    "điều kiện rất tốt"
+   ]
+  ],
+  "se": [
+   [
+    "条件允许时，他会回上海看父母。",
+    "Tiáojiàn yǔnxǔ shí, tā huì huí Shànghǎi kàn fùmǔ.",
+    "Khi điều kiện cho phép, anh sẽ về Thượng Hải thăm bố mẹ.",
+    "条件允许"
+   ],
+   [
+    "这个学校的条件很好，图书馆又大又安静。",
+    "Zhège xuéxiào de tiáojiàn hěn hǎo, túshūguǎn yòu dà yòu ānjìng.",
+    "Điều kiện trường này rất tốt, thư viện vừa to vừa yên tĩnh.",
+    "条件很好"
+   ]
+  ]
+ },
+ {
+  "hz": "卫生",
+  "py": "wèishēng",
+  "pos": "danh từ / tính từ",
+  "vn": "vệ sinh; sạch, hợp vệ sinh",
+  "hv": "VỆ SINH",
+  "use": "Dùng khi nói việc DỌN DẸP cho sạch; hoặc đồ ăn, nơi chốn SẠCH SẼ, an toàn cho sức khoẻ: 打扫卫生, 讲卫生, 很 / 不 + 卫生. 打扫卫生 = dọn dẹp (cố định). Đi vệ sinh → 去卫生间 (✗ 去卫生).",
+  "tip": "卫 (bảo vệ) + 生 (sự sống): giữ gìn sự sống → vệ sinh. Hán Việt VỆ SINH.",
+  "ph": [
+   [
+    "打扫卫生",
+    "dǎsǎo wèishēng",
+    "dọn dẹp vệ sinh"
+   ],
+   [
+    "不卫生",
+    "bú wèishēng",
+    "mất vệ sinh"
+   ]
+  ],
+  "se": [
+   [
+    "帮父母做做饭，打扫打扫卫生。",
+    "Bāng fùmǔ zuòzuo fàn, dǎsǎo dǎsǎo wèishēng.",
+    "Giúp bố mẹ nấu cơm, dọn dẹp nhà cửa.",
+    "打扫卫生"
+   ],
+   [
+    "这家饭馆又便宜又卫生。",
+    "Zhè jiā fànguǎn yòu piányi yòu wèishēng.",
+    "Quán này vừa rẻ vừa sạch sẽ.",
+    "卫生"
+   ]
+  ]
+ },
+ {
+  "hz": "母亲",
+  "py": "mǔqīn",
+  "pos": "danh từ · n.",
+  "vn": "mẹ (trang trọng)",
+  "hv": "MẪU THÂN",
+  "use": "Dùng khi VIẾT hoặc giới thiệu trang trọng về MẸ: 我(的) / 他的 + 母亲, 一位母亲. Gọi trực tiếp → 妈 / 妈妈; khẩu ngữ thân mật → 老妈 (小语助力 tr.14).",
+  "tip": "母 (mẹ: hai chấm là bầu sữa) + 亲 (người thân). Hán Việt MẪU THÂN.",
+  "ph": [
+   [
+    "我的母亲",
+    "wǒ de mǔqīn",
+    "mẹ của tôi"
+   ],
+   [
+    "一位母亲",
+    "yí wèi mǔqīn",
+    "một người mẹ"
+   ]
+  ],
+  "se": [
+   [
+    "这两年，刘明的母亲身体不太好。",
+    "Zhè liǎng nián, Liú Míng de mǔqīn shēntǐ bú tài hǎo.",
+    "Hai năm nay mẹ của Lưu Minh sức khoẻ không tốt lắm.",
+    "母亲"
+   ],
+   [
+    "我母亲是一位小学老师。",
+    "Wǒ mǔqīn shì yí wèi xiǎoxué lǎoshī.",
+    "Mẹ tôi là một giáo viên tiểu học.",
+    "母亲"
+   ]
+  ]
+ },
+ {
+  "hz": "将",
+  "py": "jiāng",
+  "pos": "giới từ · prep.",
+  "vn": "đem, lấy (như 把, văn viết)",
+  "hv": "TƯƠNG",
+  "use": "Dùng khi VIẾT (bài văn, thông báo, hướng dẫn) cần nói đem một vật ra xử lý — khẩu ngữ dùng 把: S + 将 + O + V + thành phần khác, 请将 + O + V……. Như 把: sau động từ phải có thành phần khác (✗ 将鸡汤热). ≠ 将 trong 将来 (tương lai).",
+  "tip": "Dưới có 寸 (bàn tay): tay cầm lấy một vật mà đem đi → ĐEM, LẤY. Hán Việt TƯƠNG.",
+  "ph": [
+   [
+    "将鸡汤热了热",
+    "jiāng jītāng rè le rè",
+    "đem canh gà hâm nóng lại"
+   ],
+   [
+    "请将作业交给老师",
+    "qǐng jiāng zuòyè jiāo gěi lǎoshī",
+    "xin hãy nộp bài tập cho thầy cô"
+   ]
+  ],
+  "se": [
+   [
+    "请大家在星期五以前将作业交给老师。",
+    "Qǐng dàjiā zài xīngqīwǔ yǐqián jiāng zuòyè jiāo gěi lǎoshī.",
+    "Mọi người hãy nộp bài tập cho thầy cô trước thứ Sáu.",
+    "将作业交给老师"
+   ],
+   [
+    "离开教室以前，请将灯关上。",
+    "Líkāi jiàoshì yǐqián, qǐng jiāng dēng guānshang.",
+    "Trước khi ra khỏi lớp, xin hãy tắt đèn.",
+    "将灯关上"
+   ]
+  ]
+ },
+ {
+  "hz": "味道",
+  "py": "wèidào",
+  "pos": "danh từ · n.",
+  "vn": "mùi, vị, hương vị",
+  "hv": "VỊ ĐẠO",
+  "use": "Dùng khi nói MÙI ngửi thấy hoặc VỊ nếm thấy; nghĩa bóng: “hương vị” của quê nhà, của hạnh phúc: 味道 + 很好 / 不错 / 不对, 闻到 / 尝到 + ……的味道, 味道怎么样？. Tiếng Việt tách “mùi” và “vị”, 味道 gồm cả hai. Khen món: 味道很好 (✗ 味道很好吃). Sở thích mặn / cay của một người → 口味 (◇ HSK5).",
+  "tip": "味 (口 miệng + 未): miệng nếm → vị; 道 (con đường): mùi vị dẫn đường về nhà. Hán Việt VỊ ĐẠO.",
+  "ph": [
+   [
+    "熟悉的味道",
+    "shúxī de wèidào",
+    "hương vị quen thuộc"
+   ],
+   [
+    "味道很好",
+    "wèidào hěn hǎo",
+    "vị rất ngon"
+   ]
+  ],
+  "se": [
+   [
+    "你尝尝，味道怎么样？",
+    "Nǐ chángchang, wèidào zěnmeyàng?",
+    "Cậu nếm thử xem, vị thế nào?",
+    "味道"
+   ],
+   [
+    "妈妈做的鱼汤的味道会让我想到小时候。",
+    "Māma zuò de yútāng de wèidào huì ràng wǒ xiǎngdào xiǎoshíhou.",
+    "Hương vị canh cá mẹ nấu làm tôi nhớ về thời thơ ấu.",
+    "味道"
+   ]
+  ]
+ },
+ {
+  "hz": "冷静",
+  "py": "lěngjìng",
+  "pos": "tính từ · adj.",
+  "vn": "bình tĩnh, điềm tĩnh",
+  "hv": "LÃNH TĨNH",
+  "use": "Dùng khi gặp chuyện gấp, nguy hiểm, tức giận mà vẫn giữ ĐẦU ÓC tỉnh táo; hoặc khuyên ai đừng nóng: 很冷静, 冷静地 + V, 冷静一下, 冷静下来. 冷静 nói về ĐẦU ÓC con người; nơi chốn yên lặng → 安静 (HSK3): ✗ 图书馆很冷静 → 图书馆很安静.",
+  "tip": "冷 (lạnh) + 静 (yên): cái đầu lạnh và yên → bình tĩnh. Hán Việt LÃNH TĨNH.",
+  "ph": [
+   [
+    "平时很冷静",
+    "píngshí hěn lěngjìng",
+    "thường ngày rất điềm tĩnh"
+   ],
+   [
+    "冷静一下",
+    "lěngjìng yíxià",
+    "bình tĩnh lại một chút"
+   ]
+  ],
+  "se": [
+   [
+    "你先冷静一下，明天再决定吧。",
+    "Nǐ xiān lěngjìng yíxià, míngtiān zài juédìng ba.",
+    "Cậu bình tĩnh lại đã, mai hãy quyết định.",
+    "冷静一下"
+   ],
+   [
+    "我一开始会紧张，过一会儿就能冷静下来。",
+    "Wǒ yì kāishǐ huì jǐnzhāng, guò yíhuìr jiù néng lěngjìng xiàlai.",
+    "Lúc đầu tôi sẽ hồi hộp, một lát sau là bình tĩnh lại được.",
+    "冷静下来"
+   ]
+  ]
+ },
+ {
+  "hz": "商量",
+  "py": "shāngliang",
+  "pos": "động từ · v.",
+  "vn": "bàn bạc, hỏi ý nhau",
+  "hv": "THƯƠNG LƯỢNG",
+  "use": "Dùng khi hai bên cùng BÀN để đi tới quyết định chung trong đời thường: 跟 / 和 + người + 商量 (+ việc), 商量一下, 商量好了. Bẫy Hán–Việt: “thương lượng” là mặc cả, đàm phán; 商量 chỉ là bàn bạc. ✗ 商量父母 → 跟父母商量. 量 đọc nhẹ liang.",
+  "tip": "商 (bàn tính, buôn bán) + 量 (đo): đem việc ra cân đo cùng nhau. Hán Việt THƯƠNG LƯỢNG.",
+  "ph": [
+   [
+    "和父母商量",
+    "hé fùmǔ shāngliang",
+    "bàn với bố mẹ"
+   ],
+   [
+    "商量一下",
+    "shāngliang yíxià",
+    "bàn bạc một chút"
+   ]
+  ],
+  "se": [
+   [
+    "我跟家人商量一下，明天告诉您。",
+    "Wǒ gēn jiārén shāngliang yíxià, míngtiān gàosu nín.",
+    "Để tôi bàn với gia đình rồi mai trả lời anh/chị.",
+    "跟家人商量一下"
+   ],
+   [
+    "我一般跟姐姐商量，她很有主意。",
+    "Wǒ yìbān gēn jiějie shāngliang, tā hěn yǒu zhǔyi.",
+    "Tôi thường bàn với chị gái, chị ấy nhiều ý tưởng lắm.",
+    "跟姐姐商量"
+   ]
+  ]
+ },
+ {
+  "hz": "闻",
+  "py": "wén",
+  "pos": "động từ · v.",
+  "vn": "ngửi",
+  "hv": "VĂN",
+  "use": "Dùng khi dùng MŨI để biết mùi (hoa, đồ ăn, khói): 闻 + 到 (ngửi thấy), 闻一闻 / 闻闻, 闻 + N. 闻 = cố ngửi; 闻到 = ngửi thấy. Trong 新闻 (HSK3) 闻 là “điều nghe được”.",
+  "tip": "门 (cửa) + 耳 (tai): vốn là áp tai vào cửa nghe ngóng (新闻), về sau dùng cả cho mũi → NGỬI. Hán Việt VĂN.",
+  "ph": [
+   [
+    "闻到味道",
+    "wéndào wèidào",
+    "ngửi thấy mùi"
+   ],
+   [
+    "闻一闻",
+    "wén yi wén",
+    "ngửi thử"
+   ]
+  ],
+  "se": [
+   [
+    "当闻到从小就熟悉的味道时，平时冷静的她鼻子还是酸了。",
+    "Dāng wéndào cóng xiǎo jiù shúxī de wèidào shí, píngshí lěngjìng de tā bízi háishi suān le.",
+    "Khi ngửi thấy mùi vị quen thuộc từ nhỏ, cô gái vốn điềm tĩnh ấy vẫn thấy sống mũi cay cay.",
+    "闻"
+   ],
+   [
+    "你闻闻，这个菜真香！",
+    "Nǐ wénwen, zhège cài zhēn xiāng!",
+    "Cậu ngửi xem, món này thơm quá!",
+    "闻"
+   ]
+  ]
+ },
+ {
+  "hz": "鼻子",
+  "py": "bízi",
+  "pos": "danh từ · n.",
+  "vn": "mũi",
+  "hv": "TỴ TỬ",
+  "use": "Dùng khi nói về cái MŨI; cụm 鼻子酸了 khi xúc động sắp khóc: 鼻子 + 不舒服, 鼻子酸了. 鼻子酸了 = sống mũi cay cay (xúc động), không phải “mũi chua”.",
+  "tip": "自 (hình cái mũi) ở trên + 田 + 廾: cả chữ bắt đầu từ cái mũi. Hán Việt TỴ TỬ.",
+  "ph": [
+   [
+    "鼻子酸了",
+    "bízi suān le",
+    "sống mũi cay cay"
+   ],
+   [
+    "鼻子不舒服",
+    "bízi bù shūfu",
+    "mũi khó chịu"
+   ]
+  ],
+  "se": [
+   [
+    "平时冷静的她鼻子还是酸了。",
+    "Píngshí lěngjìng de tā bízi háishi suān le.",
+    "Cô gái vốn điềm tĩnh ấy vẫn thấy sống mũi cay cay.",
+    "鼻子"
+   ],
+   [
+    "我感冒了，鼻子很不舒服。",
+    "Wǒ gǎnmào le, bízi hěn bù shūfu.",
+    "Mình bị cảm, mũi khó chịu quá.",
+    "鼻子"
+   ]
+  ]
+ },
+ {
+  "hz": "父亲",
+  "py": "fùqīn",
+  "pos": "danh từ · n.",
+  "vn": "bố, cha (trang trọng)",
+  "hv": "PHỤ THÂN",
+  "use": "Dùng khi VIẾT hoặc giới thiệu trang trọng về BỐ: 我(的) / 她的 + 父亲, 一位父亲. Gọi trực tiếp → 爸 / 爸爸. 父亲 · 母亲 · 父母 đều dùng khi kể, viết.",
+  "tip": "父 (cha) + 亲 (người thân). Hán Việt PHỤ THÂN.",
+  "ph": [
+   [
+    "我的父亲",
+    "wǒ de fùqīn",
+    "bố của tôi"
+   ],
+   [
+    "一位父亲",
+    "yí wèi fùqīn",
+    "một người cha"
+   ]
+  ],
+  "se": [
+   [
+    "父亲选择了城里最快的快递，上午寄出，下午就能收到。",
+    "Fùqīn xuǎnzé le chénglǐ zuì kuài de kuàidì, shàngwǔ jìchū, xiàwǔ jiù néng shōudào.",
+    "Bố chọn dịch vụ chuyển phát nhanh nhất thành phố, sáng gửi, chiều là nhận được.",
+    "父亲"
+   ],
+   [
+    "我父亲每天早上都去公园散步。",
+    "Wǒ fùqīn měi tiān zǎoshang dōu qù gōngyuán sànbù.",
+    "Sáng nào bố tôi cũng ra công viên đi bộ.",
+    "父亲"
+   ]
+  ]
+ },
+ {
+  "hz": "城",
+  "py": "chéng",
+  "pos": "danh từ · n.",
+  "vn": "thành phố, thành",
+  "hv": "THÀNH",
+  "use": "Dùng khi nói khu THÀNH PHỐ, khu đô thị (đối với nông thôn, ngoại ô): 城里, 城外, 进城, 住在城里. Một mình hay đi với 里 / 外; nói tên gọi chung → 城市 (HSK3).",
+  "tip": "土 (đất) + 成 (thành): đắp đất mà thành → bức thành, thành phố. Hán Việt THÀNH.",
+  "ph": [
+   [
+    "城里",
+    "chénglǐ",
+    "trong thành phố"
+   ],
+   [
+    "住在城里",
+    "zhù zài chénglǐ",
+    "sống ở thành phố"
+   ]
+  ],
+  "se": [
+   [
+    "父亲选择了城里最快的快递。",
+    "Fùqīn xuǎnzé le chénglǐ zuì kuài de kuàidì.",
+    "Bố chọn dịch vụ chuyển phát nhanh nhất thành phố.",
+    "城里"
+   ],
+   [
+    "我在城里工作，父母住在农村。",
+    "Wǒ zài chénglǐ gōngzuò, fùmǔ zhù zài nóngcūn.",
+    "Mình làm việc trên thành phố, bố mẹ sống ở nông thôn.",
+    "城里"
+   ]
+  ]
+ },
+ {
+  "hz": "鲜",
+  "py": "xiān",
+  "pos": "tính từ · adj.",
+  "vn": "ngọt thơm, đậm đà (vị)",
+  "hv": "TIÊN",
+  "use": "Dùng khi khen VỊ NGỌT tự nhiên, đậm đà của canh, cá, tôm, gà: 味道 + 很鲜, 汤 + 很鲜, 又鲜又……. 鲜 = vị ngọt đậm; 新鲜 (HSK3) = tươi mới (rau, cá). Ngọt đường → 甜.",
+  "tip": "鱼 (cá) + 羊 (cừu): cá với cừu đều là món ngọt thịt → vị ngon. Hán Việt TIÊN.",
+  "ph": [
+   [
+    "味道很鲜",
+    "wèidào hěn xiān",
+    "vị rất ngọt thơm"
+   ],
+   [
+    "鱼汤很鲜",
+    "yútāng hěn xiān",
+    "canh cá rất ngọt"
+   ]
+  ],
+  "se": [
+   [
+    "鸡汤很鲜，林静静心里更暖。",
+    "Jītāng hěn xiān, Lín Jìngjing xīnli gèng nuǎn.",
+    "Canh gà rất ngọt, lòng Lâm Tĩnh Tĩnh càng ấm.",
+    "鲜"
+   ],
+   [
+    "今天刚买的鱼，做汤特别鲜。",
+    "Jīntiān gāng mǎi de yú, zuò tāng tèbié xiān.",
+    "Cá mới mua hôm nay, nấu canh ngọt lắm.",
+    "鲜"
+   ]
+  ]
+ },
+ {
+  "hz": "暖",
+  "py": "nuǎn",
+  "pos": "tính từ · adj.",
+  "vn": "ấm",
+  "hv": "NOÃN",
+  "use": "Dùng khi nói lòng ẤM vì được quan tâm; hoặc trời, áo ấm (viết ngắn gọn): 心里 + 很暖, 天 + 暖了. ◇ Đề cương xếp cấp 6 (词语表 cuối sách đánh *). Nói thường → 暖和 (Bài 10).",
+  "tip": "日 (mặt trời) + 爰 (tay kéo lại): kéo mặt trời lại gần → ấm. Hán Việt NOÃN.",
+  "ph": [
+   [
+    "心里很暖",
+    "xīnli hěn nuǎn",
+    "trong lòng rất ấm"
+   ],
+   [
+    "天暖了",
+    "tiān nuǎn le",
+    "trời ấm lên rồi"
+   ]
+  ],
+  "se": [
+   [
+    "林静静心里更暖，她觉得父母好像就在身边。",
+    "Lín Jìngjing xīnli gèng nuǎn, tā juéde fùmǔ hǎoxiàng jiù zài shēnbiān.",
+    "Lòng Lâm Tĩnh Tĩnh càng ấm, cô thấy như bố mẹ đang ở ngay bên.",
+    "暖"
+   ],
+   [
+    "春天来了，天气一天比一天暖了。",
+    "Chūntiān lái le, tiānqì yì tiān bǐ yì tiān nuǎn le.",
+    "Xuân về, trời mỗi ngày một ấm hơn.",
+    "天暖了"
+   ]
+  ]
+ },
+ {
+  "hz": "勇敢",
+  "py": "yǒnggǎn",
+  "pos": "tính từ · adj.",
+  "vn": "dũng cảm",
+  "hv": "DŨNG CẢM",
+  "use": "Dùng khi khen hoặc khuyên ai KHÔNG SỢ trước khó khăn, nguy hiểm, nỗi đau: 很勇敢, 勇敢地 + V, 勇敢面对. Hán–Việt giống tiếng Việt. 敢 + V (động từ năng nguyện) ↔ 勇敢 (tính từ: 很勇敢).",
+  "tip": "勇 (phần trên + 力 sức: có sức mạnh) + 敢 (dám, Bài 5): có sức và dám làm. Hán Việt DŨNG CẢM.",
+  "ph": [
+   [
+    "勇敢面对",
+    "yǒnggǎn miànduì",
+    "dũng cảm đối mặt"
+   ],
+   [
+    "很勇敢",
+    "hěn yǒnggǎn",
+    "rất dũng cảm"
+   ]
+  ],
+  "se": [
+   [
+    "遇到困难别害怕，要勇敢面对。",
+    "Yùdào kùnnan bié hàipà, yào yǒnggǎn miànduì.",
+    "Gặp khó khăn đừng sợ, phải dũng cảm đối mặt.",
+    "勇敢面对"
+   ],
+   [
+    "这个孩子打针的时候没哭，真勇敢！",
+    "Zhège háizi dǎzhēn de shíhou méi kū, zhēn yǒnggǎn!",
+    "Bé này tiêm mà không khóc, dũng cảm quá!",
+    "勇敢"
+   ]
+  ]
+ }
+]

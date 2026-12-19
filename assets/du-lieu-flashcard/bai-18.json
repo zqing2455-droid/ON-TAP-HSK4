@@ -1,0 +1,1367 @@
+[
+ {
+  "hz": "猜",
+  "py": "cāi",
+  "pos": "động từ · v.",
+  "vn": "đoán",
+  "hv": "SAI",
+  "use": "Dùng khi CHƯA BIẾT đáp án mà nói thử một câu trả lời; hoặc đố người khác “cậu đoán xem…”: 你猜 + câu hỏi, 我猜 + câu, 猜 + 对 / 错 / 到 + 了, 猜一猜. ≠ 估计: 估计 tính ra từ tình hình mình biết; 猜 có thể đoán mò. Đố người khác dùng 你猜 (✗ 你估计我是谁？).",
+  "tip": "犭 (con thú) + 青 (xanh): thấy một bóng xanh động đậy trong bụi, chưa biết con gì → phải ĐOÁN. Hán Việt SAI.",
+  "ph": [
+   [
+    "猜一猜",
+    "cāi yi cāi",
+    "đoán thử xem"
+   ],
+   [
+    "猜对了",
+    "cāiduì le",
+    "đoán đúng rồi"
+   ]
+  ],
+  "se": [
+   [
+    "我猜是两百块，对不对？",
+    "Wǒ cāi shì liǎngbǎi kuài, duì búduì?",
+    "Tôi đoán là hai trăm tệ, đúng không?",
+    "我猜"
+   ],
+   [
+    "我猜老师是骑电动车来的。",
+    "Wǒ cāi lǎoshī shì qí diàndòngchē lái de.",
+    "Tôi đoán thầy đi xe máy điện đến.",
+    "我猜"
+   ]
+  ]
+ },
+ {
+  "hz": "共享单车",
+  "py": "gòngxiǎng dānchē",
+  "pos": "danh từ · n.",
+  "vn": "xe đạp dùng chung, xe đạp công cộng",
+  "hv": "CỘNG HƯỞNG ĐƠN XA",
+  "use": "Dùng khi nói loại xe đạp ai cũng đi được: QUÉT MÃ mở khoá, trả tiền theo lượt, đi xong để lại cho người sau: 骑 / 扫 + 共享单车, 一辆共享单车, 骑共享单车 + 去 / 到 + nơi. Dùng 骑, không dùng 坐 (✗ 坐共享单车); lượng từ 辆. Xe đạp RIÊNG của mình → 自行车 (✗ 爸爸送我一辆共享单车).",
+  "tip": "共 (cùng) + 享 (hưởng) + 单 (một, lẻ) + 车 (xe): chiếc xe đạp mọi người cùng hưởng. Hán Việt CỘNG HƯỞNG ĐƠN XA.",
+  "ph": [
+   [
+    "骑共享单车",
+    "qí gòngxiǎng dānchē",
+    "đi xe đạp công cộng"
+   ],
+   [
+    "一辆共享单车",
+    "yí liàng gòngxiǎng dānchē",
+    "một chiếc xe đạp công cộng"
+   ]
+  ],
+  "se": [
+   [
+    "没有公交车了，我骑共享单车回家。",
+    "Méiyǒu gōngjiāochē le, wǒ qí gòngxiǎng dānchē huíjiā.",
+    "Hết xe buýt rồi, tôi đạp xe đạp công cộng về nhà.",
+    "骑共享单车"
+   ],
+   [
+    "我们这儿也有共享单车，不过我还没骑过。",
+    "Wǒmen zhèr yě yǒu gòngxiǎng dānchē, búguò wǒ hái méi qí guo.",
+    "Chỗ chúng tôi cũng có xe đạp công cộng, có điều tôi chưa đi bao giờ.",
+    "共享单车"
+   ]
+  ]
+ },
+ {
+  "hz": "对",
+  "py": "duì",
+  "pos": "động từ · v.",
+  "vn": "hướng vào, chĩa vào, quay về phía",
+  "hv": "ĐỐI",
+  "use": "Dùng khi HƯỚNG THẲNG một vật (điện thoại, máy ảnh) hoặc mặt mình vào một mục tiêu trước mắt: 对着 + mục tiêu + V (对着镜子笑), 把 + N + 对着 + mục tiêu. Nghĩa này hay đi với 着: ✗ 你对二维码扫一下 → 对着二维码扫一下. Khác 对 “đúng” (HSK1) và giới từ 对 “đối với” (我对历史感兴趣).",
+  "tip": "又 (bàn tay) + 寸 (tấc): tay chỉnh từng tấc cho thẳng vào đích → HƯỚNG VÀO. Hán Việt ĐỐI.",
+  "ph": [
+   [
+    "对着二维码",
+    "duìzhe èrwéimǎ",
+    "hướng vào mã QR"
+   ],
+   [
+    "对着镜子",
+    "duìzhe jìngzi",
+    "quay vào gương"
+   ]
+  ],
+  "se": [
+   [
+    "大家对着手机笑一笑！",
+    "Dàjiā duìzhe shǒujī xiào yi xiào!",
+    "Mọi người nhìn vào điện thoại cười lên nào!",
+    "对着手机"
+   ],
+   [
+    "我常常对着镜子练习说中文。",
+    "Wǒ chángcháng duìzhe jìngzi liànxí shuō Zhōngwén.",
+    "Mình hay đứng trước gương tập nói tiếng Trung.",
+    "对着镜子"
+   ]
+  ]
+ },
+ {
+  "hz": "说明",
+  "py": "shuōmíng",
+  "pos": "danh từ / động từ",
+  "vn": "bản hướng dẫn; nói rõ, trình bày rõ",
+  "hv": "THUYẾT MINH",
+  "use": "Dùng khi nói BẢN HƯỚNG DẪN đi kèm món đồ, ứng dụng; hoặc khi TRÌNH BÀY RÕ tình hình, cách làm, lí do: 使用说明, 看说明, (向 + người) + 说明 + 情况 / 原因, 说明一下. ≠ 解释: 解释 gỡ thắc mắc, hiểu lầm; 说明 trình bày cho rõ. “Thuyết minh phim” không phải 说明.",
+  "tip": "说 (nói) + 明 (日 + 月: sáng): nói cho sáng tỏ. Hán Việt THUYẾT MINH.",
+  "ph": [
+   [
+    "使用说明",
+    "shǐyòng shuōmíng",
+    "hướng dẫn sử dụng"
+   ],
+   [
+    "说明一下情况",
+    "shuōmíng yíxià qíngkuàng",
+    "trình bày rõ tình hình"
+   ]
+  ],
+  "se": [
+   [
+    "对不起，我来晚了，我向您说明一下原因。",
+    "Duìbùqǐ, wǒ lái wǎn le, wǒ xiàng nín shuōmíng yíxià yuányīn.",
+    "Xin lỗi, em đến muộn, em xin trình bày rõ lý do với anh.",
+    "说明一下原因"
+   ],
+   [
+    "我一般不看说明，不会用的时候才看。",
+    "Wǒ yìbān bú kàn shuōmíng, bú huì yòng de shíhou cái kàn.",
+    "Tôi thường không đọc hướng dẫn, lúc không biết dùng mới đọc.",
+    "不看说明"
+   ]
+  ]
+ },
+ {
+  "hz": "办事",
+  "py": "bànshì",
+  "pos": "động từ · v.",
+  "vn": "làm việc, lo việc (giải quyết một việc cụ thể)",
+  "hv": "BIỆN SỰ",
+  "use": "Dùng khi đi ra ngoài, đến cơ quan, ngân hàng… để LO XONG một việc cụ thể (giấy tờ, tiền nong, việc riêng): 去 + nơi + 办事, 出去 / 出门 + 办事, 办 + 点儿 / 一件 + 事. Đi làm hằng ngày → 上班 / 工作 (✗ 我每天八点去公司办事). Từ tách được: 办一件事 (✗ 办事一件).",
+  "tip": "办 (力 sức + hai chấm hai bên: ra sức xoay xở) + 事 (việc): ra sức lo cho xong việc. Hán Việt BIỆN SỰ.",
+  "ph": [
+   [
+    "出去办事",
+    "chūqù bànshì",
+    "ra ngoài lo việc"
+   ],
+   [
+    "去银行办事",
+    "qù yínháng bànshì",
+    "ra ngân hàng làm thủ tục"
+   ]
+  ],
+  "se": [
+   [
+    "我在银行办事呢，一个小时以后见吧。",
+    "Wǒ zài yínháng bànshì ne, yí gè xiǎoshí yǐhòu jiàn ba.",
+    "Tôi đang làm thủ tục ở ngân hàng, một tiếng nữa gặp nhé.",
+    "在银行办事"
+   ],
+   [
+    "我出去办事的时候，一般坐公交车。",
+    "Wǒ chūqù bànshì de shíhou, yìbān zuò gōngjiāochē.",
+    "Khi ra ngoài lo việc, tôi thường đi xe buýt.",
+    "出去办事"
+   ]
+  ]
+ },
+ {
+  "hz": "出口",
+  "py": "chūkǒu",
+  "pos": "danh từ · n.",
+  "vn": "lối ra, cửa ra",
+  "hv": "XUẤT KHẨU",
+  "use": "Dùng khi chỉ LỐI ĐI RA của ga tàu, siêu thị, bãi xe, đường cao tốc: 在出口 + 见 / 等, 从……出口 + 出去, số / hướng + 出口. “Xuất khẩu hàng hoá” cũng là 出口 (động từ, ◇). Lối vào → 入口 (HSK4).",
+  "tip": "出 (ra) + 口 (cái miệng, cửa): cửa để đi ra. Hán Việt XUẤT KHẨU.",
+  "ph": [
+   [
+    "地铁出口",
+    "dìtiě chūkǒu",
+    "lối ra ga tàu điện ngầm"
+   ],
+   [
+    "在出口等你",
+    "zài chūkǒu děng nǐ",
+    "đợi bạn ở lối ra"
+   ]
+  ],
+  "se": [
+   [
+    "快到那边那个出口时又推了一小段。",
+    "Kuài dào nàbiān nàge chūkǒu shí yòu tuī le yì xiǎo duàn.",
+    "Gần đến lối ra đằng kia thì tớ lại dắt xe thêm một đoạn ngắn.",
+    "出口"
+   ],
+   [
+    "我在地铁二号出口等你。",
+    "Wǒ zài dìtiě èr hào chūkǒu děng nǐ.",
+    "Mình đợi cậu ở lối ra số 2 ga tàu điện ngầm nhé.",
+    "二号出口"
+   ]
+  ]
+ },
+ {
+  "hz": "推",
+  "py": "tuī",
+  "pos": "động từ · v.",
+  "vn": "đẩy; dắt (xe)",
+  "hv": "THÔI",
+  "use": "Dùng khi dùng tay ĐẨY một vật về phía trước (cửa, xe, xe đẩy hàng): 推 + 门 / 车, 推着 + N + 走, 推 + 开 / 进去 / 一下. Dắt xe đạp, xe máy cũng là 推 (✗ 拉自行车). Đối lập: 拉 kéo (HSK4). Trên cửa: 推 đẩy ↔ 拉 kéo.",
+  "tip": "扌 (tay) + 隹 (con chim đuôi ngắn): tay đẩy con chim cho bay lên → ĐẨY. Hán Việt THÔI.",
+  "ph": [
+   [
+    "推门",
+    "tuīmén",
+    "đẩy cửa"
+   ],
+   [
+    "推着自行车走",
+    "tuīzhe zìxíngchē zǒu",
+    "dắt xe đạp đi"
+   ]
+  ],
+  "se": [
+   [
+    "快到那边那个出口时又推了一小段。",
+    "Kuài dào nàbiān nàge chūkǒu shí yòu tuī le yì xiǎo duàn.",
+    "Gần đến lối ra đằng kia thì tớ lại dắt xe thêm một đoạn ngắn.",
+    "推"
+   ],
+   [
+    "车没电了，我们只好推着走。",
+    "Chē méi diàn le, wǒmen zhǐhǎo tuīzhe zǒu.",
+    "Xe hết điện, bọn mình đành dắt bộ.",
+    "推"
+   ]
+  ]
+ },
+ {
+  "hz": "二维码",
+  "py": "èrwéimǎ",
+  "pos": "danh từ · n.",
+  "vn": "mã QR",
+  "hv": "NHỊ DUY MÃ",
+  "use": "Dùng khi nói cái Ô VUÔNG đen trắng để quét bằng điện thoại (trả tiền, kết bạn, xem thực đơn): 扫 + 二维码, 对着二维码 + 扫, ……的二维码. ◇ Cấp 5 (sách đánh *). “Quét mã” nói gọn → 扫码 (Bài 3).",
+  "tip": "二 (hai) + 维 (chiều) + 码 (mã số): mã có hai chiều ngang – dọc. Hán Việt NHỊ DUY MÃ.",
+  "ph": [
+   [
+    "扫二维码",
+    "sǎo èrwéimǎ",
+    "quét mã QR"
+   ],
+   [
+    "对着二维码",
+    "duìzhe èrwéimǎ",
+    "hướng vào mã QR"
+   ]
+  ],
+  "se": [
+   [
+    "对着共享单车上的二维码扫一下，在App上完成注册就可以了。",
+    "Duìzhe gòngxiǎng dānchē shàng de èrwéimǎ sǎo yíxià, zài App shàng wánchéng zhùcè jiù kěyǐ le.",
+    "Hướng vào mã QR trên xe quét một cái, đăng kí xong trên App là được.",
+    "二维码"
+   ],
+   [
+    "这家饭馆点菜要扫桌子上的二维码。",
+    "Zhè jiā fànguǎn diǎncài yào sǎo zhuōzi shang de èrwéimǎ.",
+    "Quán này gọi món thì phải quét mã QR trên bàn.",
+    "桌子上的二维码"
+   ]
+  ]
+ },
+ {
+  "hz": "注册",
+  "py": "zhùcè",
+  "pos": "động từ · v.",
+  "vn": "đăng kí (tài khoản, tên)",
+  "hv": "CHÚ SÁCH",
+  "use": "Dùng khi LẬP TÀI KHOẢN trên ứng dụng, trang web; khi ghi tên nhập học, lập công ty: 注册 + App / 账号 / 公司, 完成注册, 在……上注册. ◇ Cấp 5 (sách đánh *). Đăng kí thi, đăng kí lớp học → 报名 (Bài 15): ✗ 注册考试.",
+  "tip": "注 (氵 + 主: rót vào, ghi vào) + 册 (tập sổ): ghi tên vào sổ. Hán Việt CHÚ SÁCH.",
+  "ph": [
+   [
+    "完成注册",
+    "wánchéng zhùcè",
+    "đăng kí xong"
+   ],
+   [
+    "先注册再使用",
+    "xiān zhùcè zài shǐyòng",
+    "đăng kí trước rồi mới dùng"
+   ]
+  ],
+  "se": [
+   [
+    "在App上完成注册就可以了。",
+    "Zài App shàng wánchéng zhùcè jiù kěyǐ le.",
+    "Đăng kí xong trên App là được.",
+    "完成注册"
+   ],
+   [
+    "第一次用这个网站，要先注册。",
+    "Dì yī cì yòng zhège wǎngzhàn, yào xiān zhùcè.",
+    "Lần đầu dùng trang web này phải đăng kí trước.",
+    "注册"
+   ]
+  ]
+ },
+ {
+  "hz": "费用",
+  "py": "fèiyong",
+  "pos": "danh từ · n.",
+  "vn": "chi phí, khoản tiền phải trả",
+  "hv": "PHÍ DỤNG",
+  "use": "Dùng khi nói KHOẢN TIỀN phải chi cho một việc (đi lại, học hành, dịch vụ): 费用 + 高 / 低, 支付费用, ……的费用, 费用标准. 用 đọc nhẹ. Giá của một món hàng → 价格 (Bài 2); 费用 là tiền chi cho VIỆC.",
+  "tip": "费 (弗 + 贝 tiền: tiền tiêu đi) + 用 (dùng): tiền dùng cho việc gì. Hán Việt PHÍ DỤNG.",
+  "ph": [
+   [
+    "支付费用",
+    "zhīfù fèiyong",
+    "trả phí"
+   ],
+   [
+    "旅行的费用",
+    "lǚxíng de fèiyong",
+    "chi phí chuyến đi"
+   ]
+  ],
+  "se": [
+   [
+    "怎么使用、费用标准什么的App上都有说明。",
+    "Zěnme shǐyòng, fèiyong biāozhǔn shénme de App shàng dōu yǒu shuōmíng.",
+    "Cách dùng, mức phí… trên App đều có hướng dẫn.",
+    "费用标准"
+   ],
+   [
+    "住院的费用不低，大家一起帮帮他吧。",
+    "Zhùyuàn de fèiyong bù dī, dàjiā yìqǐ bāngbang tā ba.",
+    "Chi phí nằm viện không thấp, mọi người cùng giúp anh ấy nhé.",
+    "费用"
+   ]
+  ]
+ },
+ {
+  "hz": "差点儿",
+  "py": "chàdiǎnr",
+  "pos": "phó từ · adv.",
+  "vn": "suýt nữa, suýt",
+  "hv": "SAI ĐIỂM NHI",
+  "use": "Dùng khi một việc CHỈ THIẾU CHÚT XÍU là xảy ra nhưng rốt cuộc KHÔNG xảy ra — kể với vẻ hú vía: 差点儿 + (没) + V việc XẤU = không xảy ra; 差点儿 + 没 + V việc TỐT = suýt không được, nhưng ĐƯỢC. Bẫy: 差点儿迟到 và 差点儿没迟到 đều là KHÔNG muộn.",
+  "tip": "差 (thiếu) + 点儿 (một chút): chỉ thiếu một chút nữa thôi. Hán Việt SAI ĐIỂM NHI.",
+  "ph": [
+   [
+    "差点儿忘了",
+    "chàdiǎnr wàng le",
+    "suýt nữa thì quên"
+   ],
+   [
+    "差点儿迟到",
+    "chàdiǎnr chídào",
+    "suýt nữa thì muộn"
+   ]
+  ],
+  "se": [
+   [
+    "我今天起晚了，差点儿迟到。",
+    "Wǒ jīntiān qǐ wǎn le, chàdiǎnr chídào.",
+    "Hôm nay mình dậy muộn, suýt nữa thì đến trễ.",
+    "差点儿迟到"
+   ],
+   [
+    "上个星期我差点儿忘了妈妈的生日。",
+    "Shàng gè xīngqī wǒ chàdiǎnr wàng le māma de shēngrì.",
+    "Tuần trước tôi suýt nữa thì quên sinh nhật mẹ.",
+    "差点儿忘了"
+   ]
+  ]
+ },
+ {
+  "hz": "拍",
+  "py": "pāi",
+  "pos": "động từ · v.",
+  "vn": "chụp (ảnh), quay (video, phim)",
+  "hv": "PHÁCH",
+  "use": "Dùng khi dùng điện thoại, máy ảnh GHI LẠI hình ảnh: chụp ảnh, quay video, làm phim: 拍 + 照片 / 视频 / 电影, 拍 + 一张 / 一段 / 一个 + N, 拍 + 完 / 好 / 下来, 给 + người + 拍 + N. “Chụp” và “quay” đều là 拍. 拍照 (HSK3) đã có sẵn tân ngữ: ✗ 拍照两张 → 拍两张照片.",
+  "tip": "扌 (tay) + 白 (bạch — gần âm “phách”): tay bấm “phạch” một cái là có ảnh. Hán Việt PHÁCH.",
+  "ph": [
+   [
+    "拍短视频",
+    "pāi duǎn shìpín",
+    "quay video ngắn"
+   ],
+   [
+    "拍一张照片",
+    "pāi yì zhāng zhàopiān",
+    "chụp một tấm ảnh"
+   ]
+  ],
+  "se": [
+   [
+    "您好，可以帮我们拍一张照片吗？",
+    "Nínhǎo, kěyǐ bāng wǒmen pāi yì zhāng zhàopiān ma?",
+    "Chào anh, anh chụp giúp bọn em một tấm ảnh được không?",
+    "拍一张照片"
+   ],
+   [
+    "我喜欢拍视频，一般拍我家的小猫。",
+    "Wǒ xǐhuan pāi shìpín, yìbān pāi wǒ jiā de xiǎo māo.",
+    "Tôi thích quay video, thường quay con mèo nhà tôi.",
+    "拍视频"
+   ]
+  ]
+ },
+ {
+  "hz": "讨论",
+  "py": "tǎolùn",
+  "pos": "động từ · v.",
+  "vn": "thảo luận",
+  "hv": "THẢO LUẬN",
+  "use": "Dùng khi một nhóm người TRAO ĐỔI Ý KIẾN qua lại về một vấn đề (trong lớp, cuộc họp): 讨论 + vấn đề, 跟 / 和 + người + 讨论, 讨论一下, 小组讨论. ≠ 商量: 商量 hỏi ý nhau để QUYẾT chuyện đời thường. Tân ngữ là VIỆC: ✗ 讨论同学 → 跟同学讨论.",
+  "tip": "讨 (讠 lời + 寸 tấc: hỏi cho ra từng tấc) + 论 (讠 + 仑: nói có thứ tự). Hán Việt THẢO LUẬN.",
+  "ph": [
+   [
+    "小组讨论",
+    "xiǎozǔ tǎolùn",
+    "thảo luận nhóm"
+   ],
+   [
+    "讨论问题",
+    "tǎolùn wèntí",
+    "thảo luận vấn đề"
+   ]
+  ],
+  "se": [
+   [
+    "这道题有点儿难，我们一起讨论一下吧。",
+    "Zhè dào tí yǒudiǎnr nán, wǒmen yìqǐ tǎolùn yíxià ba.",
+    "Bài này hơi khó, chúng mình cùng thảo luận một chút nhé.",
+    "讨论一下"
+   ],
+   [
+    "我喜欢跟同学讨论，这样能听到不同的想法。",
+    "Wǒ xǐhuan gēn tóngxué tǎolùn, zhèyàng néng tīngdào bùtóng de xiǎngfǎ.",
+    "Tôi thích thảo luận với bạn học, như vậy được nghe nhiều ý kiến khác nhau.",
+    "跟同学讨论"
+   ]
+  ]
+ },
+ {
+  "hz": "互联网",
+  "py": "hùliánwǎng",
+  "pos": "danh từ · n.",
+  "vn": "Internet, mạng Internet",
+  "hv": "HỖ LIÊN VÕNG",
+  "use": "Dùng khi nói về Internet như một CÔNG NGHỆ, một NGÀNH, hoặc nơi đăng tải thông tin cho cả thế giới xem: 放到 / 发到 + 互联网上, 通过互联网 + V, 互联网 + 技术 / 公司 / 医院. Chỉ nơi chốn phải có 上: ✗ 放到互联网 → 放到互联网上. Nói hằng ngày gọn hơn: 网上 · 上网 (Wi-Fi, mạng yếu → 网络 / 网).",
+  "tip": "互 (lẫn nhau, 互相) + 联 (nối, 联系) + 网 (tấm lưới): tấm lưới nối mọi người với nhau. Hán Việt HỖ LIÊN VÕNG.",
+  "ph": [
+   [
+    "放到互联网上",
+    "fàngdào hùliánwǎng shàng",
+    "đăng lên mạng Internet"
+   ],
+   [
+    "互联网技术",
+    "hùliánwǎng jìshù",
+    "công nghệ Internet"
+   ]
+  ],
+  "se": [
+   [
+    "爷爷，我是通过互联网工作的。",
+    "Yéye, wǒ shì tōngguò hùliánwǎng gōngzuò de.",
+    "Ông ơi, cháu làm việc qua mạng Internet ạ.",
+    "互联网"
+   ],
+   [
+    "没有互联网的话，我就不能和外国朋友聊天儿了。",
+    "Méiyǒu hùliánwǎng dehuà, wǒ jiù bù néng hé wàiguó péngyou liáotiānr le.",
+    "Nếu không có Internet, tôi sẽ không trò chuyện được với bạn nước ngoài.",
+    "互联网"
+   ]
+  ]
+ },
+ {
+  "hz": "各个",
+  "py": "gègè",
+  "pos": "đại từ · pron.",
+  "vn": "các, từng… một",
+  "hv": "CÁC CÁ",
+  "use": "Dùng khi nói TẤT CẢ các đơn vị cùng loại, đơn vị nào cũng có (các nhóm, các lớp, các phòng): 各个 + N (小组 / 学校 / 房间), 各个 + N + 都 + ……. Sau 各个 đi liền danh từ, không thêm 的. Gọi lịch sự cả nhóm người → 各位: 各位同学.",
+  "tip": "各 (mỗi, Bài 5) + 个: từng cái một, không sót cái nào. Hán Việt CÁC CÁ.",
+  "ph": [
+   [
+    "各个小组",
+    "gègè xiǎozǔ",
+    "các nhóm"
+   ],
+   [
+    "各个方面",
+    "gègè fāngmiàn",
+    "các mặt"
+   ]
+  ],
+  "se": [
+   [
+    "老师叫各个小组拍个短视频，介绍中国美食。",
+    "Lǎoshī jiào gègè xiǎozǔ pāi gè duǎn shìpín, jièshào Zhōngguó měishí.",
+    "Cô bảo các nhóm quay một video ngắn giới thiệu món ngon Trung Quốc.",
+    "各个小组"
+   ],
+   [
+    "各个班都准备了节目。",
+    "Gègè bān dōu zhǔnbèi le jiémù.",
+    "Các lớp đều chuẩn bị tiết mục.",
+    "各个"
+   ]
+  ]
+ },
+ {
+  "hz": "小组",
+  "py": "xiǎozǔ",
+  "pos": "danh từ · n.",
+  "vn": "nhóm nhỏ, tổ",
+  "hv": "TIỂU TỔ",
+  "use": "Dùng khi nói NHÓM vài người được chia ra để cùng học, cùng làm việc: 一个小组, 小组 + 讨论 / 活动 / 作业, 分成 + số + 个小组. Nhóm trò chuyện trên mạng → 群 (◇ HSK5). Ở lớp học nói 小组, không dùng 组 một mình khi đếm người.",
+  "tip": "小 (nhỏ) + 组 (纟 + 且: sợi tơ bện lại với nhau): vài người bện lại thành nhóm. Hán Việt TIỂU TỔ.",
+  "ph": [
+   [
+    "我们小组",
+    "wǒmen xiǎozǔ",
+    "nhóm chúng tôi"
+   ],
+   [
+    "分成三个小组",
+    "fēnchéng sān gè xiǎozǔ",
+    "chia thành ba nhóm"
+   ]
+  ],
+  "se": [
+   [
+    "我们小组讨论后决定，由AI小语演厨师。",
+    "Wǒmen xiǎozǔ tǎolùn hòu juédìng, yóu AI Xiǎoyǔ yǎn chúshī.",
+    "Nhóm tớ thảo luận xong quyết định để AI Tiểu Ngữ đóng vai đầu bếp.",
+    "小组讨论"
+   ],
+   [
+    "三个人一个小组，一起完成这个作业。",
+    "Sān gè rén yí gè xiǎozǔ, yìqǐ wánchéng zhège zuòyè.",
+    "Ba người một nhóm, cùng hoàn thành bài tập này.",
+    "小组"
+   ]
+  ]
+ },
+ {
+  "hz": "演",
+  "py": "yǎn",
+  "pos": "động từ · v.",
+  "vn": "diễn, đóng (vai)",
+  "hv": "DIỄN",
+  "use": "Dùng khi ĐÓNG VAI một nhân vật trong phim, kịch, video: 演 + vai (演厨师), 演 + 电影 / 节目, 演得 + 很好. Cả buổi diễn → 演出; lên biểu diễn một tiết mục → 表演 (HSK3).",
+  "tip": "氵 (nước) + 寅: nước chảy dài ra → trải câu chuyện ra cho người xem. Chữ đã gặp trong 演出 (Bài 13). Hán Việt DIỄN.",
+  "ph": [
+   [
+    "演厨师",
+    "yǎn chúshī",
+    "đóng vai đầu bếp"
+   ],
+   [
+    "演电影",
+    "yǎn diànyǐng",
+    "đóng phim"
+   ]
+  ],
+  "se": [
+   [
+    "由AI小语演厨师，做出中国各地的著名小吃。",
+    "Yóu AI Xiǎoyǔ yǎn chúshī, zuòchū Zhōngguó gèdì de zhùmíng xiǎochī.",
+    "Để AI Tiểu Ngữ đóng vai đầu bếp, làm ra các món ăn vặt nổi tiếng khắp Trung Quốc.",
+    "演厨师"
+   ],
+   [
+    "他在这个电影里演一位老师，演得真好。",
+    "Tā zài zhège diànyǐng lǐ yǎn yí wèi lǎoshī, yǎn de zhēn hǎo.",
+    "Anh ấy đóng vai thầy giáo trong phim này, diễn hay thật.",
+    "演"
+   ]
+  ]
+ },
+ {
+  "hz": "厨师",
+  "py": "chúshī",
+  "pos": "danh từ · n.",
+  "vn": "đầu bếp",
+  "hv": "TRÙ SƯ",
+  "use": "Dùng khi nói người NẤU ĂN CHUYÊN NGHIỆP ở nhà hàng, khách sạn: 一位 / 一名 + 厨师, 当厨师, 请厨师 + V. Lượng từ 位 / 名 (✗ 一个厨师傅). Gọi trực tiếp ở quán → 师傅 (HSK4).",
+  "tip": "厨 (厂 mái + 豆 + 寸 tay: dưới mái có người nấu đậu — 厨房 Bài 2) + 师 (thầy): thầy của gian bếp. Hán Việt TRÙ SƯ.",
+  "ph": [
+   [
+    "一位厨师",
+    "yí wèi chúshī",
+    "một đầu bếp"
+   ],
+   [
+    "当厨师",
+    "dāng chúshī",
+    "làm đầu bếp"
+   ]
+  ],
+  "se": [
+   [
+    "由AI小语演厨师，做出中国各地的著名小吃。",
+    "Yóu AI Xiǎoyǔ yǎn chúshī, zuòchū Zhōngguó gèdì de zhùmíng xiǎochī.",
+    "Để AI Tiểu Ngữ đóng vai đầu bếp, làm ra các món ăn vặt nổi tiếng khắp Trung Quốc.",
+    "厨师"
+   ],
+   [
+    "这家饭馆的厨师做鱼做得特别好。",
+    "Zhè jiā fànguǎn de chúshī zuò yú zuò de tèbié hǎo.",
+    "Đầu bếp quán này nấu món cá ngon lắm.",
+    "厨师"
+   ]
+  ]
+ },
+ {
+  "hz": "各地",
+  "py": "gèdì",
+  "pos": "danh từ · n.",
+  "vn": "các nơi, khắp nơi",
+  "hv": "CÁC ĐỊA",
+  "use": "Dùng khi nói NHIỀU NƠI khác nhau trong một nước, trên thế giới: 中国 / 全国 / 世界 + 各地, 各地的 + N, 到各地 + V. Một nơi nào đó → 地方 (HSK1). “Khắp mọi chỗ quanh đây” → 到处 (HSK3).",
+  "tip": "各 (mỗi) + 地 (đất, nơi): mỗi nơi một chỗ → khắp các nơi. Hán Việt CÁC ĐỊA.",
+  "ph": [
+   [
+    "中国各地",
+    "Zhōngguó gèdì",
+    "khắp nơi ở Trung Quốc"
+   ],
+   [
+    "世界各地",
+    "shìjiè gèdì",
+    "khắp nơi trên thế giới"
+   ]
+  ],
+  "se": [
+   [
+    "让小语带大家到中国各地走一走、看一看。",
+    "Ràng Xiǎoyǔ dài dàjiā dào Zhōngguó gèdì zǒu yi zǒu, kàn yi kàn.",
+    "Để Tiểu Ngữ đưa mọi người đi đây đi đó khắp Trung Quốc.",
+    "中国各地"
+   ],
+   [
+    "每年都有世界各地的学生来这儿学中文。",
+    "Měi nián dōu yǒu shìjiè gèdì de xuésheng lái zhèr xué Zhōngwén.",
+    "Năm nào cũng có học sinh từ khắp nơi trên thế giới đến đây học tiếng Trung.",
+    "世界各地"
+   ]
+  ]
+ },
+ {
+  "hz": "著名",
+  "py": "zhùmíng",
+  "pos": "tính từ · adj.",
+  "vn": "nổi tiếng (trang trọng)",
+  "hv": "TRỨ DANH",
+  "use": "Dùng khi giới thiệu TRANG TRỌNG một người, nơi, món ăn được nhiều người biết và đánh giá cao: 著名的 + N, 著名 + 作家 / 景点 / 小吃, 以……著名. Nói thường → 有名 (HSK3). 著名 hay đứng trước danh từ; làm vị ngữ khẩu ngữ → 很有名.",
+  "tip": "著 (艹 + 者: như cỏ mọc hẳn lên, ai cũng thấy rõ) + 名 (tên): tên tuổi ai cũng thấy. Hán Việt TRỨ DANH.",
+  "ph": [
+   [
+    "著名小吃",
+    "zhùmíng xiǎochī",
+    "món ăn vặt nổi tiếng"
+   ],
+   [
+    "著名的景点",
+    "zhùmíng de jǐngdiǎn",
+    "điểm tham quan nổi tiếng"
+   ]
+  ],
+  "se": [
+   [
+    "做出中国各地的著名小吃。",
+    "Zuòchū Zhōngguó gèdì de zhùmíng xiǎochī.",
+    "Làm ra các món ăn vặt nổi tiếng khắp Trung Quốc.",
+    "著名小吃"
+   ],
+   [
+    "长城是中国著名的景点。",
+    "Chángchéng shì Zhōngguó zhùmíng de jǐngdiǎn.",
+    "Trường Thành là điểm tham quan nổi tiếng của Trung Quốc.",
+    "著名的景点"
+   ]
+  ]
+ },
+ {
+  "hz": "小吃",
+  "py": "xiǎochī",
+  "pos": "danh từ · n.",
+  "vn": "món ăn vặt, món ăn đường phố",
+  "hv": "TIỂU NGẬT",
+  "use": "Dùng khi nói những MÓN ĂN NHẸ đặc trưng của một vùng, bán ở quán nhỏ, chợ: 吃 / 尝 + 小吃, nơi + (的) 小吃, 一种小吃. ≠ 零食 (HSK4): bim bim, kẹo, hạt. 小吃 là món nấu, món quà của địa phương.",
+  "tip": "小 (nhỏ) + 吃 (ăn): món ăn nho nhỏ. Hán Việt TIỂU NGẬT.",
+  "ph": [
+   [
+    "吃小吃",
+    "chī xiǎochī",
+    "ăn quà vặt"
+   ],
+   [
+    "北京小吃",
+    "Běijīng xiǎochī",
+    "món ăn vặt Bắc Kinh"
+   ]
+  ],
+  "se": [
+   [
+    "视频里，小语做的小吃丰富多样，看起来好吃极了。",
+    "Shìpín lǐ, Xiǎoyǔ zuò de xiǎochī fēngfù duōyàng, kàn qǐlái hǎochī jíle.",
+    "Trong video, các món ăn vặt Tiểu Ngữ làm rất phong phú, trông ngon cực kì.",
+    "小吃"
+   ],
+   [
+    "来河内一定要尝尝这里的小吃。",
+    "Lái Hénèi yídìng yào chángchang zhèlǐ de xiǎochī.",
+    "Đến Hà Nội nhất định phải nếm các món ăn vặt ở đây.",
+    "小吃"
+   ]
+  ]
+ },
+ {
+  "hz": "点赞",
+  "py": "diǎnzàn",
+  "pos": "động từ · v.",
+  "vn": "bấm thích, thả tim",
+  "hv": "ĐIỂM TÁN",
+  "use": "Dùng khi BẤM “LIKE” cho bài đăng, video trên mạng; nghĩa rộng: khen ngợi ai: 给 + người / video + 点赞, 来点赞, 点 + 个赞. ◇ Cấp 5 (sách đánh *). Từ tách được: ✗ 点赞视频 → 给视频点赞.",
+  "tip": "点 (bấm) + 赞 (hai chữ 先 + 贝 của quý: người đi trước đem của quý tới → khen): bấm lời khen. Hán Việt ĐIỂM TÁN.",
+  "ph": [
+   [
+    "给视频点赞",
+    "gěi shìpín diǎnzàn",
+    "thả tim cho video"
+   ],
+   [
+    "很多人点赞",
+    "hěn duō rén diǎnzàn",
+    "nhiều người bấm thích"
+   ]
+  ],
+  "se": [
+   [
+    "后来这个视频让我同学放到了互联网上，很多人都来点赞。",
+    "Hòulái zhège shìpín ràng wǒ tóngxué fàngdào le hùliánwǎng shàng, hěn duō rén dōu lái diǎnzàn.",
+    "Sau đó video này được bạn tớ đăng lên mạng, rất nhiều người vào thả tim.",
+    "点赞"
+   ],
+   [
+    "你的照片真漂亮，我给你点赞了。",
+    "Nǐ de zhàopiān zhēn piàoliang, wǒ gěi nǐ diǎnzàn le.",
+    "Ảnh của cậu đẹp quá, tớ thả tim rồi đấy.",
+    "点赞"
+   ]
+  ]
+ },
+ {
+  "hz": "上门",
+  "py": "shàngmén",
+  "pos": "động từ · v.",
+  "vn": "đến tận nhà",
+  "hv": "THƯỢNG MÔN",
+  "use": "Dùng khi người làm dịch vụ (hoặc người có việc) ĐẾN TẬN NHÀ khách để làm giúp, giao hàng, sửa chữa: 上门 + V (修理 / 做饭 / 照顾……), 上门服务, 送货上门, 请 + người + 上门 + V. Không mang tân ngữ: ✗ 上门我家 → 来我家 / 上门. Bạn bè đến chơi → 来我家玩 (上门 nghe như có việc).",
+  "tip": "上 (tới) + 门 (cửa): người ta tới tận cửa nhà mình. Hán Việt THƯỢNG MÔN.",
+  "ph": [
+   [
+    "上门服务",
+    "shàngmén fúwù",
+    "dịch vụ tận nhà"
+   ],
+   [
+    "上门修理",
+    "shàngmén xiūlǐ",
+    "sửa chữa tận nhà"
+   ]
+  ],
+  "se": [
+   [
+    "您好，我家的空调坏了，你们可以上门修理吗？",
+    "Nínhǎo, wǒ jiā de kōngtiáo huài le, nǐmen kěyǐ shàngmén xiūlǐ ma?",
+    "Chào anh, điều hoà nhà tôi hỏng rồi, bên anh có thể đến tận nhà sửa không?",
+    "上门修理"
+   ],
+   [
+    "我用过上门打扫的服务，非常方便。",
+    "Wǒ yòng guò shàngmén dǎsǎo de fúwù, fēicháng fāngbiàn.",
+    "Tôi từng dùng dịch vụ dọn dẹp tận nhà, rất tiện.",
+    "上门打扫"
+   ]
+  ]
+ },
+ {
+  "hz": "到底",
+  "py": "dàodǐ",
+  "pos": "phó từ · adv.",
+  "vn": "rốt cuộc, cuối cùng là",
+  "hv": "ĐÁO ĐỂ",
+  "use": "Dùng khi SỐT RUỘT hoặc thắc mắc mãi chưa rõ, muốn hỏi CHO RA LẼ: S + 到底 + V 不 V / A 还是 B / từ để hỏi + ？. Không đi với 吗: ✗ 你到底去吗？ → 你到底去不去？ “Đáo để” (ghê gớm) ≠ 到底. Hỏi người trên, khách hàng thì tránh — nghe gắt.",
+  "tip": "到 (tới) + 底 (đáy, Bài 12): hỏi tới tận đáy mới thôi. Hán Việt ĐÁO ĐỂ.",
+  "ph": [
+   [
+    "到底去不去",
+    "dàodǐ qù bu qù",
+    "rốt cuộc có đi không"
+   ],
+   [
+    "到底怎么了",
+    "dàodǐ zěnme le",
+    "rốt cuộc làm sao thế"
+   ]
+  ],
+  "se": [
+   [
+    "你到底几点来啊？",
+    "Nǐ dàodǐ jǐ diǎn lái a?",
+    "Rốt cuộc mấy giờ cậu đến hả?",
+    "到底几点来"
+   ],
+   [
+    "我也不知道自己到底想做什么，看天气吧。",
+    "Wǒ yě bù zhīdào zìjǐ dàodǐ xiǎng zuò shénme, kàn tiānqì ba.",
+    "Tôi cũng không biết rốt cuộc mình muốn làm gì, tuỳ thời tiết vậy.",
+    "到底想做什么"
+   ]
+  ]
+ },
+ {
+  "hz": "仅",
+  "py": "jǐn",
+  "pos": "phó từ · adv.",
+  "vn": "chỉ, vỏn vẹn",
+  "hv": "CẬN",
+  "use": "Dùng khi VIẾT hoặc nói trang trọng (quảng cáo, tin tức) muốn nhấn con số, thời gian, phạm vi RẤT ÍT: 仅 + V + số lượng (仅用几天), 仅 + số lượng (仅十元), 仅……就……. Nói hằng ngày → 只. Hay đi với động từ một âm tiết: 仅用 · 仅有; nhấn mạnh hơn → 仅仅.",
+  "tip": "亻 (người) + 又 (bàn tay): một người, một bàn tay — CHỈ có bấy nhiêu. Hán Việt CẬN.",
+  "ph": [
+   [
+    "仅用几天",
+    "jǐn yòng jǐ tiān",
+    "chỉ mất vài ngày"
+   ],
+   [
+    "仅有三个人",
+    "jǐn yǒu sān gè rén",
+    "chỉ có ba người"
+   ]
+  ],
+  "se": [
+   [
+    "从地铁站出来，仅用两分钟就能走到我们店。",
+    "Cóng dìtiě zhàn chūlái, jǐn yòng liǎng fēnzhōng jiù néng zǒudào wǒmen diàn.",
+    "Từ ga tàu điện ngầm ra, chỉ mất hai phút là đi bộ tới cửa hàng chúng tôi.",
+    "仅用两分钟"
+   ],
+   [
+    "我仅用一个下午就看完了这本书。",
+    "Wǒ jǐn yòng yí gè xiàwǔ jiù kàn wán le zhè běn shū.",
+    "Tôi chỉ mất một buổi chiều là đọc xong cuốn sách này.",
+    "仅用一个下午"
+   ]
+  ]
+ },
+ {
+  "hz": "推出",
+  "py": "tuīchū",
+  "pos": "động từ · v.",
+  "vn": "tung ra, cho ra mắt",
+  "hv": "THÔI XUẤT",
+  "use": "Dùng khi công ty, cửa hàng, nhóm sản xuất ĐƯA RA cho mọi người một sản phẩm, dịch vụ, chương trình MỚI: (公司 / 店) + 推出 + 新 + N, 新推出的 + N, N + 推出 + 后. Cá nhân đăng một video chơi → 发 / 放到网上 (推出 nghe như hãng lớn). ≠ 推出来 / 推出去 (đẩy ra ngoài): 把车推出来.",
+  "tip": "推 (đẩy) + 出 (ra): đẩy món mới ra trước mặt mọi người. Hán Việt THÔI XUẤT.",
+  "ph": [
+   [
+    "推出新手机",
+    "tuīchū xīn shǒujī",
+    "tung ra điện thoại mới"
+   ],
+   [
+    "新推出的菜",
+    "xīn tuīchū de cài",
+    "món mới ra mắt"
+   ]
+  ],
+  "se": [
+   [
+    "那家店新推出了一种奶茶，我们去尝尝吧。",
+    "Nà jiā diàn xīn tuīchū le yì zhǒng nǎichá, wǒmen qù chángcháng ba.",
+    "Quán đó mới ra một loại trà sữa, mình đi nếm thử đi.",
+    "新推出了一种奶茶"
+   ],
+   [
+    "我常去的咖啡店推出了一种水果咖啡，味道不错。",
+    "Wǒ cháng qù de kāfēi diàn tuīchū le yì zhǒng shuǐguǒ kāfēi, wèidào búcuò.",
+    "Quán cà phê tôi hay đến vừa ra mắt cà phê hoa quả, vị khá ngon.",
+    "推出了一种水果咖啡"
+   ]
+  ]
+ },
+ {
+  "hz": "AI眼镜",
+  "py": "AI yǎnjìng",
+  "pos": "danh từ · n.",
+  "vn": "kính AI, kính thông minh",
+  "hv": "AI NHÃN KÍNH",
+  "use": "Dùng khi nói loại KÍNH có trí tuệ nhân tạo (chụp ảnh, dịch, chỉ đường): 戴 + AI眼镜, 一副AI眼镜, 用AI眼镜 + V. Đeo kính → 戴 (Bài 8), không dùng 穿. 镜 đã gặp trong 镜子 (Bài 15).",
+  "tip": "眼 (mắt) + 镜 (钅 kim loại + 竟: tấm gương): gương đặt trước mắt → kính. Hán Việt AI NHÃN KÍNH.",
+  "ph": [
+   [
+    "戴AI眼镜",
+    "dài AI yǎnjìng",
+    "đeo kính AI"
+   ],
+   [
+    "用AI眼镜拍照",
+    "yòng AI yǎnjìng pāizhào",
+    "chụp ảnh bằng kính AI"
+   ]
+  ],
+  "se": [
+   [
+    "三人从共享单车聊到AI眼镜和3D打印机。",
+    "Sān rén cóng gòngxiǎng dānchē liáodào AI yǎnjìng hé 3D dǎyìnjī.",
+    "Ba người từ chuyện xe đạp công cộng nói sang kính AI và máy in 3D.",
+    "AI眼镜"
+   ],
+   [
+    "他戴着AI眼镜，听不懂的话可以翻译出来。",
+    "Tā dàizhe AI yǎnjìng, tīng bu dǒng de huà kěyǐ fānyì chūlai.",
+    "Anh ấy đeo kính AI, câu nào nghe không hiểu thì có thể dịch ra.",
+    "AI眼镜"
+   ]
+  ]
+ },
+ {
+  "hz": "3D打印机",
+  "py": "3D dǎyìnjī",
+  "pos": "danh từ · n.",
+  "vn": "máy in 3D",
+  "hv": "3D ĐẢ ẤN CƠ",
+  "use": "Dùng khi nói chiếc MÁY in ra được vật thật (cốc, đồ chơi, mô hình): 用3D打印机 + 做 / 打印 + N, 一台3D打印机. In tài liệu → 打印 (HSK4) + 打印机. 3D đọc như tiếng Anh “3-D”.",
+  "tip": "打 (đánh, in) + 印 (in dấu, 印象 Bài 9) + 机 (máy): máy in. Hán Việt 3D ĐẢ ẤN CƠ.",
+  "ph": [
+   [
+    "用3D打印机",
+    "yòng 3D dǎyìnjī",
+    "dùng máy in 3D"
+   ],
+   [
+    "一台3D打印机",
+    "yì tái 3D dǎyìnjī",
+    "một chiếc máy in 3D"
+   ]
+  ],
+  "se": [
+   [
+    "三人从共享单车聊到AI眼镜和3D打印机。",
+    "Sān rén cóng gòngxiǎng dānchē liáodào AI yǎnjìng hé 3D dǎyìnjī.",
+    "Ba người từ chuyện xe đạp công cộng nói sang kính AI và máy in 3D.",
+    "3D打印机"
+   ],
+   [
+    "这个杯子是学生用3D打印机做的。",
+    "Zhège bēizi shì xuésheng yòng 3D dǎyìnjī zuò de.",
+    "Chiếc cốc này là học sinh làm bằng máy in 3D.",
+    "用3D打印机"
+   ]
+  ]
+ },
+ {
+  "hz": "多样",
+  "py": "duōyàng",
+  "pos": "tính từ · adj.",
+  "vn": "đa dạng",
+  "hv": "ĐA DẠNG",
+  "use": "Dùng khi khen hoặc tả một thứ có NHIỀU KIỂU, nhiều loại khác nhau: S + 丰富多样 / 多种多样, 多样的 + N, 很多样. Hay đi trong cụm 丰富多样 · 多种多样. “Đa dạng hoá” → 多样化 (◇).",
+  "tip": "多 (nhiều) + 样 (kiểu): nhiều kiểu. Hán–Việt giống tiếng Việt. Hán Việt ĐA DẠNG.",
+  "ph": [
+   [
+    "丰富多样",
+    "fēngfù duōyàng",
+    "phong phú đa dạng"
+   ],
+   [
+    "多样的活动",
+    "duōyàng de huódòng",
+    "các hoạt động đa dạng"
+   ]
+  ],
+  "se": [
+   [
+    "视频里，小语做的小吃丰富多样，看起来好吃极了。",
+    "Shìpín lǐ, Xiǎoyǔ zuò de xiǎochī fēngfù duōyàng, kàn qǐlái hǎochī jíle.",
+    "Trong video, các món ăn vặt Tiểu Ngữ làm rất phong phú, trông ngon cực kì.",
+    "丰富多样"
+   ],
+   [
+    "我们学校的课外活动丰富多样。",
+    "Wǒmen xuéxiào de kèwài huódòng fēngfù duōyàng.",
+    "Hoạt động ngoại khoá trường mình rất phong phú, đa dạng.",
+    "丰富多样"
+   ]
+  ]
+ },
+ {
+  "hz": "预约",
+  "py": "yùyuē",
+  "pos": "động từ · v.",
+  "vn": "đặt lịch hẹn trước",
+  "hv": "DỰ ƯỚC",
+  "use": "Dùng khi ĐẶT LỊCH trước với bệnh viện, tiệm, dịch vụ… để họ giữ giờ, giữ chỗ cho mình: 预约 + dịch vụ / thời gian, 在网上 / 打电话 + 预约, 预约 + 好了 / 成功. Hẹn bạn bè → 约 (Bài 16): ✗ 我预约朋友看电影 → 我约朋友看电影. Đặt vé, đặt phòng → 订 (HSK4).",
+  "tip": "预 (予 + 页 cái đầu: cái đầu nghĩ trước) + 约 (纟 sợi dây: buộc lời hẹn): hẹn TRƯỚC. Hán Việt DỰ ƯỚC.",
+  "ph": [
+   [
+    "网上预约",
+    "wǎngshàng yùyuē",
+    "đặt lịch trên mạng"
+   ],
+   [
+    "预约上门服务",
+    "yùyuē shàngmén fúwù",
+    "đặt lịch dịch vụ tận nhà"
+   ]
+  ],
+  "se": [
+   [
+    "您好，我想预约明天下午三点理发。",
+    "Nínhǎo, wǒ xiǎng yùyuē míngtiān xiàwǔ sān diǎn lǐfà.",
+    "Chào chị, tôi muốn đặt lịch cắt tóc lúc ba giờ chiều mai.",
+    "预约明天下午三点理发"
+   ],
+   [
+    "会，我一般提前两天在网上预约。",
+    "Huì, wǒ yìbān tíqián liǎng tiān zài wǎngshàng yùyuē.",
+    "Có, tôi thường đặt lịch trước hai ngày trên mạng.",
+    "在网上预约"
+   ]
+  ]
+ },
+ {
+  "hz": "然而",
+  "py": "rán’ér",
+  "pos": "liên từ · conj.",
+  "vn": "tuy nhiên, thế nhưng",
+  "hv": "NHIÊN NHI",
+  "use": "Dùng khi VIẾT (bài văn, bản tin, kể chuyện trang trọng) và chuyển sang điều TRÁI với vế trước hoặc trái với mong đợi: ……，然而 + (S) + ……, ……。然而，……. Đứng ĐẦU vế sau, trước chủ ngữ: ✗ 他然而没来 → 然而他没来. Nói chuyện thường → 但是 / 不过. Đừng lẫn 然后 (sau đó).",
+  "tip": "然 (như thế) + 而 (mà): “đã như thế, MÀ…” → tuy nhiên. Hán Việt NHIÊN NHI.",
+  "ph": [
+   [
+    "……，然而没成功",
+    "……, rán’ér méi chénggōng",
+    "…, thế nhưng không thành công"
+   ],
+   [
+    "然而由于……",
+    "rán’ér yóuyú……",
+    "tuy nhiên vì …"
+   ]
+  ],
+  "se": [
+   [
+    "我复习了一个月，然而考得不太好。",
+    "Wǒ fùxí le yí gè yuè, rán’ér kǎo de bú tài hǎo.",
+    "Tôi ôn bài cả tháng, thế nhưng thi không tốt lắm.",
+    "然而考得不太好"
+   ],
+   [
+    "我做了一大桌菜，然而朋友们都说有事来不了。",
+    "Wǒ zuò le yí dà zhuō cài, rán’ér péngyoumen dōu shuō yǒushì lái bu liǎo.",
+    "Tôi nấu cả một bàn đầy món, thế nhưng bạn bè đều bảo bận không đến được.",
+    "然而朋友们都说有事来不了"
+   ]
+  ]
+ },
+ {
+  "hz": "不必",
+  "py": "búbì",
+  "pos": "phó từ · adv.",
+  "vn": "không cần, khỏi phải",
+  "hv": "BẤT TẤT",
+  "use": "Dùng khi bảo ai KHÔNG CẦN làm việc gì (trấn an, khuyên, từ chối khéo) — lịch sự, hơi trang trọng: 不必 + V, 不必再 + V + 了, 不必担心 / 紧张 / 客气. Muốn nói “cần, phải” thì KHÔNG bỏ 不 đi (✗ 你必来) mà dùng 必须 / 要. 不必 = không cần, không phải cấm (别 / 不能). 不 đọc bú.",
+  "tip": "不 (không) + 必 (chữ 心 có nét phẩy xuyên qua: lòng đã chắc là phải thế): không nhất thiết phải. Hán Việt BẤT TẤT.",
+  "ph": [
+   [
+    "不必担心",
+    "búbì dānxīn",
+    "không cần lo"
+   ],
+   [
+    "不必再来了",
+    "búbì zài lái le",
+    "không cần đến nữa"
+   ]
+  ],
+  "se": [
+   [
+    "不必给我钱了，是我请你的。",
+    "Búbì gěi wǒ qián le, shì wǒ qǐng nǐ de.",
+    "Không cần đưa tiền mình đâu, mình mời cậu mà.",
+    "不必给我钱了"
+   ],
+   [
+    "我觉得不必太担心说错，多说就会有进步。",
+    "Wǒ juéde búbì tài dānxīn shuōcuò, duō shuō jiù huì yǒu jìnbù.",
+    "Tôi thấy không cần quá lo nói sai, nói nhiều là sẽ tiến bộ.",
+    "不必太担心"
+   ]
+  ]
+ },
+ {
+  "hz": "按",
+  "py": "àn",
+  "pos": "giới từ / động từ",
+  "vn": "theo, dựa theo; ấn, bấm",
+  "hv": "ÁN",
+  "use": "Dùng khi làm việc THEO ĐÚNG một yêu cầu, quy định, kế hoạch có sẵn; (động từ) khi BẤM vào một chỗ: 按 + 要求 / 规定 / 计划 + V, 按 + câu ngắn + 的 + N, 按一下 + N. ≈ 按照 nhưng ngắn gọn hơn; đi được với từ một âm tiết (按时). “Theo tôi thấy” → 我觉得.",
+  "tip": "扌 (tay) + 安 (yên): đặt tay yên lên một chỗ → ẤN; đặt tay lên bản yêu cầu mà làm → THEO. Hán Việt ÁN.",
+  "ph": [
+   [
+    "按要求做",
+    "àn yāoqiú zuò",
+    "làm theo yêu cầu"
+   ],
+   [
+    "按一下",
+    "àn yíxià",
+    "bấm một cái"
+   ]
+  ],
+  "se": [
+   [
+    "你按一下“5”就可以了。",
+    "Nǐ àn yíxià “5” jiù kěyǐ le.",
+    "Cậu bấm số “5” là được.",
+    "按一下"
+   ],
+   [
+    "我有学习计划，不过有时候没按计划学。",
+    "Wǒ yǒu xuéxí jìhuà, búguò yǒushíhou méi àn jìhuà xué.",
+    "Tôi có kế hoạch học, nhưng có lúc không học theo kế hoạch.",
+    "没按计划学"
+   ]
+  ]
+ },
+ {
+  "hz": "现有",
+  "py": "xiànyǒu",
+  "pos": "tính từ · adj.",
+  "vn": "hiện có, đang có sẵn",
+  "hv": "HIỆN HỮU",
+  "use": "Dùng khi tính toán dựa trên những NGƯỜI, ĐỒ, ĐIỀU KIỆN đang có trong tay lúc này (đủ hay thiếu, dùng thế nào): 现有 + (的) + N (人员 / 条件 / 材料 / 技术). Đứng TRƯỚC danh từ, không làm vị ngữ với 很 (✗ 这些材料很现有). “Bây giờ tôi có…” → 我现在有…….",
+  "tip": "现 (王 ngọc + 见 thấy: của quý thấy ngay trước mắt) + 有 (có): có sẵn trước mắt. Hán Việt HIỆN HỮU.",
+  "ph": [
+   [
+    "现有人员",
+    "xiànyǒu rényuán",
+    "nhân sự hiện có"
+   ],
+   [
+    "现有的条件",
+    "xiànyǒu de tiáojiàn",
+    "điều kiện hiện có"
+   ]
+  ],
+  "se": [
+   [
+    "经理，现有的椅子不够，还要再借十把。",
+    "Jīnglǐ, xiànyǒu de yǐzi búgòu, háiyào zài jiè shí bǎ.",
+    "Giám đốc ơi, số ghế hiện có không đủ, phải mượn thêm mười cái.",
+    "现有的椅子"
+   ],
+   [
+    "我们公司现有的条件不错，就是停车不太方便。",
+    "Wǒmen gōngsī xiànyǒu de tiáojiàn búcuò, jiùshì tíngchē bú tài fāngbiàn.",
+    "Điều kiện hiện có của công ty chúng tôi khá tốt, chỉ có đỗ xe là không tiện lắm.",
+    "现有的条件"
+   ]
+  ]
+ },
+ {
+  "hz": "取",
+  "py": "qǔ",
+  "pos": "động từ · v.",
+  "vn": "lấy (về), nhận",
+  "hv": "THỦ",
+  "use": "Dùng khi đến một nơi LẤY VỀ thứ của mình, thứ đã gửi sẵn (hàng chuyển phát, tiền, vé, quần áo giặt): 取 + 快递 / 钱 / 票, 去 + nơi + 取 + N, 把 + N + 取 + 回来. ≠ 拿 (HSK2): 拿 cầm bằng tay bất kì; 取 đến lấy thứ của mình đang gửi ở đó. Gửi tiền → 存 (HSK4).",
+  "tip": "耳 (tai) + 又 (bàn tay): tay túm lấy tai → LẤY. Hán Việt THỦ.",
+  "ph": [
+   [
+    "取快递",
+    "qǔ kuàidì",
+    "lấy bưu kiện"
+   ],
+   [
+    "取钱",
+    "qǔqián",
+    "rút tiền"
+   ]
+  ],
+  "se": [
+   [
+    "服务内容有上门做饭、照顾小动物、取东西等。",
+    "Fúwù nèiróng yǒu shàngmén zuòfàn, zhàogù xiǎo dòngwù, qǔ dōngxi děng.",
+    "Nội dung dịch vụ gồm đến nhà nấu ăn, chăm sóc thú nhỏ, lấy đồ…",
+    "取"
+   ],
+   [
+    "我去楼下取个快递，马上回来。",
+    "Wǒ qù lóuxià qǔ gè kuàidì, mǎshàng huílái.",
+    "Mình xuống lầu lấy bưu kiện, về ngay.",
+    "取"
+   ]
+  ]
+ },
+ {
+  "hz": "原因",
+  "py": "yuányīn",
+  "pos": "danh từ · n.",
+  "vn": "nguyên nhân, lí do",
+  "hv": "NGUYÊN NHÂN",
+  "use": "Dùng khi hỏi hoặc nói ĐIỀU GÌ làm nên kết quả này (muộn, hỏng, thành công): ……的原因 (是……), 由于……原因, 什么原因. Chỉ là danh từ: ✗ 我原因生病没来 → 我因为生病没来.",
+  "tip": "原 (厂 vách đá + phần dưới vốn là dòng suối: chỗ nước bắt đầu) + 因 (囗 + 大): chỗ khởi đầu của sự việc. Hán Việt NGUYÊN NHÂN.",
+  "ph": [
+   [
+    "迟到的原因",
+    "chídào de yuányīn",
+    "lí do đến muộn"
+   ],
+   [
+    "天气原因",
+    "tiānqì yuányīn",
+    "lí do thời tiết"
+   ]
+  ],
+  "se": [
+   [
+    "由于工作等原因，她需要经常出差。",
+    "Yóuyú gōngzuò děng yuányīn, tā xūyào jīngcháng chūchāi.",
+    "Vì công việc và các lí do khác, chị phải đi công tác thường xuyên.",
+    "原因"
+   ],
+   [
+    "由于天气原因，比赛改到下周了。",
+    "Yóuyú tiānqì yuányīn, bǐsài gǎi dào xià zhōu le.",
+    "Vì lí do thời tiết, trận đấu chuyển sang tuần sau.",
+    "天气原因"
+   ]
+  ]
+ },
+ {
+  "hz": "亲戚",
+  "py": "qīnqi",
+  "pos": "danh từ · n.",
+  "vn": "họ hàng, bà con",
+  "hv": "THÂN THÍCH",
+  "use": "Dùng khi nói NGƯỜI TRONG HỌ (cô, chú, anh chị em họ…), không phải bố mẹ anh em ruột trong nhà: 有 / 看 / 找 + 亲戚, 我的亲戚, 亲戚朋友. 戚 đọc nhẹ qi. Người trong nhà → 家人 (HSK1). “Thân thích” tiếng Việt ít dùng, nghĩa y như vậy.",
+  "tip": "亲 (người thân) + 戚 (戊 bao ngoài, trong là 上 và 小: trên dưới lớn nhỏ một họ). Hán Việt THÂN THÍCH.",
+  "ph": [
+   [
+    "找亲戚帮忙",
+    "zhǎo qīnqi bāngmáng",
+    "nhờ họ hàng giúp"
+   ],
+   [
+    "亲戚朋友",
+    "qīnqi péngyou",
+    "họ hàng bạn bè"
+   ]
+  ],
+  "se": [
+   [
+    "她觉得方便多了，不必再找亲戚帮忙。",
+    "Tā juéde fāngbiàn duō le, búbì zài zhǎo qīnqi bāngmáng.",
+    "Chị thấy tiện hơn nhiều, không phải nhờ họ hàng giúp nữa.",
+    "找亲戚帮忙"
+   ],
+   [
+    "春节的时候，亲戚们都来我家吃饭。",
+    "Chūnjié de shíhou, qīnqimen dōu lái wǒ jiā chīfàn.",
+    "Tết đến, họ hàng đều sang nhà mình ăn cơm.",
+    "亲戚"
+   ]
+  ]
+ },
+ {
+  "hz": "提出",
+  "py": "tíchū",
+  "pos": "động từ · v.",
+  "vn": "nêu ra, đưa ra (ý kiến, yêu cầu)",
+  "hv": "ĐỀ XUẤT",
+  "use": "Dùng khi NÊU RA cho người khác biết: yêu cầu, câu hỏi, kiến nghị, ý kiến: 提出 + 要求 / 问题 / 建议 / 看法, 向 + người + 提出. Bẫy Hán–Việt: “đề xuất” = đưa ra kiến nghị; 提出 rộng hơn (cả 提出问题, 提出要求). Không nêu đồ vật: lấy ra → 拿出.",
+  "tip": "提 (扌 + 是: nhấc lên) + 出 (ra): nhấc ý của mình ra cho mọi người thấy. Hán Việt ĐỀ XUẤT.",
+  "ph": [
+   [
+    "提出要求",
+    "tíchū yāoqiú",
+    "đưa ra yêu cầu"
+   ],
+   [
+    "提出建议",
+    "tíchū jiànyì",
+    "nêu đề nghị"
+   ]
+  ],
+  "se": [
+   [
+    "服务人员就会按她提出的要求上门照顾小猫。",
+    "Fúwù rényuán jiù huì àn tā tíchū de yāoqiú shàngmén zhàogù xiǎo māo.",
+    "Nhân viên sẽ đến nhà chăm mèo theo yêu cầu chị đưa ra.",
+    "提出"
+   ],
+   [
+    "开会的时候，他提出了一个好建议。",
+    "Kāihuì de shíhou, tā tíchū le yí gè hǎo jiànyì.",
+    "Trong cuộc họp, anh ấy nêu ra một đề nghị hay.",
+    "提出"
+   ]
+  ]
+ },
+ {
+  "hz": "大大",
+  "py": "dàdà",
+  "pos": "phó từ · adv.",
+  "vn": "rất nhiều, đáng kể",
+  "hv": "ĐẠI ĐẠI",
+  "use": "Dùng khi nhấn mức THAY ĐỔI rất lớn (tăng, giảm, nâng cao) — hay gặp trong bài viết, báo cáo: 大大 + V hai âm tiết (减轻 / 提高 / 减少 / 方便). Trước động từ chỉ sự thay đổi. ≠ 大大的 + N (眼睛大大的: to tròn) — đó là tính từ lặp.",
+  "tip": "Lặp 大 (to) hai lần: to lại thêm to → rất nhiều. Hán Việt ĐẠI ĐẠI.",
+  "ph": [
+   [
+    "大大提高",
+    "dàdà tígāo",
+    "nâng cao rõ rệt"
+   ],
+   [
+    "大大减轻",
+    "dàdà jiǎnqīng",
+    "giảm nhẹ đáng kể"
+   ]
+  ],
+  "se": [
+   [
+    "大大减轻了她的压力，赵女士也特别满意。",
+    "Dàdà jiǎnqīng le tā de yālì, Zhào nǚshì yě tèbié mǎnyì.",
+    "Giảm hẳn áp lực cho chị, chị Triệu cũng rất hài lòng.",
+    "大大减轻"
+   ],
+   [
+    "地铁大大方便了我们的出行。",
+    "Dìtiě dàdà fāngbiàn le wǒmen de chūxíng.",
+    "Tàu điện ngầm giúp việc đi lại của chúng ta tiện hơn rất nhiều.",
+    "大大"
+   ]
+  ]
+ }
+]

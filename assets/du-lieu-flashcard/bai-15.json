@@ -1,0 +1,1297 @@
+[
+ {
+  "hz": "应聘",
+  "py": "yìngpìn",
+  "pos": "động từ · v.",
+  "vn": "ứng tuyển, dự tuyển",
+  "hv": "ỨNG SÍNH",
+  "use": "Dùng khi NGƯỜI TÌM VIỆC chủ động nộp hồ sơ, đi dự tuyển vào một nơi, một vị trí đang cần người: 去 / 到 + công ty + 应聘, 应聘 + vị trí, 应聘成功. Ngược với 招聘: người tìm việc → 应聘, nơi tuyển → 招聘 (✗ 我去一家公司招聘了). 应 đọc yìng (≠ 应该 yīng).",
+  "tip": "应 (đáp lại) + 聘 (bên trái 耳 tai): tai nghe có nơi mời làm việc thì đáp lại → ỨNG TUYỂN. Hán Việt ỨNG SÍNH.",
+  "ph": [
+   [
+    "去公司应聘",
+    "qù gōngsī yìngpìn",
+    "đến công ty ứng tuyển"
+   ],
+   [
+    "应聘成功",
+    "yìngpìn chénggōng",
+    "ứng tuyển thành công"
+   ]
+  ],
+  "se": [
+   [
+    "爸、妈，我应聘成功了！",
+    "Bà, mā, wǒ yìngpìn chénggōng le!",
+    "Bố mẹ ơi, con ứng tuyển thành công rồi!",
+    "应聘成功"
+   ],
+   [
+    "毕业那年，我应聘过中文老师。",
+    "Bìyè nà nián, wǒ yìngpìn guo Zhōngwén lǎoshī.",
+    "Năm tốt nghiệp, tôi từng ứng tuyển làm giáo viên tiếng Trung.",
+    "应聘过中文老师"
+   ]
+  ]
+ },
+ {
+  "hz": "招聘",
+  "py": "zhāopìn",
+  "pos": "động từ · v.",
+  "vn": "tuyển dụng, tuyển người",
+  "hv": "CHIÊU SÍNH",
+  "use": "Dùng khi CÔNG TY, trường học, cửa hàng… thiếu người, đăng tin tìm người vào làm: nơi tuyển + 招聘 + người, 正在招聘, 招聘信息 / 招聘广告. Chủ ngữ là NƠI TUYỂN, tân ngữ là NGƯỜI (招聘两名护士). ✗ （đang tìm việc）我在招聘工作 → 我在找工作. Trường tuyển học sinh → 招生 (◇ HSK6).",
+  "tip": "招 (扌 tay + 召 gọi: vẫy tay gọi, như 打招呼 Bài 11) + 聘: vẫy gọi người tới làm → TUYỂN. Hán Việt CHIÊU SÍNH.",
+  "ph": [
+   [
+    "招聘毕业生",
+    "zhāopìn bìyèshēng",
+    "tuyển sinh viên tốt nghiệp"
+   ],
+   [
+    "招聘信息",
+    "zhāopìn xìnxī",
+    "thông tin tuyển dụng"
+   ]
+  ],
+  "se": [
+   [
+    "我们家附近的超市正在招聘，你去问问吧。",
+    "Wǒmen jiā fùjìn de chāoshì zhèngzài zhāopìn, nǐ qù wènwèn ba.",
+    "Siêu thị gần nhà mình đang tuyển người, em qua hỏi thử xem.",
+    "招聘"
+   ],
+   [
+    "我们公司招聘的时候最重视工作经验。",
+    "Wǒmen gōngsī zhāopìn de shíhou zuì zhòngshì gōngzuò jīngyàn.",
+    "Công ty tôi khi tuyển người coi trọng kinh nghiệm làm việc nhất.",
+    "招聘"
+   ]
+  ]
+ },
+ {
+  "hz": "考虑",
+  "py": "kǎolǜ",
+  "pos": "động từ · v.",
+  "vn": "cân nhắc, suy xét",
+  "hv": "KHẢO LỰ",
+  "use": "Dùng khi đứng trước một việc phải QUYẾT (đổi việc, chọn trường) và nghĩ kĩ lợi hại trước khi trả lời: 考虑 + việc / 要不要 + V, 考虑一下, 再 + 考虑, 考虑好了. 考虑 chỉ là cân nhắc; lo lắng → 担心. Nêu cảm nhận → 觉得 (✗ 我考虑这个电影很好看).",
+  "tip": "考 (xét, thi) + 虑 (trên là đầu con hổ 虎 + 心 lòng): trong lòng xét kĩ như sắp gặp hổ, rồi mới bước. Hán Việt KHẢO LỰ.",
+  "ph": [
+   [
+    "考虑实习",
+    "kǎolǜ shíxí",
+    "tính chuyện thực tập"
+   ],
+   [
+    "再考虑一下",
+    "zài kǎolǜ yíxià",
+    "cân nhắc thêm một chút"
+   ]
+  ],
+  "se": [
+   [
+    "这件事太大了，让我再考虑几天。",
+    "Zhè jiàn shì tài dà le, ràng wǒ zài kǎolǜ jǐ tiān.",
+    "Việc này lớn quá, cho tôi suy nghĩ thêm vài ngày.",
+    "再考虑几天"
+   ],
+   [
+    "我会先考虑质量，再考虑价格。",
+    "Wǒ huì xiān kǎolǜ zhìliàng, zài kǎolǜ jiàgé.",
+    "Tôi sẽ cân nhắc chất lượng trước, rồi mới tính đến giá.",
+    "先考虑质量"
+   ]
+  ]
+ },
+ {
+  "hz": "经历",
+  "py": "jīnglì",
+  "pos": "danh từ / động từ",
+  "vn": "những gì đã trải qua; trải qua",
+  "hv": "KINH LỊCH",
+  "use": "Dùng khi nói tới một QUÃNG ĐỜI, một việc mình đã đi qua; hoặc kể ai đã trải qua chuyện gì: 一次 / 一段 + 经历, 学习 / 实习 + 经历 (danh từ), 经历 + 过 / 了 + việc (động từ). 经历 = chuyện đã qua; 经验 = bài học rút ra: ✗ 他教书很有经历 → 很有经验.",
+  "tip": "经 (đi qua) + 历 (trong 历史 lịch sử): những chặng mình đã đi qua thành lịch sử của mình. Hán Việt KINH LỊCH.",
+  "ph": [
+   [
+    "实习经历",
+    "shíxí jīnglì",
+    "kinh nghiệm thực tập (quá trình đã thực tập)"
+   ],
+   [
+    "经历过很多事",
+    "jīnglì guo hěn duō shì",
+    "đã trải qua nhiều chuyện"
+   ]
+  ],
+  "se": [
+   [
+    "我先介绍一下自己的学习经历。",
+    "Wǒ xiān jièshào yíxià zìjǐ de xuéxí jīnglì.",
+    "Em xin giới thiệu trước về quá trình học tập của mình.",
+    "学习经历"
+   ],
+   [
+    "我在饭馆打过工，经历过很多事，也学会了很多东西。",
+    "Wǒ zài fànguǎn dǎguo gōng, jīnglì guo hěn duō shì, yě xuéhuì le hěn duō dōngxi.",
+    "Tôi từng làm thêm ở quán ăn, trải qua nhiều chuyện, cũng học được nhiều thứ.",
+    "经历过很多事"
+   ]
+  ]
+ },
+ {
+  "hz": "消息",
+  "py": "xiāoxi",
+  "pos": "danh từ · n.",
+  "vn": "tin, tin tức (báo cho biết)",
+  "hv": "TIÊU TỨC",
+  "use": "Dùng khi nói TIN về người hay việc mình đang mong, đang quan tâm được báo tới: 等 / 听到 / 收到 + 消息, 好 / 坏 + 消息, 一个 / 一条消息. 消息 tin báo tới mình · 信息 thông tin, dữ liệu (✗ 填写个人消息 → 个人信息) · 新闻 bản tin báo, đài. 息 đọc nhẹ.",
+  "tip": "消 (氵 nước: loang dần ra) + 息 (hơi thở): tin loang đi như nước, như hơi thở từ người này sang người kia. Hán Việt TIÊU TỨC.",
+  "ph": [
+   [
+    "等消息",
+    "děng xiāoxi",
+    "chờ tin"
+   ],
+   [
+    "好消息",
+    "hǎo xiāoxi",
+    "tin vui"
+   ]
+  ],
+  "se": [
+   [
+    "还没有消息，再等等吧。",
+    "Hái méiyǒu xiāoxi, zài děngděng ba.",
+    "Vẫn chưa có tin, đợi thêm chút nữa đi.",
+    "还没有消息"
+   ],
+   [
+    "我听到了一个好消息，我姐姐要结婚了。",
+    "Wǒ tīngdào le yí gè hǎo xiāoxi, wǒ jiějie yào jiéhūn le.",
+    "Mình vừa nghe một tin vui: chị mình sắp cưới.",
+    "好消息"
+   ]
+  ]
+ },
+ {
+  "hz": "期中",
+  "py": "qīzhōng",
+  "pos": "danh từ · n.",
+  "vn": "giữa kì",
+  "hv": "KỲ TRUNG",
+  "use": "Dùng khi nói khoảng thời gian GIỮA học kì, nhất là kì thi giữa kì: 期中 + 考试, 期中以后 / 以前. Cuối kì → 期末 (HSK4). Học kì → 学期 (HSK3).",
+  "tip": "期 (kì: 学期, 星期) + 中 (giữa): giữa học kì. Hán Việt KỲ TRUNG.",
+  "ph": [
+   [
+    "期中考试",
+    "qīzhōng kǎoshì",
+    "thi giữa kì"
+   ],
+   [
+    "期中成绩",
+    "qīzhōng chéngjì",
+    "điểm giữa kì"
+   ]
+  ],
+  "se": [
+   [
+    "期中考试后就再也没见过你了。",
+    "Qīzhōng kǎoshì hòu jiù zài yě méi jiànguo nǐ le.",
+    "Từ sau kì thi giữa kì là không gặp lại cậu nữa.",
+    "期中考试"
+   ],
+   [
+    "下个星期就要期中考试了，我得好好复习。",
+    "Xià gè xīngqī jiùyào qīzhōng kǎoshì le, wǒ děi hǎohǎo fùxí.",
+    "Tuần sau thi giữa kì rồi, mình phải ôn cho kĩ.",
+    "期中考试"
+   ]
+  ]
+ },
+ {
+  "hz": "医药",
+  "py": "yīyào",
+  "pos": "danh từ · n.",
+  "vn": "y dược, thuốc men",
+  "hv": "Y DƯỢC",
+  "use": "Dùng khi nói tới NGÀNH y và thuốc (công ty, ngành học, nghiên cứu): 医药 + 公司 / 专业 / 产品. ◇ Cấp 6 (词语表 cuối sách đánh *). Thuốc để uống → 药: ✗ 吃医药 → 吃药.",
+  "tip": "医 (chữa bệnh, như 医生) + 药 (thuốc): “y dược”. Hán Việt Y DƯỢC.",
+  "ph": [
+   [
+    "医药公司",
+    "yīyào gōngsī",
+    "công ty y dược"
+   ],
+   [
+    "医药专业",
+    "yīyào zhuānyè",
+    "ngành y dược"
+   ]
+  ],
+  "se": [
+   [
+    "我最近去一家医药公司应聘了。",
+    "Wǒ zuìjìn qù yì jiā yīyào gōngsī yìngpìn le.",
+    "Gần đây tớ đi ứng tuyển vào một công ty y dược.",
+    "医药公司"
+   ],
+   [
+    "她在医药公司工作了五年，经验很丰富。",
+    "Tā zài yīyào gōngsī gōngzuò le wǔ nián, jīngyàn hěn fēngfù.",
+    "Cô ấy làm ở công ty y dược năm năm rồi, rất nhiều kinh nghiệm.",
+    "医药公司"
+   ]
+  ]
+ },
+ {
+  "hz": "实习",
+  "py": "shíxí",
+  "pos": "động từ · v.",
+  "vn": "thực tập",
+  "hv": "THỰC TẬP",
+  "use": "Dùng khi SINH VIÊN tới nơi làm việc thật để học việc một thời gian: 去 / 在 + nơi + 实习, 实习 + thời lượng, 实习生. ◇ Cấp 5 (sách đánh *). Không mang tân ngữ nơi chốn: ✗ 实习一家公司 → 在一家公司实习.",
+  "tip": "实 (thật) + 习 (tập): tập việc ở nơi làm thật. Hán Việt THỰC TẬP.",
+  "ph": [
+   [
+    "去公司实习",
+    "qù gōngsī shíxí",
+    "đến công ty thực tập"
+   ],
+   [
+    "实习三个月",
+    "shíxí sān gè yuè",
+    "thực tập ba tháng"
+   ]
+  ],
+  "se": [
+   [
+    "你这么早就考虑实习了？",
+    "Nǐ zhème zǎo jiù kǎolǜ shíxí le?",
+    "Cậu nghĩ chuyện thực tập sớm thế cơ à?",
+    "实习"
+   ],
+   [
+    "我姐姐正在一家医院实习。",
+    "Wǒ jiějie zhèngzài yì jiā yīyuàn shíxí.",
+    "Chị mình đang thực tập ở một bệnh viện.",
+    "实习"
+   ]
+  ]
+ },
+ {
+  "hz": "单位",
+  "py": "dānwèi",
+  "pos": "danh từ · n.",
+  "vn": "cơ quan, nơi làm việc",
+  "hv": "ĐƠN VỊ",
+  "use": "Dùng khi nói chung NƠI LÀM VIỆC của ai (cơ quan, công ty, trường, bệnh viện) mà không cần gọi tên: 在 + 单位, 工作单位, 一个单位. Còn nghĩa “đơn vị đo”. 公司 chỉ là công ty; 单位 gồm cả trường học, bệnh viện, cơ quan.",
+  "tip": "单 (đơn) + 位 (亻 người + 立 đứng: chỗ đứng): chỗ đứng của mỗi người trong xã hội. Hán Việt ĐƠN VỊ.",
+  "ph": [
+   [
+    "工作单位",
+    "gōngzuò dānwèi",
+    "nơi làm việc"
+   ],
+   [
+    "很多单位",
+    "hěn duō dānwèi",
+    "nhiều cơ quan"
+   ]
+  ],
+  "se": [
+   [
+    "现在很多单位在招聘毕业生时，都很重视有没有实习经历。",
+    "Xiànzài hěn duō dānwèi zài zhāopìn bìyèshēng shí, dōu hěn zhòngshì yǒu méiyǒu shíxí jīnglì.",
+    "Bây giờ nhiều nơi khi tuyển sinh viên tốt nghiệp đều rất coi trọng chuyện đã từng thực tập hay chưa.",
+    "很多单位"
+   ],
+   [
+    "我爸爸的单位离家不远，他每天走路上班。",
+    "Wǒ bàba de dānwèi lí jiā bù yuǎn, tā měi tiān zǒulù shàngbān.",
+    "Cơ quan bố mình không xa nhà, ngày nào bố cũng đi bộ đi làm.",
+    "单位"
+   ]
+  ]
+ },
+ {
+  "hz": "毕业生",
+  "py": "bìyèshēng",
+  "pos": "danh từ · n.",
+  "vn": "sinh viên, học sinh tốt nghiệp",
+  "hv": "TẤT NGHIỆP SINH",
+  "use": "Dùng khi gọi NGƯỜI vừa hoặc sắp học xong một trường: 大学毕业生, 今年的毕业生, 一名毕业生. 毕业 là động từ không mang tân ngữ: ✗ 毕业大学 → 大学毕业.",
+  "tip": "毕业 (tốt nghiệp, HSK3) + 生 (học sinh). Hán Việt TẤT NGHIỆP SINH.",
+  "ph": [
+   [
+    "大学毕业生",
+    "dàxué bìyèshēng",
+    "sinh viên tốt nghiệp đại học"
+   ],
+   [
+    "今年的毕业生",
+    "jīnnián de bìyèshēng",
+    "sinh viên tốt nghiệp năm nay"
+   ]
+  ],
+  "se": [
+   [
+    "很多单位招聘毕业生时，比较重视什么？",
+    "Hěn duō dānwèi zhāopìn bìyèshēng shí, bǐjiào zhòngshì shénme?",
+    "Nhiều nơi khi tuyển sinh viên tốt nghiệp thường coi trọng điều gì?",
+    "招聘毕业生"
+   ],
+   [
+    "今年的大学毕业生特别多，找工作不容易。",
+    "Jīnnián de dàxué bìyèshēng tèbié duō, zhǎo gōngzuò bù róngyì.",
+    "Năm nay sinh viên tốt nghiệp rất đông, tìm việc không dễ.",
+    "大学毕业生"
+   ]
+  ]
+ },
+ {
+  "hz": "报名",
+  "py": "bàomíng",
+  "pos": "động từ · v.",
+  "vn": "đăng kí, ghi danh",
+  "hv": "BÁO DANH",
+  "use": "Dùng khi ghi TÊN để được dự một việc có tổ chức (kì thi, lớp học, cuộc thi, đợt tuyển người): 报名 + 参加 / 学 + …, 在网上 / 去 + nơi + 报名, 报了名 / 报过名. Từ tách được: 报了名 · 报过名. “Đăng kí học lớp bơi” → 报名学游泳 / 报名参加游泳班. Đặt vé, đặt chỗ → 订 (Bài 3).",
+  "tip": "报 (báo) + 名 (tên): báo tên mình lên — nhớ “số báo danh”. Hán Việt BÁO DANH.",
+  "ph": [
+   [
+    "在网上报名",
+    "zài wǎngshàng bàomíng",
+    "đăng kí trên mạng"
+   ],
+   [
+    "报名参加",
+    "bàomíng cānjiā",
+    "đăng kí tham gia"
+   ]
+  ],
+  "se": [
+   [
+    "HSK考试在网上报名就可以。",
+    "HSK kǎoshì zài wǎngshàng bàomíng jiù kěyǐ.",
+    "Thi HSK đăng kí trên mạng là được.",
+    "在网上报名"
+   ],
+   [
+    "我想报名参加公司的唱歌比赛。",
+    "Wǒ xiǎng bàomíng cānjiā gōngsī de chànggē bǐsài.",
+    "Mình muốn đăng kí tham gia cuộc thi hát của công ty.",
+    "报名参加"
+   ]
+  ]
+ },
+ {
+  "hz": "面试",
+  "py": "miànshì",
+  "pos": "động từ · v.",
+  "vn": "phỏng vấn (tuyển người)",
+  "hv": "DIỆN THÍ",
+  "use": "Dùng khi hai bên GẶP NHAU hỏi đáp để chọn người vào làm, vào học: 去 / 参加 + 面试, 通过 + 面试, 面试 + 得 + Adj, (nơi tuyển) + 面试 + người. Chỉ dùng khi tuyển người. Nhà báo phỏng vấn → 采访: ✗ 记者面试了那位作家 → 采访了.",
+  "tip": "面 (mặt) + 试 (thi): thi mặt đối mặt. Hán Việt DIỆN THÍ.",
+  "ph": [
+   [
+    "去面试",
+    "qù miànshì",
+    "đi phỏng vấn"
+   ],
+   [
+    "通过面试",
+    "tōngguò miànshì",
+    "qua vòng phỏng vấn"
+   ]
+  ],
+  "se": [
+   [
+    "妈，我十点要去面试，结束以后给您打电话。",
+    "Mā, wǒ shí diǎn yào qù miànshì, jiéshù yǐhòu gěi nín dǎ diànhuà.",
+    "Mẹ ơi, mười giờ con phải đi phỏng vấn, xong con gọi cho mẹ.",
+    "去面试"
+   ],
+   [
+    "去面试以前，我会先了解公司的情况。",
+    "Qù miànshì yǐqián, wǒ huì xiān liǎojiě gōngsī de qíngkuàng.",
+    "Trước khi đi phỏng vấn, tôi sẽ tìm hiểu tình hình công ty trước.",
+    "去面试"
+   ]
+  ]
+ },
+ {
+  "hz": "由",
+  "py": "yóu",
+  "pos": "giới từ · prep.",
+  "vn": "do (ai làm)",
+  "hv": "DO",
+  "use": "Dùng khi nói rõ việc này AI, bộ phận nào đứng ra làm, chịu trách nhiệm: (việc) + 由 + người / bộ phận + (来) + V, (việc) + 是由……(来) V 的. 由 nêu NGƯỜI LÀM, không nêu nguyên nhân: ✗ 由下雨，我没去 → 由于下雨. Bị ai làm hỏng → 被.",
+  "tip": "Nhìn như ruộng 田 có mầm nhô lên: mầm từ ruộng mà ra, việc DO ai mà ra. Hán–Việt cũng là DO. Hán Việt DO.",
+  "ph": [
+   [
+    "由部门负责人来面试",
+    "yóu bùmén fùzérén lái miànshì",
+    "do người phụ trách bộ phận phỏng vấn"
+   ],
+   [
+    "由谁来负责",
+    "yóu shuí lái fùzé",
+    "do ai phụ trách"
+   ]
+  ],
+  "se": [
+   [
+    "这件事由我们部门负责。",
+    "Zhè jiàn shì yóu wǒmen bùmén fùzé.",
+    "Việc này do bộ phận chúng tôi phụ trách.",
+    "由我们部门负责"
+   ],
+   [
+    "我们家的晚饭一般由爸爸来做。",
+    "Wǒmen jiā de wǎnfàn yìbān yóu bàba lái zuò.",
+    "Bữa tối nhà mình thường do bố nấu.",
+    "由爸爸来做"
+   ]
+  ]
+ },
+ {
+  "hz": "不论",
+  "py": "búlùn",
+  "pos": "liên từ · conj.",
+  "vn": "bất kể, dù",
+  "hv": "BẤT LUẬN",
+  "use": "Dùng khi khẳng định một việc KHÔNG ĐỔI dù phía trước có nhiều khả năng: 不论 + 谁 / 什么 / 怎么样 / 多 + Adj，(S) 都 / 也 + V, 不论 A 还是 B, 不论 V 不 V. Cùng khuôn với 无论, 不管: sau nó phải có “lựa chọn”. ✗ 不论下雨，我都去 → 不论下不下雨.",
+  "tip": "不 (không) + 论 (讠 lời + 仑: bàn): khỏi bàn điều kiện, kết quả vẫn vậy. Hán Việt BẤT LUẬN.",
+  "ph": [
+   [
+    "不论结果怎么样",
+    "búlùn jiéguǒ zěnmeyàng",
+    "bất kể kết quả thế nào"
+   ],
+   [
+    "不论多忙",
+    "búlùn duō máng",
+    "dù bận đến mấy"
+   ]
+  ],
+  "se": [
+   [
+    "不论你选哪家公司，我都支持你。",
+    "Búlùn nǐ xuǎn nǎ jiā gōngsī, wǒ dōu zhīchí nǐ.",
+    "Dù cậu chọn công ty nào, mình cũng ủng hộ cậu.",
+    "不论你选哪家公司"
+   ],
+   [
+    "不论多累，我睡觉以前都会看半个小时书。",
+    "Búlùn duō lèi, wǒ shuìjiào yǐqián dōu huì kàn bàn gè xiǎoshí shū.",
+    "Dù mệt đến mấy, trước khi ngủ tôi đều đọc sách nửa tiếng.",
+    "不论多累"
+   ]
+  ]
+ },
+ {
+  "hz": "肯定",
+  "py": "kěndìng",
+  "pos": "phó từ / tính từ",
+  "vn": "chắc chắn; dứt khoát",
+  "hv": "KHẲNG ĐỊNH",
+  "use": "Dùng khi PHÁN ĐOÁN mà trong lòng tin chắc; hoặc (tính từ) lời đáp dứt khoát: S + 肯定 + 会 / 能 / 是 + …, 肯定 + 不 / 没 + V, 很肯定. Dặn dò, quyết tâm → 一定: ✗ 你明天肯定要来啊 → 你明天一定要来啊. Kém chắc hơn → 估计, 大概.",
+  "tip": "肯 (止 dừng + 月 thân người: dừng lại gật đầu, ưng thuận) + 定 (định): gật đầu, định rồi → CHẮC CHẮN. Hán Việt KHẲNG ĐỊNH.",
+  "ph": [
+   [
+    "肯定有帮助",
+    "kěndìng yǒu bāngzhù",
+    "chắc chắn có ích"
+   ],
+   [
+    "很肯定",
+    "hěn kěndìng",
+    "rất chắc chắn"
+   ]
+  ],
+  "se": [
+   [
+    "我很肯定，是老师自己告诉我的。",
+    "Wǒ hěn kěndìng, shì lǎoshī zìjǐ gàosu wǒ de.",
+    "Mình rất chắc chắn, chính cô giáo nói với mình mà.",
+    "很肯定"
+   ],
+   [
+    "一年以后，我肯定能用中文跟中国人聊天儿。",
+    "Yì nián yǐhòu, wǒ kěndìng néng yòng Zhōngwén gēn Zhōngguórén liáotiānr.",
+    "Một năm nữa, chắc chắn tôi nói chuyện được với người Trung Quốc bằng tiếng Trung.",
+    "肯定能"
+   ]
+  ]
+ },
+ {
+  "hz": "填写",
+  "py": "tiánxiě",
+  "pos": "động từ · v.",
+  "vn": "điền, viết vào",
+  "hv": "ĐIỀN TẢ",
+  "use": "Dùng khi ghi thông tin vào CHỖ TRỐNG của tờ đơn, biểu mẫu, trang web: 填写 + 信息 / 表格 / 地址, 认真填写. Viết bài văn, viết thư → 写. Nơi điền: 在 + chỗ + (上) + 填写.",
+  "tip": "填 (土 đất + 真: lấp đất cho thật đầy) + 写 (viết): viết cho đầy chỗ trống. Hán Việt ĐIỀN TẢ.",
+  "ph": [
+   [
+    "填写个人信息",
+    "tiánxiě gèrén xìnxī",
+    "điền thông tin cá nhân"
+   ],
+   [
+    "填写表格",
+    "tiánxiě biǎogé",
+    "điền vào bảng"
+   ]
+  ],
+  "se": [
+   [
+    "我先在网上报名，填写个人信息。",
+    "Wǒ xiān zài wǎngshàng bàomíng, tiánxiě gèrén xìnxī.",
+    "Tớ đăng kí trên mạng trước, điền thông tin cá nhân.",
+    "填写个人信息"
+   ],
+   [
+    "请在这张表上填写您的名字和电话。",
+    "Qǐng zài zhè zhāng biǎo shang tiánxiě nín de míngzi hé diànhuà.",
+    "Xin điền tên và số điện thoại của anh vào tờ này.",
+    "填写"
+   ]
+  ]
+ },
+ {
+  "hz": "笔试",
+  "py": "bǐshì",
+  "pos": "động từ · v.",
+  "vn": "thi viết",
+  "hv": "BÚT THÍ",
+  "use": "Dùng khi nói vòng thi LÀM TRÊN GIẤY (hoặc trên máy), phân biệt với vòng gặp mặt: 参加 / 通过 / 进行 + 笔试, 笔试 + 考 / 答 + …. Sách xếp động từ nhưng hay làm tân ngữ: 参加笔试.",
+  "tip": "笔 (cây bút) + 试 (thi): thi bằng bút ↔ 面试 thi mặt đối mặt. Hán Việt BÚT THÍ.",
+  "ph": [
+   [
+    "参加笔试",
+    "cānjiā bǐshì",
+    "dự thi viết"
+   ],
+   [
+    "通过笔试",
+    "tōngguò bǐshì",
+    "qua vòng thi viết"
+   ]
+  ],
+  "se": [
+   [
+    "笔试都考些什么？",
+    "Bǐshì dōu kǎo xiē shénme?",
+    "Thi viết thì thi những gì?",
+    "笔试"
+   ],
+   [
+    "通过笔试以后，才能参加面试。",
+    "Tōngguò bǐshì yǐhòu, cái néng cānjiā miànshì.",
+    "Qua thi viết rồi mới được vào phỏng vấn.",
+    "通过笔试"
+   ]
+  ]
+ },
+ {
+  "hz": "答",
+  "py": "dá",
+  "pos": "động từ · v.",
+  "vn": "trả lời, làm (bài)",
+  "hv": "ĐÁP",
+  "use": "Dùng khi TRẢ LỜI câu hỏi, đề bài (trong bài thi, khi được hỏi): 答 + 题 / 问题, 答 + 得 + Adj, 答对 / 答错 / 答完. MỘT CHỮ HAI ÂM: dá (回答, 答案) ↔ dā (答应 nhận lời).",
+  "tip": "Trên là trúc (thẻ tre để viết), dưới 合 (hợp): viết lời khớp với câu hỏi → đáp. Hán Việt ĐÁP.",
+  "ph": [
+   [
+    "答得不错",
+    "dá de búcuò",
+    "trả lời khá tốt"
+   ],
+   [
+    "答对了",
+    "dáduì le",
+    "trả lời đúng rồi"
+   ]
+  ],
+  "se": [
+   [
+    "看来你笔试答得不错，那你面试得怎么样？",
+    "Kànlái nǐ bǐshì dá de búcuò, nà nǐ miànshì de zěnmeyàng?",
+    "Xem ra cậu làm bài thi viết tốt đấy, thế phỏng vấn thì sao?",
+    "答得不错"
+   ],
+   [
+    "时间到了，我还有两道题没答完。",
+    "Shíjiān dào le, wǒ háiyǒu liǎng dào tí méi dá wán.",
+    "Hết giờ rồi mà mình còn hai câu chưa làm xong.",
+    "答"
+   ]
+  ]
+ },
+ {
+  "hz": "部门",
+  "py": "bùmén",
+  "pos": "danh từ · n.",
+  "vn": "bộ phận, phòng ban",
+  "hv": "BỘ MÔN",
+  "use": "Dùng khi nói một PHÒNG, BAN trong công ty, cơ quan: 哪个 / 我们 + 部门, 部门 + 经理 / 负责人, 一个部门. Bẫy Hán–Việt: “bộ môn” ở trường đại học ≠ 部门. 部门 là phòng ban.",
+  "tip": "部 (phần) + 门 (cửa): mỗi phần công việc một cánh cửa riêng. Hán Việt BỘ MÔN.",
+  "ph": [
+   [
+    "部门负责人",
+    "bùmén fùzérén",
+    "người phụ trách bộ phận"
+   ],
+   [
+    "我们部门",
+    "wǒmen bùmén",
+    "bộ phận chúng tôi"
+   ]
+  ],
+  "se": [
+   [
+    "那天是由部门负责人来面试的，我有点儿紧张。",
+    "Nà tiān shì yóu bùmén fùzérén lái miànshì de, wǒ yǒu diǎnr jǐnzhāng.",
+    "Hôm đó là người phụ trách bộ phận phỏng vấn, tớ hơi run.",
+    "部门负责人"
+   ],
+   [
+    "你在公司的哪个部门工作？",
+    "Nǐ zài gōngsī de nǎge bùmén gōngzuò?",
+    "Anh làm ở bộ phận nào của công ty?",
+    "部门"
+   ]
+  ]
+ },
+ {
+  "hz": "负责人",
+  "py": "fùzérén",
+  "pos": "danh từ · n.",
+  "vn": "người phụ trách",
+  "hv": "PHỤ TRÁCH NHÂN",
+  "use": "Dùng khi cần tìm hoặc nhắc tới NGƯỜI chịu trách nhiệm chính của một nơi, một việc: ……的负责人, 部门负责人, 跟 + 负责人 + 联系. 负责 là động từ: ✗ 他是负责这次活动 → 他负责这次活动 / 他是这次活动的负责人.",
+  "tip": "负责 (phụ trách, Bài 9) + 人 (người). Hán Việt PHỤ TRÁCH NHÂN.",
+  "ph": [
+   [
+    "活动的负责人",
+    "huódòng de fùzérén",
+    "người phụ trách hoạt động"
+   ],
+   [
+    "跟负责人联系",
+    "gēn fùzérén liánxì",
+    "liên hệ với người phụ trách"
+   ]
+  ],
+  "se": [
+   [
+    "您有什么问题，可以直接跟负责人联系。",
+    "Nín yǒu shénme wèntí, kěyǐ zhíjiē gēn fùzérén liánxì.",
+    "Anh có vấn đề gì thì có thể liên hệ thẳng với người phụ trách.",
+    "跟负责人联系"
+   ],
+   [
+    "我想见一下你们店的负责人。",
+    "Wǒ xiǎng jiàn yíxià nǐmen diàn de fùzérén.",
+    "Tôi muốn gặp người phụ trách cửa hàng của các bạn.",
+    "负责人"
+   ]
+  ]
+ },
+ {
+  "hz": "激动",
+  "py": "jīdòng",
+  "pos": "tính từ · adj.",
+  "vn": "xúc động mạnh, phấn khích",
+  "hv": "KÍCH ĐỘNG",
+  "use": "Dùng khi cảm xúc DÂNG LÊN MẠNH vì tin vui, giây phút quan trọng (hoặc vì tức): 很 / 非常 + 激动, 激动 + 得 + V, 激动地 + V, 激动的心情. Bẫy Hán–Việt: “kích động” tiếng Việt là xúi giục; 激动 chỉ tả lòng mình. Cảm động vì việc tốt của người khác → 感动.",
+  "tip": "激 (氵 nước + 白 + 方 + 攵 đánh: nước bị đánh, bắn tung) + 动 (động): lòng bị khuấy tung lên. Hán Việt KÍCH ĐỘNG.",
+  "ph": [
+   [
+    "激动得跳起来",
+    "jīdòng de tiào qǐlái",
+    "phấn khích đến nhảy cẫng lên"
+   ],
+   [
+    "激动的心情",
+    "jīdòng de xīnqíng",
+    "tâm trạng xúc động"
+   ]
+  ],
+  "se": [
+   [
+    "昨天我们队得了第一，大家激动得跳了起来。",
+    "Zuótiān wǒmen duì de le dìyī, dàjiā jīdòng de tiào le qǐlái.",
+    "Hôm qua đội mình được giải nhất, mọi người phấn khích nhảy cẫng lên.",
+    "激动得跳了起来"
+   ],
+   [
+    "知道自己考上大学的时候，我激动得哭了。",
+    "Zhīdào zìjǐ kǎoshàng dàxué de shíhou, wǒ jīdòng de kū le.",
+    "Lúc biết mình đỗ đại học, tôi xúc động đến bật khóc.",
+    "激动得哭了"
+   ]
+  ]
+ },
+ {
+  "hz": "扔",
+  "py": "rēng",
+  "pos": "động từ · v.",
+  "vn": "ném, quăng; vứt (bỏ)",
+  "hv": "NHƯNG",
+  "use": "Dùng khi NÉM một vật rời tay sang chỗ khác, hoặc VỨT thứ không cần nữa: 把 + O + 扔 + 到 / 在 / 给 + …, 扔垃圾, 扔了 / 扔掉. Sau 把 phải có nơi đến hoặc kết quả: ✗ 把手机扔床 → 扔到床上. ≠ 丢 (làm mất, không cố ý). Đưa đồ cho người trên → 拿给, 交给, không 扔给. ≠ 仍 réng (Bài 11).",
+  "tip": "扌 (tay) + 乃: tay vung một cái, vật bay thành nét gấp khúc của 乃 → NÉM. Hán Việt NHƯNG.",
+  "ph": [
+   [
+    "扔到床上",
+    "rēng dào chuáng shang",
+    "quăng lên giường"
+   ],
+   [
+    "扔垃圾",
+    "rēng lājī",
+    "vứt rác"
+   ]
+  ],
+  "se": [
+   [
+    "别扔，洗干净还能穿。",
+    "Bié rēng, xǐ gānjìng hái néng chuān.",
+    "Đừng vứt, giặt sạch vẫn mặc được.",
+    "别扔"
+   ],
+   [
+    "我一般不扔，送给需要的人。",
+    "Wǒ yìbān bù rēng, sònggěi xūyào de rén.",
+    "Tôi thường không vứt, mà đem tặng người cần.",
+    "不扔"
+   ]
+  ]
+ },
+ {
+  "hz": "理发",
+  "py": "lǐfà",
+  "pos": "động từ · v.",
+  "vn": "cắt tóc",
+  "hv": "LÝ PHÁT",
+  "use": "Dùng khi tóc dài, rối, phải ra TIỆM cắt cho gọn; hoặc thợ cắt tóc cho khách: 去 + 理发, 理了发 / 理一次发, 给 + người + 理发, 去理发店. Từ tách được, 发 đã là “tóc”: ✗ 理发头发 → 把头发理了理 / 理了发. 发 đọc fà (≠ 发短信 fā). Nói riêng tóc nữ hay dùng 剪头发 (剪 ◇ HSK5).",
+  "tip": "理 (王 ngọc + 里: mài ngọc cho gọn vân → sửa sang) + 发 (tóc): sửa mái tóc. Hán Việt LÝ PHÁT.",
+  "ph": [
+   [
+    "去理发",
+    "qù lǐfà",
+    "đi cắt tóc"
+   ],
+   [
+    "理发店",
+    "lǐfàdiàn",
+    "tiệm cắt tóc"
+   ]
+  ],
+  "se": [
+   [
+    "我要先去理发，我们十点见吧。",
+    "Wǒ yào xiān qù lǐfà, wǒmen shí diǎn jiàn ba.",
+    "Mình phải đi cắt tóc trước, mười giờ gặp nhé.",
+    "去理发"
+   ],
+   [
+    "我一个月去一次理发店。",
+    "Wǒ yí gè yuè qù yí cì lǐfàdiàn.",
+    "Một tháng tôi ra tiệm cắt tóc một lần.",
+    "理发店"
+   ]
+  ]
+ },
+ {
+  "hz": "能够",
+  "py": "nénggòu",
+  "pos": "trợ động từ · aux.",
+  "vn": "có thể, có khả năng (làm được)",
+  "hv": "NĂNG CẤU",
+  "use": "Dùng khi VIẾT hoặc phát biểu trang trọng rằng ai đó đủ sức, đủ điều kiện làm được việc gì (đơn từ, bài văn, lời giới thiệu bản thân): 能够 + V, 希望能够 + V, 不仅能够……，还能够……. Phủ định và xin phép hằng ngày không dùng 能够: ✗ 老师，我能够出去吗？ → 我可以出去吗？ · 不能去 tự nhiên hơn 不能够去.",
+  "tip": "能 (có thể) + 够 (句 + 多: đủ, Bài 5): có đủ sức → làm được. Hán Việt NĂNG CẤU.",
+  "ph": [
+   [
+    "能够完成任务",
+    "nénggòu wánchéng rènwu",
+    "có thể hoàn thành nhiệm vụ"
+   ],
+   [
+    "希望能够……",
+    "xīwàng nénggòu……",
+    "mong có thể …"
+   ]
+  ],
+  "se": [
+   [
+    "我希望能够去中国留学。",
+    "Wǒ xīwàng nénggòu qù Zhōngguó liúxué.",
+    "Em mong có thể sang Trung Quốc du học.",
+    "能够去中国留学"
+   ],
+   [
+    "我已经能够用中文在网上买东西了。",
+    "Wǒ yǐjīng nénggòu yòng Zhōngwén zài wǎngshàng mǎi dōngxi le.",
+    "Tôi đã có thể mua đồ trên mạng bằng tiếng Trung rồi.",
+    "能够用中文"
+   ]
+  ]
+ },
+ {
+  "hz": "短信",
+  "py": "duǎnxìn",
+  "pos": "danh từ · n.",
+  "vn": "tin nhắn (SMS)",
+  "hv": "ĐOẢN TÍN",
+  "use": "Dùng khi nói TIN NHẮN gửi tới số điện thoại (ngân hàng, công ty báo tin): 发 / 收到 / 看 + 短信, 一条短信. Lượng từ là 条. 发短信 đọc fā (≠ 理发 fà). Nhắn qua WeChat → 发微信 (◇).",
+  "tip": "短 (ngắn) + 信 (thư): lá thư ngắn. Hán Việt ĐOẢN TÍN.",
+  "ph": [
+   [
+    "发短信",
+    "fā duǎnxìn",
+    "gửi tin nhắn"
+   ],
+   [
+    "收到短信",
+    "shōudào duǎnxìn",
+    "nhận được tin nhắn"
+   ]
+  ],
+  "se": [
+   [
+    "一天下午，李文突然收到一条短信，说他通过了面试。",
+    "Yì tiān xiàwǔ, Lǐ Wén tūrán shōudào yì tiáo duǎnxìn, shuō tā tōngguò le miànshì.",
+    "Một buổi chiều, Lý Văn bỗng nhận được một tin nhắn báo cậu đã qua vòng phỏng vấn.",
+    "一条短信"
+   ],
+   [
+    "我给你发的短信，你收到了吗？",
+    "Wǒ gěi nǐ fā de duǎnxìn, nǐ shōudào le ma?",
+    "Tin nhắn mình gửi, cậu nhận được chưa?",
+    "短信"
+   ]
+  ]
+ },
+ {
+  "hz": "镜子",
+  "py": "jìngzi",
+  "pos": "danh từ · n.",
+  "vn": "gương",
+  "hv": "KÍNH TỬ",
+  "use": "Dùng khi nói cái GƯƠNG để soi: 照镜子, 在镜子前, 一面镜子. Bẫy: “kính” đeo mắt là 眼镜 (HSK4). Soi gương → 照镜子, ít nói 看镜子.",
+  "tip": "钅 (kim loại) + 竟: gương ngày xưa làm bằng đồng → gương. Hán Việt KÍNH TỬ.",
+  "ph": [
+   [
+    "照镜子",
+    "zhào jìngzi",
+    "soi gương"
+   ],
+   [
+    "在镜子前",
+    "zài jìngzi qián",
+    "trước gương"
+   ]
+  ],
+  "se": [
+   [
+    "他还打算在镜子前把自我介绍练一练。",
+    "Tā hái dǎsuan zài jìngzi qián bǎ zìwǒ jièshào liàn yi liàn.",
+    "Cậu còn định đứng trước gương tập phần tự giới thiệu.",
+    "在镜子前"
+   ],
+   [
+    "出门以前，她总要照照镜子。",
+    "Chūmén yǐqián, tā zǒng yào zhàozhao jìngzi.",
+    "Trước khi ra cửa, cô ấy bao giờ cũng soi gương.",
+    "照镜子"
+   ]
+  ]
+ },
+ {
+  "hz": "自我",
+  "py": "zìwǒ",
+  "pos": "đại từ · pron.",
+  "vn": "tự (mình), bản thân",
+  "hv": "TỰ NGÃ",
+  "use": "Dùng khi người làm và người chịu là MỘT: mình giới thiệu mình, mình hiểu mình: 自我 + V hai chữ (自我介绍, 自我保护). ◇ Cấp 6 (sách đánh *). “Bản thân tôi” → 我自己: ✗ 我自我去 → 我自己去.",
+  "tip": "自 (tự) + 我 (tôi): tự mình với mình. Hán Việt TỰ NGÃ.",
+  "ph": [
+   [
+    "自我介绍",
+    "zìwǒ jièshào",
+    "tự giới thiệu"
+   ],
+   [
+    "自我保护",
+    "zìwǒ bǎohù",
+    "tự bảo vệ"
+   ]
+  ],
+  "se": [
+   [
+    "李文打算在镜子前把自我介绍练一练。",
+    "Lǐ Wén dǎsuan zài jìngzi qián bǎ zìwǒ jièshào liàn yi liàn.",
+    "Lý Văn định đứng trước gương tập phần tự giới thiệu.",
+    "自我介绍"
+   ],
+   [
+    "请大家先做一个简单的自我介绍。",
+    "Qǐng dàjiā xiān zuò yí gè jiǎndān de zìwǒ jièshào.",
+    "Mời mọi người tự giới thiệu ngắn gọn trước nhé.",
+    "自我介绍"
+   ]
+  ]
+ },
+ {
+  "hz": "运用",
+  "py": "yùnyòng",
+  "pos": "động từ · v.",
+  "vn": "vận dụng",
+  "hv": "VẬN DỤNG",
+  "use": "Dùng khi đem KIẾN THỨC, phương pháp, kinh nghiệm ra áp dụng vào việc thật: 运用 + 知识 / 经验 / 方法, 把 + O + 运用到 + … + 中. ◇ Cấp 5 (sách đánh *). Dùng đồ vật → 用 / 使用 (Bài 10): ✗ 运用手机 → 用手机.",
+  "tip": "运 (chuyển, vận) + 用 (dùng): “vận dụng”. Hán Việt VẬN DỤNG.",
+  "ph": [
+   [
+    "运用知识",
+    "yùnyòng zhīshi",
+    "vận dụng kiến thức"
+   ],
+   [
+    "运用新方法",
+    "yùnyòng xīn fāngfǎ",
+    "vận dụng phương pháp mới"
+   ]
+  ],
+  "se": [
+   [
+    "他希望不仅能够运用专业知识完成任务，还能够积累更多经验。",
+    "Tā xīwàng bùjǐn nénggòu yùnyòng zhuānyè zhīshi wánchéng rènwu, hái nénggòu jīlěi gèng duō jīngyàn.",
+    "Cậu hi vọng không những vận dụng được kiến thức chuyên ngành để hoàn thành nhiệm vụ mà còn tích luỹ thêm kinh nghiệm.",
+    "运用"
+   ],
+   [
+    "我们要把学到的知识运用到生活中。",
+    "Wǒmen yào bǎ xuédào de zhīshi yùnyòng dào shēnghuó zhōng.",
+    "Chúng ta phải đem kiến thức đã học áp dụng vào cuộc sống.",
+    "运用到生活中"
+   ]
+  ]
+ },
+ {
+  "hz": "规定",
+  "py": "guīdìng",
+  "pos": "danh từ / động từ",
+  "vn": "quy định",
+  "hv": "QUY ĐỊNH",
+  "use": "Dùng khi trường, công ty, nhà nước ĐẶT RA điều mọi người phải theo; hoặc chính điều đó: (nơi) + 规定 + câu, 按照 + 规定 + V, ……的规定, 有规定. Chủ ngữ là cơ quan, nơi chốn. Một người muốn người khác làm gì → 要求 / 让: ✗ 朋友规定我早点儿来.",
+  "tip": "规 (夫 người lớn + 见 nhìn: người lớn nhìn vào phép tắc) + 定 (định): phép tắc đã định ra. Hán Việt QUY ĐỊNH.",
+  "ph": [
+   [
+    "管理规定",
+    "guǎnlǐ guīdìng",
+    "quy định quản lý"
+   ],
+   [
+    "公司规定……",
+    "gōngsī guīdìng……",
+    "công ty quy định …"
+   ]
+  ],
+  "se": [
+   [
+    "图书馆有规定，不能在里边吃东西。",
+    "Túshūguǎn yǒu guīdìng, bù néng zài lǐbian chī dōngxi.",
+    "Thư viện có quy định, không được ăn uống bên trong.",
+    "有规定"
+   ],
+   [
+    "我们公司规定，早上八点上班，不能迟到。",
+    "Wǒmen gōngsī guīdìng, zǎoshang bā diǎn shàngbān, bù néng chídào.",
+    "Công ty tôi quy định tám giờ sáng vào làm, không được đi muộn.",
+    "公司规定"
+   ]
+  ]
+ },
+ {
+  "hz": "完全",
+  "py": "wánquán",
+  "pos": "phó từ · adv.",
+  "vn": "hoàn toàn, trọn vẹn",
+  "hv": "HOÀN TOÀN",
+  "use": "Dùng khi nói đúng MỘT TRĂM PHẦN TRĂM, không chừa phần nào: 完全 + V / Adj (完全同意, 完全一样), 不完全 + … (không hẳn), 完全 + 不 / 没 + V (không chút nào). Vị trí của 不 đổi nghĩa: 不完全一样 = không hẳn giống ↔ 完全不一样 = khác hẳn.",
+  "tip": "完 (xong, trọn) + 全 (toàn, Bài 12): trọn cả toàn bộ. Hán Việt HOÀN TOÀN.",
+  "ph": [
+   [
+    "完全一样",
+    "wánquán yíyàng",
+    "giống hệt"
+   ],
+   [
+    "不完全一样",
+    "bù wánquán yíyàng",
+    "không hẳn giống"
+   ]
+  ],
+  "se": [
+   [
+    "我完全同意您的看法。",
+    "Wǒ wánquán tóngyì nín de kànfǎ.",
+    "Em hoàn toàn đồng ý với ý kiến của anh.",
+    "完全同意"
+   ],
+   [
+    "还不能完全听懂，我要看下面的字。",
+    "Hái bù néng wánquán tīngdǒng, wǒ yào kàn xiàmiàn de zì.",
+    "Vẫn chưa nghe hiểu hết được, tôi phải nhìn phụ đề bên dưới.",
+    "不能完全听懂"
+   ]
+  ]
+ },
+ {
+  "hz": "不如",
+  "py": "bùrú",
+  "pos": "động từ · v.",
+  "vn": "không bằng; chi bằng",
+  "hv": "BẤT NHƯ",
+  "use": "Dùng khi đặt hai thứ cạnh nhau và thấy cái đứng TRƯỚC kém; hoặc gợi ý cách hay hơn “chi bằng…”: A + 不如 + B (+ Adj), ……，不如 + V + 吧. Bên đứng SAU mới hơn. Tính từ không thêm 很 (✗ 我不如他很高), không thêm 一点儿, con số.",
+  "tip": "不 (không) + 如 (như, 比如): không được như → KÉM hơn. Hán Việt BẤT NHƯ.",
+  "ph": [
+   [
+    "不如自己做一遍",
+    "bùrú zìjǐ zuò yí biàn",
+    "chẳng bằng tự làm một lần"
+   ],
+   [
+    "不如坐地铁方便",
+    "bùrú zuò dìtiě fāngbiàn",
+    "không tiện bằng đi tàu điện ngầm"
+   ]
+  ],
+  "se": [
+   [
+    "天气这么好，不如去公园散散步吧。",
+    "Tiānqì zhème hǎo, bùrú qù gōngyuán sànsan bù ba.",
+    "Trời đẹp thế này, chi bằng ra công viên đi dạo đi.",
+    "不如去公园散散步吧"
+   ],
+   [
+    "我觉得在家看电影不如去电影院看有意思。",
+    "Wǒ juéde zài jiā kàn diànyǐng bùrú qù diànyǐngyuàn kàn yǒu yìsi.",
+    "Tôi thấy xem phim ở nhà không thú vị bằng ra rạp xem.",
+    "不如去电影院看有意思"
+   ]
+  ]
+ },
+ {
+  "hz": "职业",
+  "py": "zhíyè",
+  "pos": "danh từ · n.",
+  "vn": "nghề nghiệp",
+  "hv": "CHỨC NGHIỆP",
+  "use": "Dùng khi nói NGHỀ như một con đường lâu dài (chọn nghề, phát triển nghề), hoặc mục “nghề nghiệp” trong giấy tờ: 职业 + 是 + nghề, 选择 + 职业, 职业发展. Việc làm hằng ngày → 工作 (✗ 我今天有很多职业). Ngành học → 专业. Hỏi thân mật → 你做什么工作？",
+  "tip": "职 (耳 tai + 只: chăm chú nghe việc được giao) + 业 (nghiệp): việc mình theo suốt đời. Hán Việt CHỨC NGHIỆP.",
+  "ph": [
+   [
+    "职业发展",
+    "zhíyè fāzhǎn",
+    "phát triển nghề nghiệp"
+   ],
+   [
+    "选择职业",
+    "xuǎnzé zhíyè",
+    "chọn nghề"
+   ]
+  ],
+  "se": [
+   [
+    "我的职业是护士。",
+    "Wǒ de zhíyè shì hùshi.",
+    "Nghề của tôi là y tá.",
+    "我的职业"
+   ],
+   [
+    "小时候，我最喜欢的职业是律师。",
+    "Xiǎoshíhou, wǒ zuì xǐhuan de zhíyè shì lǜshī.",
+    "Hồi nhỏ, nghề tôi thích nhất là luật sư.",
+    "最喜欢的职业"
+   ]
+  ]
+ },
+ {
+  "hz": "工厂",
+  "py": "gōngchǎng",
+  "pos": "danh từ · n.",
+  "vn": "nhà máy, xưởng",
+  "hv": "CÔNG XƯỞNG",
+  "use": "Dùng khi nói NHÀ MÁY, nơi làm ra hàng hoá: 一家工厂, 在 + 工厂 + 工作, …… + 工厂. Lượng từ 家 / 个. Đừng viết nhầm 厂 (xưởng) ↔ 广 (rộng).",
+  "tip": "工 (việc, thợ) + 厂 (hình mái xưởng): xưởng có thợ làm. Hán Việt CÔNG XƯỞNG.",
+  "ph": [
+   [
+    "一家工厂",
+    "yì jiā gōngchǎng",
+    "một nhà máy"
+   ],
+   [
+    "在工厂工作",
+    "zài gōngchǎng gōngzuò",
+    "làm việc ở nhà máy"
+   ]
+  ],
+  "se": [
+   [
+    "实习的地方有公司、工厂，也有学校和医院。",
+    "Shíxí de dìfang yǒu gōngsī, gōngchǎng, yě yǒu xuéxiào hé yīyuàn.",
+    "Nơi thực tập có công ty, nhà máy, cũng có trường học và bệnh viện.",
+    "工厂"
+   ],
+   [
+    "我叔叔在一家做衣服的工厂工作。",
+    "Wǒ shūshu zài yì jiā zuò yīfu de gōngchǎng gōngzuò.",
+    "Chú mình làm ở một nhà máy may.",
+    "工厂"
+   ]
+  ]
+ },
+ {
+  "hz": "课堂",
+  "py": "kètáng",
+  "pos": "danh từ · n.",
+  "vn": "lớp học, giờ học (trên lớp)",
+  "hv": "KHOÁ ĐƯỜNG",
+  "use": "Dùng khi nói VIỆC HỌC diễn ra trên lớp, đối với tự học hay thực tế: 课堂上, 在课堂上, 课堂 + 活动 / 练习. Căn phòng học cụ thể → 教室 (HSK2): ✗ 打扫课堂 → 打扫教室.",
+  "tip": "课 (bài học) + 堂 (gian phòng lớn, như 食堂 Bài 1): gian phòng để học. Hán Việt KHOÁ ĐƯỜNG.",
+  "ph": [
+   [
+    "课堂上",
+    "kètáng shang",
+    "trên lớp"
+   ],
+   [
+    "课堂练习",
+    "kètáng liànxí",
+    "bài luyện tập trên lớp"
+   ]
+  ],
+  "se": [
+   [
+    "课堂上学到的知识和实际工作并不完全一样。",
+    "Kètáng shang xuédào de zhīshi hé shíjì gōngzuò bìng bù wánquán yíyàng.",
+    "Kiến thức học trên lớp và công việc thực tế không hẳn giống nhau.",
+    "课堂上"
+   ],
+   [
+    "在课堂上，老师常常让我们用中文讨论问题。",
+    "Zài kètáng shang, lǎoshī chángcháng ràng wǒmen yòng Zhōngwén tǎolùn wèntí.",
+    "Trên lớp, thầy cô hay cho chúng mình thảo luận bằng tiếng Trung.",
+    "课堂上"
+   ]
+  ]
+ },
+ {
+  "hz": "例如",
+  "py": "lìrú",
+  "pos": "động từ · v.",
+  "vn": "ví dụ như, chẳng hạn",
+  "hv": "LỆ NHƯ",
+  "use": "Dùng khi VIẾT hoặc trình bày, đưa ra vài ví dụ cho điều vừa nói: ……，例如 + A、B 和 C, 例如：……. Nói hằng ngày → 比如 (HSK3). Liệt kê xong có thể thêm 等 ở cuối (Bài 3).",
+  "tip": "例 (亻 + 列 hàng: người xếp hàng làm mẫu → ví dụ) + 如 (như). Hán Việt LỆ NHƯ.",
+  "ph": [
+   [
+    "例如跑步",
+    "lìrú pǎobù",
+    "ví dụ như chạy bộ"
+   ],
+   [
+    "例如北京",
+    "lìrú Běijīng",
+    "chẳng hạn như Bắc Kinh"
+   ]
+  ],
+  "se": [
+   [
+    "例如：有些事情，在课本上学不如自己做一遍。",
+    "Lìrú: yǒuxiē shìqing, zài kèběn shang xué bùrú zìjǐ zuò yí biàn.",
+    "Chẳng hạn: có những việc học trong sách không bằng tự tay làm một lần.",
+    "例如"
+   ],
+   [
+    "我喜欢的运动很多，例如跑步、游泳和打篮球。",
+    "Wǒ xǐhuan de yùndòng hěn duō, lìrú pǎobù, yóuyǒng hé dǎ lánqiú.",
+    "Mình thích nhiều môn thể thao, ví dụ như chạy bộ, bơi và bóng rổ.",
+    "例如跑步"
+   ]
+  ]
+ },
+ {
+  "hz": "细节",
+  "py": "xìjié",
+  "pos": "danh từ · n.",
+  "vn": "chi tiết",
+  "hv": "TẾ TIẾT",
+  "use": "Dùng khi nói những CHỖ NHỎ trong một việc, một câu chuyện, một sản phẩm: 注意 + 细节, 一个 / 每个 + 细节, ……的细节. ◇ Cấp 5 (sách đánh *). “Chi tiết, tỉ mỉ” (tính từ) → 详细 (HSK4): ✗ 说得很细节 → 说得很详细.",
+  "tip": "细 (纟 sợi tơ + 田: nhỏ như sợi tơ) + 节 (đốt, khúc): khúc nhỏ → chi tiết. Hán Việt TẾ TIẾT.",
+  "ph": [
+   [
+    "注意细节",
+    "zhùyì xìjié",
+    "chú ý chi tiết"
+   ],
+   [
+    "很多细节",
+    "hěn duō xìjié",
+    "nhiều chi tiết"
+   ]
+  ],
+  "se": [
+   [
+    "只有在做的时候，才会发现有很多细节需要注意。",
+    "Zhǐyǒu zài zuò de shíhou, cái huì fāxiàn yǒu hěn duō xìjié xūyào zhùyì.",
+    "Chỉ khi bắt tay vào làm mới thấy có nhiều chi tiết phải để ý.",
+    "很多细节"
+   ],
+   [
+    "这部电影的很多细节都让我感动。",
+    "Zhè bù diànyǐng de hěn duō xìjié dōu ràng wǒ gǎndòng.",
+    "Nhiều chi tiết trong bộ phim này làm mình cảm động.",
+    "很多细节"
+   ]
+  ]
+ },
+ {
+  "hz": "答案",
+  "py": "dá’àn",
+  "pos": "danh từ · n.",
+  "vn": "đáp án, câu trả lời",
+  "hv": "ĐÁP ÁN",
+  "use": "Dùng khi nói ĐÁP ÁN của bài tập, hoặc lời giải cho một vấn đề: 找 / 知道 / 写 + 答案, ……的答案, 答案 + 对 / 错. Đọc dá’àn, có dấu cách âm. 答 là động từ, 答案 là danh từ: ✗ 我答案了老师 → 我回答了老师.",
+  "tip": "答 (đáp) + 案 (安 + 木 bàn gỗ): lời đáp đặt lên bàn. Hán Việt ĐÁP ÁN.",
+  "ph": [
+   [
+    "找答案",
+    "zhǎo dá’àn",
+    "tìm câu trả lời"
+   ],
+   [
+    "正确的答案",
+    "zhèngquè de dá’àn",
+    "đáp án đúng"
+   ]
+  ],
+  "se": [
+   [
+    "还有一些问题，在书上找不到答案。",
+    "Háiyǒu yìxiē wèntí, zài shū shang zhǎo bu dào dá’àn.",
+    "Còn một số vấn đề không tìm được lời giải trong sách.",
+    "答案"
+   ],
+   [
+    "做完练习以后，大家一起看答案。",
+    "Zuòwán liànxí yǐhòu, dàjiā yìqǐ kàn dá’àn.",
+    "Làm bài xong, cả lớp cùng xem đáp án.",
+    "答案"
+   ]
+  ]
+ }
+]
