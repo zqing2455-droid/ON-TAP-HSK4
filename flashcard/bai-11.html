@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="fc-key" content="flashcard-hsk4-bai11">
+<meta name="fc-han" content="活到老学到老">
+<meta name="fc-total" content="41">
+<meta name="fc-sub" content="41 từ mới">
+<meta name="fc-lesson" content="11">
+<title>Flashcard từ vựng · HSK4 Bài 11</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700;900&family=Quicksand:wght@500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F4EC; --ink:#26221A; --soft:#7A6E64;
+  --accent:#E3963B; --rose:#C2697A; --green:#4F7E62; --blue:#4A7398;
+  --card:#FFFDF7; --line:#E4DCCB;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:var(--paper); color:var(--ink);
+  font-family:'Quicksand',sans-serif; font-weight:600;
+  padding:18px 14px 80px; line-height:1.5;
+}
+.wrap{max-width:720px;margin:0 auto}
+.backlink{font-size:.85rem;margin-bottom:10px}
+.backlink a{color:var(--soft);text-decoration:none;font-weight:700}
+.backlink a:hover{color:var(--ink)}
+.han{font-family:'Noto Serif SC',serif}
+.py{font-family:'Space Mono',monospace}
+
+/* ---------- đầu trang ---------- */
+header{text-align:center;margin-bottom:14px}
+header .kicker{font-size:.78rem;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:800}
+header h1{font-size:1.45rem;font-weight:800;letter-spacing:-.3px;margin-top:4px}
+header h1 .han{color:var(--rose)}
+header p{color:var(--soft);font-size:.9rem;margin-top:4px}
+
+/* ---------- thanh điều khiển ---------- */
+.bar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.bar + .bar{margin-top:0}
+.btn{
+  font-family:inherit;font-weight:700;font-size:.88rem;cursor:pointer;
+  background:var(--card);color:var(--soft);border:1.5px solid var(--line);
+  border-radius:999px;padding:9px 15px;min-height:42px;transition:.15s;
+}
+.btn:hover{color:var(--ink);border-color:var(--soft)}
+.btn.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+/* ---------- thẻ lật ---------- */
+.flip{perspective:1600px;margin-bottom:16px}
+.inner{
+  position:relative;width:100%;
+  transform-style:preserve-3d;
+  transition:transform .6s cubic-bezier(.4,.1,.3,1), height .35s ease;
+}
+.inner.flipped{transform:rotateY(180deg)}
+.face{
+  position:absolute;top:0;left:0;width:100%;
+  -webkit-backface-visibility:hidden;backface-visibility:hidden;
+  background:var(--card);border:1.5px solid var(--line);border-radius:22px;
+  box-shadow:0 3px 0 var(--line);
+  padding:20px 18px;cursor:pointer;
+}
+.face.back{transform:rotateY(180deg)}
+
+/* --- mặt trước --- */
+.front .inner-front{
+  min-height:270px;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center;gap:6px;
+}
+.front .hz{font-family:'Noto Serif SC',serif;font-weight:900;font-size:4.6rem;line-height:1.1;color:var(--rose)}
+.front .vnfront{font-size:1.75rem;font-weight:800;line-height:1.3;max-width:420px}
+
+.tag{
+  position:absolute;top:16px;left:16px;
+  width:30px;height:30px;border-radius:50%;
+  background:#F3E7D5;color:var(--accent);
+  font-size:.82rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+}
+.pos{
+  position:absolute;top:16px;right:16px;
+  font-size:.7rem;font-weight:800;letter-spacing:.4px;
+  color:#fff;background:var(--blue);border-radius:999px;padding:4px 10px;
+}
+.flipnote{
+  position:absolute;left:0;right:0;bottom:12px;text-align:center;
+  font-size:.74rem;color:var(--soft);opacity:.75;
+}
+.back .flipnote{position:static;margin-top:10px}
+
+/* ---------- phân loại ---------- */
+.state{
+  position:absolute;top:16px;right:16px;
+  font-size:.7rem;font-weight:800;border-radius:999px;padding:4px 10px;
+}
+.state.known{background:#E4EFE7;color:var(--green)}
+.state.review{background:#FAEBD5;color:#B0751E}
+.face.st-known{border-color:var(--green)}
+.face.st-review{border-color:var(--accent)}
+
+.acts{display:flex;gap:8px;margin-top:16px}
+.acts button{
+  flex:1 1 0;font-family:inherit;font-weight:800;font-size:.86rem;cursor:pointer;
+  border-radius:999px;padding:11px 8px;min-height:46px;
+  border:1.5px solid var(--line);background:var(--card);color:var(--soft);transition:.15s;
+}
+.acts button:hover{border-color:var(--soft);color:var(--ink)}
+.acts .ok.on{background:var(--green);border-color:var(--green);color:#fff}
+.acts .re.on{background:var(--accent);border-color:var(--accent);color:#fff}
+
+.counts{text-align:center;font-size:.82rem;color:var(--soft);margin:2px 0 14px}
+.counts .cK{color:var(--green);font-weight:800}
+.counts .cR{color:#B0751E;font-weight:800}
+.empty{
+  text-align:center;color:var(--soft);font-weight:700;
+  background:var(--card);border:1.5px dashed var(--line);border-radius:22px;padding:46px 20px;
+}
+
+/* --- mặt sau --- */
+.bhead{display:flex;align-items:center;gap:12px;margin:30px 0 4px}
+.bhead .hz{font-family:'Noto Serif SC',serif;font-weight:900;font-size:2.1rem;color:var(--rose);line-height:1.2}
+.bhead .pin{font-family:'Space Mono',monospace;font-size:.92rem;color:var(--soft)}
+.bhead .vnb{font-size:1.3rem;font-weight:800;line-height:1.3}
+
+.mean{
+  margin:10px 0 2px;
+  background:#FBF3E8;border:1.5px dashed var(--line);border-radius:14px;padding:10px 12px;
+}
+.mean .vn{font-size:1.12rem;font-weight:800;color:var(--ink)}
+.mean .hv{font-size:.72rem;font-weight:800;letter-spacing:1px;color:var(--accent);text-transform:uppercase;margin-top:3px}
+
+.use{
+  margin-top:10px;border-left:4px solid var(--green);
+  background:#F1F5F1;border-radius:0 12px 12px 0;padding:9px 12px;
+}
+.use .ulab{
+  font-size:.68rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;
+  color:var(--green);margin-bottom:2px;
+}
+.use .utxt{font-size:.9rem;font-weight:600;line-height:1.55}
+
+.tip{
+  margin-top:8px;border-left:4px solid var(--rose);
+  background:#FAF1F2;border-radius:0 12px 12px 0;padding:9px 12px;
+}
+.tip .ulab{
+  font-size:.68rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;
+  color:var(--rose);margin-bottom:2px;
+}
+.tip .utxt{font-size:.9rem;font-weight:600;line-height:1.55}
+
+.sec{margin-top:14px}
+.sec h3{
+  font-size:.7rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;
+  color:var(--soft);border-bottom:1.5px solid var(--line);padding-bottom:5px;margin-bottom:8px;
+}
+.item{display:flex;gap:10px;align-items:flex-start;padding:6px 0}
+.item + .item{border-top:1px dashed var(--line)}
+.item .body{flex:1 1 auto;min-width:0}
+.item .zh{font-family:'Noto Serif SC',serif;font-weight:700;font-size:1.18rem;line-height:1.35}
+.item .pz{font-family:'Space Mono',monospace;font-size:.74rem;color:var(--soft);margin-top:1px}
+.item .vn2{font-size:.9rem;color:var(--green);font-weight:700;margin-top:2px}
+.item .idx{font-family:'Quicksand',sans-serif;font-size:.8rem;color:var(--soft);margin-right:6px}
+.item .hl{color:var(--rose)}
+
+/* --- nút loa --- */
+.spk{
+  display:inline-flex;align-items:center;justify-content:center;
+  background:none;border:1.5px solid var(--line);border-radius:999px;
+  width:44px;height:44px;cursor:pointer;color:var(--accent);font-size:1.1rem;
+  transition:.15s;flex:0 0 auto;
+}
+.spk:hover{background:#F9F1E4;border-color:var(--accent)}
+.spk.sm{width:30px;height:30px;font-size:.8rem;margin-top:2px}
+.spk.playing{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+/* ---------- điều hướng ---------- */
+.nav{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:4px}
+.nav .arrow{
+  width:52px;height:52px;border-radius:50%;font-size:1.3rem;
+  background:var(--card);border:1.5px solid var(--line);color:var(--ink);
+  cursor:pointer;font-family:inherit;
+}
+.nav .arrow:hover{border-color:var(--soft)}
+.count{font-family:'Space Mono',monospace;font-size:.95rem;color:var(--soft);min-width:72px;text-align:center}
+.prog{height:6px;background:var(--line);border-radius:99px;margin-top:14px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .25s}
+
+.hint{text-align:center;color:var(--soft);font-size:.78rem;margin-top:16px;line-height:1.75}
+.hidden{display:none}
+
+/* ---------- chế độ xem tất cả ---------- */
+#stage.grid .flip{margin-bottom:14px}
+#stage.grid .front .inner-front{min-height:190px}
+#stage.grid .front .hz{font-size:3rem}
+#stage.grid .front .vnfront{font-size:1.3rem}
+
+@media(max-width:480px){
+  .front .hz{font-size:3.3rem}
+  .front .vnfront{font-size:1.45rem}
+  .item .zh{font-size:1.1rem}
+  .pos{font-size:.66rem;padding:3px 9px}
+}
+</style>
+<!-- MAM-XANH:dau -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@500;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/giao-dien.css">
+<!-- MAM-XANH:cuoi -->
+
+</head>
+<body>
+<div class="wrap">
+
+  <p class="backlink"><a href="./">← Danh sách flashcard</a></p>
+
+  <header>
+    <div class="kicker">新HSK教程 4 · Bài 11</div>
+    <h1><span class="han">活到老学到老</span></h1>
+    <p>Flashcard từ vựng — 41 từ mới</p>
+  </header>
+
+  <div class="bar">
+    <button class="btn on" id="dir-zh">汉字 → Việt</button>
+    <button class="btn" id="dir-vi">Việt → 汉字</button>
+  </div>
+  <div class="bar">
+    <button class="btn on" id="mode-deck">Lật từng thẻ</button>
+    <button class="btn" id="mode-grid">Xem tất cả</button>
+    <button class="btn" id="shuffle">Trộn thẻ</button>
+    <button class="btn" id="reset">Xoá phân loại</button>
+  </div>
+  <div class="bar">
+    <button class="btn on" id="f-all">Tất cả</button>
+    <button class="btn" id="f-new">Chưa phân loại</button>
+    <button class="btn" id="f-review">Cần ôn thêm</button>
+    <button class="btn" id="f-known">Đã thuộc</button>
+  </div>
+
+  <div class="counts" id="counts"></div>
+
+  <div id="stage"></div>
+
+  <div class="nav" id="nav">
+    <button class="arrow" id="prev" aria-label="Thẻ trước">‹</button>
+    <div class="count" id="count">1 / 41</div>
+    <button class="arrow" id="next" aria-label="Thẻ sau">›</button>
+  </div>
+  <div class="prog" id="progwrap"><i id="prog" style="width:2%"></i></div>
+
+  <p class="hint">
+    Chạm vào thẻ để lật · nhấn 🔊 để nghe đọc · lật xong thì chọn “Đã thuộc” hoặc “Cần ôn thêm”<br>
+    Bàn phím: ← → đổi thẻ · phím cách lật thẻ · phím 1 đã thuộc · phím 2 cần ôn thêm<br>
+    Phân loại được lưu lại trên máy, lần sau mở vẫn còn
+  </p>
+
+</div>
+
+<script>
+const DATA = {
+  lesson: 11,
+  words: [
+    {hz:"即使", py:"jíshǐ", pos:"liên từ · conj.", vn:"dù cho, cho dù (… thì vẫn …)", hv:"TỨC SỬ", use:"Dùng khi đưa ra một GIẢ THIẾT bất lợi hoặc cực đoan (mưa to, rất khó, rất mệt) để khẳng định kết quả vẫn KHÔNG đổi: 即使 + A，S + 也 + B, S + 即使 + A，也 + B. ≠ 尽管 (HSK4 Bài 9: việc đã CÓ THẬT, đi với 但是 / 可是). 即使 đi với 也 (✗ 即使下雨，但是……).", tip:"即 (tới sát) + 使 (giả sử): giả sử có tới mức đó đi nữa → DÙ CHO. Hán Việt TỨC SỬ.",
+      ph:[["即使下大雨", "jíshǐ xià dàyǔ", "dù trời mưa to"], ["即使很忙，也……", "jíshǐ hěn máng, yě……", "dù rất bận, cũng vẫn …"]],
+      se:[["即使很累，我也要去上课。", "Jíshǐ hěn lèi, wǒ yě yào qù shàngkè.", "Dù rất mệt, em vẫn muốn đi học.", "即使很累"], ["即使很忙，我每天也会给妈妈打个电话。", "Jíshǐ hěn máng, wǒ měi tiān yě huì gěi māma dǎ gè diànhuà.", "Dù bận đến mấy, ngày nào tôi cũng gọi điện cho mẹ.", "即使很忙"]]},
+
+    {hz:"丰富", py:"fēngfù", pos:"tính từ · adj.", vn:"phong phú, dồi dào", hv:"PHONG PHÚ", use:"Dùng khi khen một thứ NHIỀU MẶT, NHIỀU LOẠI (đời sống, kinh nghiệm, kiến thức, bữa ăn, hoạt động), không chỉ nhiều về số lượng: 生活 / 经验 / 知识 / 活动 + 很丰富, 丰富的 + N, 经验丰富. Chỉ nói số lượng nhiều → 很多 (✗ 他的钱很丰富 → 他的钱很多).", tip:"丰 (bông lúa trĩu hạt) + 富 (mái nhà 宀, miệng ăn 口, ruộng 田): nhà nhiều lúa, nhiều ruộng → dồi dào. Hán Việt PHONG PHÚ.",
+      ph:[["生活丰富", "shēnghuó fēngfù", "cuộc sống phong phú"], ["丰富的经验", "fēngfù de jīngyàn", "kinh nghiệm phong phú"]],
+      se:[["她当了十年老师，经验很丰富。", "Tā dāng le shí nián lǎoshī, jīngyàn hěn fēngfù.", "Cô ấy dạy học mười năm rồi, kinh nghiệm rất phong phú.", "经验很丰富"], ["很丰富，我有时候去爬山，有时候跟朋友看电影。", "Hěn fēngfù, wǒ yǒushíhou qù páshān, yǒushíhou gēn péngyou kàn diànyǐng.", "Rất phong phú, tôi lúc thì đi leo núi, lúc thì xem phim với bạn bè.", "很丰富"]]},
+
+    {hz:"羡慕", py:"xiànmù", pos:"động từ · v.", vn:"ao ước, thích (được như người khác)", hv:"TIỆN MỘ", use:"Dùng khi thấy người khác CÓ điều mình cũng muốn có (công việc, cuộc sống, tài năng) và mong được như thế: 羡慕 + người, 羡慕 + người + V / có gì, 让人羡慕. Sắc thái tốt, khác ghen ghét (嫉妒 ◇). Tân ngữ đi thẳng sau động từ (✗ 我跟你羡慕 → 我羡慕你). Khâm phục tài đức → 佩服 (◇).", tip:"羡 (羊 dê + 次: thấy thịt dê mà thèm) + 慕 (莫 + chữ tâm nằm dưới đáy): lòng thèm được như thế. Hán Việt TIỆN MỘ.",
+      ph:[["羡慕你", "xiànmù nǐ", "ao ước được như bạn"], ["让人羡慕", "ràng rén xiànmù", "khiến người ta ao ước"]],
+      se:[["你在家就能上班，我真羡慕你！", "Nǐ zài jiā jiù néng shàngbān, wǒ zhēn xiànmù nǐ!", "Cậu ở nhà cũng làm việc được, mình ao ước ghê!", "羡慕你"], ["我最羡慕我姐姐，因为她会说三种外语。", "Wǒ zuì xiànmù wǒ jiějie, yīnwèi tā huì shuō sān zhǒng wàiyǔ.", "Tôi ao ước được như chị gái tôi nhất, vì chị ấy nói được ba ngoại ngữ.", "羡慕"]]},
+
+    {hz:"无聊", py:"wúliáo", pos:"tính từ · adj.", vn:"chán, buồn tẻ; vô vị", hv:"VÔ LIÊU", use:"Dùng khi KHÔNG có gì làm nên thấy chán; hoặc khi một bộ phim, buổi họp, câu chuyện TẺ NHẠT: 觉得 + 很无聊, 有点儿无聊, 无聊的 + N, 一点儿都不无聊. “Buồn” vì chuyện đau lòng → 难过 (HSK3); “buồn” vì không có gì làm → 无聊. Âm “vô liêu” không dùng trong tiếng Việt.", tip:"无 (không) + 聊 (trò chuyện): không có ai để trò chuyện → CHÁN. Hán Việt VÔ LIÊU.",
+      ph:[["觉得无聊", "juéde wúliáo", "thấy chán"], ["无聊的电影", "wúliáo de diànyǐng", "bộ phim nhạt nhẽo"]],
+      se:[["那个电影很无聊，我看了半个小时就睡着了。", "Nàge diànyǐng hěn wúliáo, wǒ kàn le bàn gè xiǎoshí jiù shuìzháo le.", "Phim đó chán lắm, mình xem nửa tiếng là ngủ mất.", "很无聊"], ["无聊的时候，我一般会听听歌，或者跟朋友聊聊天儿。", "Wúliáo de shíhou, wǒ yìbān huì tīngting gē, huòzhě gēn péngyou liáoliao tiānr.", "Lúc chán, tôi thường nghe nhạc hoặc trò chuyện với bạn bè.", "无聊的时候"]]},
+
+    {hz:"老年", py:"lǎonián", pos:"danh từ · n.", vn:"tuổi già, (người) cao tuổi", hv:"LÃO NIÊN", use:"Dùng khi nói về GIAI ĐOẠN tuổi già một cách trung tính, lịch sự, thường ghép thành 老年人 · 老年班 · 老年大学: 老年 + 人 / 班 / 大学 / 生活. Gọi trực tiếp người lớn tuổi → 爷爷 / 奶奶 / 您, không gọi 老年人. Cùng dãy: 青年 thanh niên · 中年 trung niên (HSK4).", tip:"老 (già) + 年 (năm, tuổi): những năm tuổi già. Hán Việt LÃO NIÊN.",
+      ph:[["老年人", "lǎoniánrén", "người cao tuổi"], ["老年大学", "lǎonián dàxué", "trường đại học dành cho người cao tuổi"]],
+      se:[["这里的老年人真不少。", "Zhèlǐ de lǎoniánrén zhēn bù shǎo.", "Ở đây đông người cao tuổi thật đấy.", "老年人"], ["我奶奶每周都去老年大学学唱歌。", "Wǒ nǎinai měi zhōu dōu qù lǎonián dàxué xué chànggē.", "Bà mình tuần nào cũng đến đại học cho người cao tuổi học hát.", "老年大学"]]},
+
+    {hz:"散步", py:"sànbù", pos:"động từ · v.", vn:"đi dạo, tản bộ", hv:"TẢN BỘ", use:"Dùng khi ĐI BỘ thong thả cho thư giãn, không nhằm đi tới đâu: 去 / 在 + nơi chốn + 散步, 散散步, 散一会儿步. Không mang tân ngữ: ✗ 散步公园 → 在公园散步. Đi bộ để TỚI nơi → 走路.", tip:"散 (tản ra) + 步 (bước): rải từng bước thong thả. Hán–Việt “tản bộ” giống tiếng Việt. Hán Việt TẢN BỘ.",
+      ph:[["去公园散步", "qù gōngyuán sànbù", "đi dạo công viên"], ["饭后散步", "fànhòu sànbù", "đi dạo sau bữa ăn"]],
+      se:[["李文和白家月在公园里散步聊天儿。", "Lǐ Wén hé Bái Jiāyuè zài gōngyuán lǐ sànbù liáotiānr.", "Lý Văn và Gia Nguyệt đi dạo, trò chuyện trong công viên.", "散步"], ["吃完晚饭，我们去河边散步吧。", "Chī wán wǎnfàn, wǒmen qù hébiān sànbù ba.", "Ăn tối xong mình ra bờ sông đi dạo nhé.", "散步"]]},
+
+    {hz:"活", py:"huó", pos:"động từ / tính từ / danh từ", vn:"sống; sống động, linh hoạt; việc (phải làm)", hv:"HOẠT", use:"Dùng khi nói người, con vật CÒN SỐNG hoặc sống tới lúc nào; (danh từ, thường nói 活儿) việc tay chân, việc nhà: 活着, 活到 + lúc nào, 活 + con vật, 干活儿. Sống (ở đâu) → 住 / 生活 (✗ 我活在河内 → 我住在河内). 活 ↔ 话 (讠 lời nói).", tip:"氵 nước + 舌 lưỡi: lưỡi còn ướt là còn SỐNG. Hán Việt HOẠT.",
+      ph:[["活到老", "huódào lǎo", "sống đến già"], ["活鱼", "huóyú", "cá sống"]],
+      se:[["真是活到老学到老啊。", "Zhēn shì huódào lǎo xuédào lǎo a.", "Đúng là sống đến già, học đến già nhỉ.", "活到老"], ["这条鱼还活着，很新鲜。", "Zhè tiáo yú hái huózhe, hěn xīnxiān.", "Con cá này còn sống, tươi lắm.", "活"]]},
+
+    {hz:"继续", py:"jìxù", pos:"động từ · v.", vn:"tiếp tục", hv:"KẾ TỤC", use:"Dùng khi một việc đang làm hoặc vừa dừng được LÀM TIẾP: 继续 + V, 请继续. Từ đã gặp ở HSK3 Bài 17. ≠ 坚持 (cố giữ dù khó): 继续 chỉ là làm tiếp. Không mang tân ngữ chỉ vật: ✗ 继续这本书 → 继续看这本书.", tip:"继 và 续 đều có 纟 (sợi chỉ): nối chỉ cho dài thêm → TIẾP TỤC. Hán Việt KẾ TỤC.",
+      ph:[["继续学习", "jìxù xuéxí", "tiếp tục học"], ["继续工作", "jìxù gōngzuò", "tiếp tục làm việc"]],
+      se:[["他总说，老年人也要继续学习。", "Tā zǒng shuō, lǎoniánrén yě yào jìxù xuéxí.", "Ông hay bảo người già cũng phải học tiếp.", "继续学习"], ["休息十分钟，然后我们继续上课。", "Xiūxi shí fēn zhōng, ránhòu wǒmen jìxù shàngkè.", "Nghỉ mười phút rồi mình học tiếp.", "继续"]]},
+
+    {hz:"网友", py:"wǎngyǒu", pos:"danh từ · n.", vn:"bạn trên mạng; cư dân mạng", hv:"VÕNG HỮU", use:"Dùng khi nói NGƯỜI quen qua mạng, hoặc người dùng mạng nói chung: 和网友 + 聊天儿, 一位网友, 网友们. Bạn ngoài đời → 朋友. Thấy 友 là nghĩ “hữu”: 朋友 bằng hữu · 友谊 hữu nghị.", tip:"网 (mạng) + 友 (bạn): bạn quen trên mạng. Hán Việt VÕNG HỮU.",
+      ph:[["网友们", "wǎngyǒumen", "các bạn trên mạng"], ["一位网友", "yí wèi wǎngyǒu", "một bạn trên mạng"]],
+      se:[["我都七八十岁了，还上网和网友们聊天儿呢。", "Wǒ dōu qī-bāshí suì le, hái shàngwǎng hé wǎngyǒumen liáotiānr ne.", "Ông bảy tám chục tuổi rồi mà vẫn lên mạng tán gẫu với bạn mạng đây này.", "网友们"], ["一位网友告诉了我这个好办法。", "Yí wèi wǎngyǒu gàosu le wǒ zhège hǎo bànfǎ.", "Một bạn trên mạng mách mình cách hay này.", "一位网友"]]},
+
+    {hz:"线上", py:"xiànshàng", pos:"danh từ · n.", vn:"trực tuyến, online", hv:"TUYẾN THƯỢNG", use:"Dùng khi nói HÌNH THỨC học, họp, gặp, mua bán diễn ra qua mạng — đối lập với gặp trực tiếp (线下): 线上 + N (线上课 / 线上会议), 在线上 + V, 线上 ↔ 线下. Nói thứ gì CÓ trên mạng (tin, tài liệu) → 网上: 网上有很多资料. “Lên mạng” (động từ) → 上网 (✗ 我线上了).", tip:"线 (sợi dây — 纟 tơ) + 上 (trên): làm việc “trên đường dây” mạng. Hán Việt TUYẾN THƯỢNG.",
+      ph:[["线上课", "xiànshàng kè", "lớp học trực tuyến"], ["线上会议", "xiànshàng huìyì", "cuộc họp trực tuyến"]],
+      se:[["今天雨太大了，晚上我们在线上上课。", "Jīntiān yǔ tài dà le, wǎnshang wǒmen zài xiànshàng shàngkè.", "Hôm nay mưa to quá, tối nay chúng mình học trực tuyến.", "线上"], ["我更喜欢线上课，因为不用出门，很节约时间。", "Wǒ gèng xǐhuan xiànshàng kè, yīnwèi búyòng chūmén, hěn jiéyuē shíjiān.", "Tôi thích lớp trực tuyến hơn, vì không phải ra khỏi nhà, rất tiết kiệm thời gian.", "线上课"]]},
+
+    {hz:"资料", py:"zīliào", pos:"danh từ · n.", vn:"tài liệu, tư liệu", hv:"TƯ LIỆU", use:"Dùng khi nói sách báo, tệp, số liệu dùng để ĐỌC, TRA CỨU, THAM KHẢO khi học hoặc làm việc: 学习 / 工作 + 资料, 查 / 找 / 看 + 资料, 一份资料. ≠ 材料 (HSK4 Bài 1): nguyên liệu, vật liệu, hồ sơ phải nộp (申请材料). Nói NGUYÊN LIỆU chỉ dùng 材料 (✗ 做菜的资料).", tip:"资 (có 贝: tiền vốn) + 料 (米 gạo + 斗 cái đấu đong): “vốn liếng” để học và làm việc. Hán Việt TƯ LIỆU.",
+      ph:[["学习资料", "xuéxí zīliào", "tài liệu học tập"], ["查资料", "chá zīliào", "tra tài liệu"]],
+      se:[["我一会儿就把资料发给您。", "Wǒ yíhuìr jiù bǎ zīliào fā gěi nín.", "Lát nữa em gửi tài liệu cho anh/chị ngay ạ.", "资料"], ["我一般在网上找资料，有时候也去图书馆借书。", "Wǒ yìbān zài wǎngshàng zhǎo zīliào, yǒushíhou yě qù túshūguǎn jiè shū.", "Tôi thường tìm tài liệu trên mạng, có khi cũng đến thư viện mượn sách.", "资料"]]},
+
+    {hz:"自学", py:"zìxué", pos:"động từ · v.", vn:"tự học (không có thầy)", hv:"TỰ HỌC", use:"Dùng khi tự mình học một thứ KHÔNG CÓ THẦY dạy (qua sách, video, mạng): 自学 + N (自学中文), 自学了 + thời lượng, 在家自学, 是……自学的. “Tự học bài ở nhà” (làm bài, ôn bài) → 在家学习 / 复习. 自学 đã là động từ, không thêm 习 (✗ 我自学习中文).", tip:"自 (cái mũi — chỉ vào mũi mình: “mình”) + 学 (học): mình tự học lấy. Hán Việt TỰ HỌC.",
+      ph:[["自学中文", "zìxué Zhōngwén", "tự học tiếng Trung"], ["在家自学", "zài jiā zìxué", "tự học ở nhà"]],
+      se:[["我没上过课，是看网上的视频自学的。", "Wǒ méi shàngguo kè, shì kàn wǎngshàng de shìpín zìxué de.", "Mình chưa học lớp nào, mình tự học qua video trên mạng đấy.", "自学"], ["我自学过做蛋糕，一开始很难，后来就好了。", "Wǒ zìxuéguo zuò dàngāo, yì kāishǐ hěn nán, hòulái jiù hǎo le.", "Mình từng tự học làm bánh, lúc đầu rất khó, về sau thì ổn.", "自学"]]},
+
+    {hz:"获取", py:"huòqǔ", pos:"động từ · v.", vn:"thu nhận, lấy được (thông tin, kiến thức)", hv:"HOẠCH THỦ", use:"Dùng khi CHỦ ĐỘNG lấy về thông tin, kiến thức, tư liệu qua một con đường nào đó (mạng, sách) — thiên về văn viết: 获取 + 知识 / 信息 / 资料, 通过 / 从 + …… + 获取. ≈ 获得 nhưng 获得 nhấn KẾT QUẢ có được (giải thưởng, cơ hội). Nhận quà, nhận thư → 收到.", tip:"获 (艹 bụi cỏ + 犭犬 chó săn: thả chó vào bụi săn được mồi) + 取 (耳 tai + 又 tay: đưa tay lấy) → lấy về. Hán Việt HOẠCH THỦ.",
+      ph:[["获取知识", "huòqǔ zhīshi", "thu nhận kiến thức"], ["获取信息", "huòqǔ xìnxī", "thu nhận thông tin"]],
+      se:[["有了网络，人人都能很方便地获取新知识。", "Yǒu le wǎngluò, rénrén dōu néng hěn fāngbiàn de huòqǔ xīn zhīshi.", "Có mạng internet rồi, ai cũng có thể thu nhận kiến thức mới rất dễ dàng.", "获取新知识"], ["我一般通过手机和电视获取信息。", "Wǒ yìbān tōngguò shǒujī hé diànshì huòqǔ xìnxī.", "Tôi thường nắm bắt thông tin qua điện thoại và tivi.", "获取信息"]]},
+
+    {hz:"数字", py:"shùzì", pos:"tính từ / danh từ", vn:"kỹ thuật số; con số, chữ số", hv:"SỐ TỰ", use:"Dùng khi nói thứ vận hành bằng CÔNG NGHỆ SỐ (lớp học, xã hội); hoặc khi nói CON SỐ viết ra, đọc lên: 数字 + 教室 / 社会, 这个数字. Số điện thoại, số phòng → 号 / 号码. Số lượng → 数量 (HSK4).", tip:"数 (đếm) + 字 (chữ): chữ dùng để đếm → chữ số; máy tính chạy bằng số → “kỹ thuật SỐ”. Hán Việt SỐ TỰ.",
+      ph:[["数字教室", "shùzì jiàoshì", "lớp học số"], ["这个数字", "zhège shùzì", "con số này"]],
+      se:[["我们今天的课是在数字教室上的。", "Wǒmen jīntiān de kè shì zài shùzì jiàoshì shàng de.", "Tiết hôm nay bọn mình học ở phòng học số.", "数字教室"], ["这个数字写错了，请你再看一下。", "Zhège shùzì xiěcuò le, qǐng nǐ zài kàn yíxià.", "Con số này viết sai rồi, cậu xem lại nhé.", "这个数字"]]},
+
+    {hz:"点名", py:"diǎnmíng", pos:"động từ · v.", vn:"điểm danh", hv:"ĐIỂM DANH", use:"Dùng khi GỌI TÊN hoặc kiểm tra xem ai có mặt, ai vắng: 老师 + 点名, 点完名, 在线上点名. Đã có tân ngữ 名 bên trong: ✗ 点名学生们的名字 → 点名 / 点学生的名.", tip:"点 (chấm) + 名 (tên): chấm từng cái tên. Hán–Việt giống tiếng Việt. Hán Việt ĐIỂM DANH.",
+      ph:[["上课点名", "shàngkè diǎnmíng", "điểm danh khi vào học"], ["点完名", "diǎn wán míng", "điểm danh xong"]],
+      se:[["教授在线上点名，特别节约时间。", "Jiàoshòu zài xiànshàng diǎnmíng, tèbié jiéyuē shíjiān.", "Giáo sư điểm danh online, tiết kiệm thời gian cực.", "线上点名"], ["老师每次上课前都先点名。", "Lǎoshī měi cì shàngkè qián dōu xiān diǎnmíng.", "Lần nào trước giờ học cô cũng điểm danh.", "点名"]]},
+
+    {hz:"教授", py:"jiàoshòu", pos:"danh từ · n.", vn:"giáo sư", hv:"GIÁO THỤ", use:"Dùng khi nói hoặc gọi người có học hàm GIÁO SƯ ở đại học: họ + 教授 (李教授), 大学教授, 一位教授. Bẫy Hán–Việt: 教师 (HSK4 Bài 1, đọc “giáo sư”) chỉ là GIÁO VIÊN; “giáo sư” tiếng Việt = 教授. 教 ở đây đọc jiào.", tip:"教 (dạy) + 授 (扌 tay + 受 nhận: trao tận tay cho người nhận): người trao kiến thức. Hán Việt GIÁO THỤ.",
+      ph:[["李教授", "lǐ jiàoshòu", "giáo sư Lý"], ["大学教授", "dàxué jiàoshòu", "giáo sư đại học"]],
+      se:[["李教授不在北京，这个问题咱们怎么解决呢？", "Lǐ jiàoshòu bú zài Běijīng, zhège wèntí zánmen zěnme jiějué ne?", "Giáo sư Lý không ở Bắc Kinh, vấn đề này mình giải quyết sao đây?", "李教授"], ["他爸爸是大学教授，教经济。", "Tā bàba shì dàxué jiàoshòu, jiào jīngjì.", "Bố cậu ấy là giáo sư đại học, dạy kinh tế.", "大学教授"]]},
+
+    {hz:"线下", py:"xiànxià", pos:"danh từ · n.", vn:"trực tiếp, offline", hv:"TUYẾN HẠ", use:"Dùng khi nói việc diễn ra GẶP MẶT ngoài đời, đối lập với online (线上): 线下 + N (线下课 / 线下活动), 在线下 + V. Luôn học theo cặp 线上 ↔ 线下.", tip:"线 (đường dây) + 下 (rời xuống): rời khỏi đường dây mạng → ngoài đời. Hán Việt TUYẾN HẠ.",
+      ph:[["线下课", "xiànxià kè", "lớp học trực tiếp"], ["线下见面", "xiànxià jiànmiàn", "gặp mặt trực tiếp"]],
+      se:[["不用像线下那样一个个叫名字，特别节约时间。", "Búyòng xiàng xiànxià nàyàng yí gègè jiào míngzi, tèbié jiéyuē shíjiān.", "Không phải gọi tên từng người như lớp trực tiếp, tiết kiệm thời gian cực.", "线下"], ["我更喜欢线下课，可以跟同学们见面。", "Wǒ gèng xǐhuan xiànxià kè, kěyǐ gēn tóngxuémen jiànmiàn.", "Mình thích học trực tiếp hơn, được gặp các bạn.", "线下课"]]},
+
+    {hz:"视频", py:"shìpín", pos:"danh từ · n.", vn:"video", hv:"THỊ TẦN", use:"Dùng khi nói một đoạn VIDEO để xem trên mạng, điện thoại: 看 / 拍 / 放 + 视频, 一个视频. Phim → 电影; gọi video → 打视频电话.", tip:"视 (nhìn) + 频 (nhiều lần liên tiếp): hình hiện liên tiếp → video. Hán Việt THỊ TẦN.",
+      ph:[["看视频", "kàn shìpín", "xem video"], ["拍视频", "pāi shìpín", "quay video"]],
+      se:[["课后还能在学校网站上找到视频记录看。", "Kèhòu hái néng zài xuéxiào wǎngzhàn shàng zhǎodào shìpín jìlù kàn.", "Sau giờ vẫn vào trang web của trường tìm video ghi lại để xem được.", "视频记录"], ["我每天看一个学做菜的视频。", "Wǒ měi tiān kàn yí gè xué zuòcài de shìpín.", "Ngày nào mình cũng xem một video dạy nấu ăn.", "视频"]]},
+
+    {hz:"记录", py:"jìlù", pos:"danh từ · n.", vn:"bản ghi, ghi chép", hv:"KÝ LỤC", use:"Dùng khi nói BẢN GHI LẠI một sự việc (buổi học, cuộc họp) để về sau xem lại: 视频 / 会议 + 记录, 做记录. ◇ Đề cương xếp cấp 5 (sách không đánh dấu). “Kỷ lục” thi đấu → 纪录 (◇ HSK5, chữ 纪 khác). Ghi chép bài học → 笔记.", tip:"记 (讠 lời + 己: ghi lời lại) + 录 (ghi chép): ghi lại. Hán Việt KÝ LỤC.",
+      ph:[["视频记录", "shìpín jìlù", "video ghi lại (buổi học)"], ["会议记录", "huìyì jìlù", "biên bản cuộc họp"]],
+      se:[["课后还能在学校网站上找到视频记录看。", "Kèhòu hái néng zài xuéxiào wǎngzhàn shàng zhǎodào shìpín jìlù kàn.", "Sau giờ vẫn vào trang web của trường tìm video ghi lại để xem được.", "视频记录"], ["今天的会议记录我已经发给大家了。", "Jīntiān de huìyì jìlù wǒ yǐjīng fā gěi dàjiā le.", "Biên bản cuộc họp hôm nay mình gửi mọi người rồi.", "会议记录"]]},
+
+    {hz:"口语", py:"kǒuyǔ", pos:"danh từ · n.", vn:"khẩu ngữ, kỹ năng nói", hv:"KHẨU NGỮ", use:"Dùng khi nói về KỸ NĂNG NÓI khi học ngoại ngữ, hoặc lối nói hằng ngày: 练口语, 口语 + 很好 / 不好, 口语课. ✗ 练说话 (nghe như trẻ tập nói) → 练口语. Nghe → 听力 (HSK4).", tip:"口 (miệng) + 语 (lời, tiếng): tiếng nói bằng miệng. Hán Việt KHẨU NGỮ.",
+      ph:[["练口语", "liàn kǒuyǔ", "luyện nói"], ["口语课", "kǒuyǔ kè", "giờ học khẩu ngữ"]],
+      se:[["我就是不在教室，也可以学习中文，和同学一起练口语。", "Wǒ jiùshì bú zài jiàoshì, yě kěyǐ xuéxí Zhōngwén, hé tóngxué yìqǐ liàn kǒuyǔ.", "Dù không ở lớp, tớ vẫn học được tiếng Trung, cùng các bạn luyện nói.", "练口语"], ["我想找一个中国朋友练口语。", "Wǒ xiǎng zhǎo yí gè Zhōngguó péngyou liàn kǒuyǔ.", "Mình muốn tìm một bạn Trung Quốc để luyện nói.", "练口语"]]},
+
+    {hz:"科技", py:"kējì", pos:"danh từ · n.", vn:"khoa học công nghệ", hv:"KHOA KỸ", use:"Dùng khi nói KHOA HỌC CÔNG NGHỆ nói chung và tác động của nó tới đời sống: 科技 + 发展 / 公司 / 产品, 科技让……. Một kỹ thuật, tay nghề cụ thể → 技术 (HSK4 Bài 3).", tip:"Viết gọn của 科学 (khoa học) + 技术 (kỹ thuật). Hán Việt KHOA KỸ.",
+      ph:[["科技发展", "kējì fāzhǎn", "khoa học công nghệ phát triển"], ["科技公司", "kējì gōngsī", "công ty công nghệ"]],
+      se:[["科技真是让获取知识变得简单多了。", "Kējì zhēn shì ràng huòqǔ zhīshi biàndé jiǎndān duō le.", "Công nghệ đúng là khiến việc tiếp nhận kiến thức đơn giản hơn nhiều.", "科技"], ["我姐姐在一家科技公司工作。", "Wǒ jiějie zài yì jiā kējì gōngsī gōngzuò.", "Chị mình làm ở một công ty công nghệ.", "科技公司"]]},
+
+    {hz:"打招呼", py:"dǎ zhāohu", pos:"cụm cố định", vn:"chào hỏi", hv:"ĐẢ CHIÊU HÔ", use:"Dùng khi GẶP MẶT và chào một câu, gật đầu hoặc vẫy tay (chưa phải ngồi nói chuyện): 跟 / 和 + người + 打招呼, 打个招呼, 打了招呼. Người được chào đứng TRƯỚC, sau 跟 / 和 (✗ 打招呼老师 → 跟老师打招呼). Nói chuyện lâu → 聊天儿.", tip:"招 (扌 tay vẫy + 召 gọi) + 呼 (口 miệng gọi): tay vẫy, miệng gọi → CHÀO. Hán Việt ĐẢ CHIÊU HÔ.",
+      ph:[["跟老师打招呼", "gēn lǎoshī dǎ zhāohu", "chào thầy cô"], ["互相打招呼", "hùxiāng dǎ zhāohu", "chào hỏi nhau"]],
+      se:[["我的新邻居很热情，每天早上都跟我打招呼。", "Wǒ de xīn línjū hěn rèqíng, měi tiān zǎoshang dōu gēn wǒ dǎ zhāohu.", "Hàng xóm mới của tôi rất nhiệt tình, sáng nào cũng chào tôi.", "打招呼"], ["我一进办公室，就跟同事们打招呼。", "Wǒ yí jìn bàngōngshì, jiù gēn tóngshìmen dǎ zhāohu.", "Mình vừa vào văn phòng là chào các đồng nghiệp.", "打招呼"]]},
+
+    {hz:"成功", py:"chénggōng", pos:"tính từ / động từ", vn:"thành công", hv:"THÀNH CÔNG", use:"Dùng khi một việc ĐẠT kết quả mong muốn, hoặc khi đánh giá một người, một cuộc đời gặt hái được thành tựu: S + 成功了 (động từ), 很成功, 成功的 + N, 成功地 + V (tính từ). Không mang tân ngữ chỉ sự việc: ✗ 我成功了这个计划 → 这个计划成功了.", tip:"成 (làm xong) + 功 (工 công việc + 力 sức): bỏ sức làm xong việc. Hán–Việt giống hệt tiếng Việt. Hán Việt THÀNH CÔNG.",
+      ph:[["很成功", "hěn chénggōng", "rất thành công"], ["终于成功了", "zhōngyú chénggōng le", "cuối cùng đã thành công"]],
+      se:[["祝贺你，你的咖啡馆开得真成功！", "Zhùhè nǐ, nǐ de kāfēiguǎn kāi de zhēn chénggōng!", "Chúc mừng bạn, quán cà phê của bạn mở thành công thật!", "成功"], ["我觉得做自己喜欢的事，人生就是成功的。", "Wǒ juéde zuò zìjǐ xǐhuan de shì, rénshēng jiù shì chénggōng de.", "Tôi thấy được làm việc mình thích thì cuộc đời là thành công rồi.", "成功"]]},
+
+    {hz:"目的", py:"mùdì", pos:"danh từ · n.", vn:"mục đích", hv:"MỤC ĐÍCH", use:"Dùng khi hỏi hoặc nói một việc được làm ĐỂ LÀM GÌ — ý định đằng sau hành động: ……的目的是……, 达到目的, 有 / 没有目的. ≠ 目标 (HSK3 Bài 18: cái đích, mức muốn đạt tới) · ≠ 目的地 (HSK4 Bài 3: nơi đến). Chữ 的 ở đây đọc dì, không đọc de.", tip:"目 (con mắt) + 的 (hồng tâm): mắt nhắm thẳng hồng tâm → MỤC ĐÍCH. Hán Việt MỤC ĐÍCH.",
+      ph:[["教育的目的", "jiàoyù de mùdì", "mục đích của giáo dục"], ["达到目的", "dádào mùdì", "đạt được mục đích"]],
+      se:[["会议的目的是讨论下个月的计划。", "Huìyì de mùdì shì tǎolùn xià gè yuè de jìhuà.", "Mục đích cuộc họp là bàn kế hoạch tháng sau.", "目的"], ["我学中文的目的是找一份更好的工作。", "Wǒ xué Zhōngwén de mùdì shì zhǎo yí fèn gèng hǎo de gōngzuò.", "Mục đích tôi học tiếng Trung là tìm một công việc tốt hơn.", "目的"]]},
+
+    {hz:"养成", py:"yǎngchéng", pos:"động từ · v.", vn:"tạo thành, rèn được (thói quen)", hv:"DƯỠNG THÀNH", use:"Dùng khi một THÓI QUEN hình thành dần qua thời gian dài, dù tốt hay xấu: 养成 + (……的) + 习惯, 从小养成, 养成了. Hay đi với 习惯 nhất. Nuôi con → 养孩子 (✗ 养成孩子); đã có sẵn thói quen → 有……的习惯.", tip:"养 (nuôi) + 成 (thành): “nuôi” mãi thành nếp. Hán Việt DƯỠNG THÀNH.",
+      ph:[["养成好习惯", "yǎngchéng hǎo xíguàn", "tập thành thói quen tốt"], ["从小养成", "cóngxiǎo yǎngchéng", "hình thành từ nhỏ"]],
+      se:[["我上学的时候就养成了早起的习惯。", "Wǒ shàngxué de shíhou jiù yǎngchéng le zǎoqǐ de xíguàn.", "Hồi đi học mình đã rèn được thói quen dậy sớm.", "养成了早起的习惯"], ["我从小就养成了睡觉前看书的习惯。", "Wǒ cóng xiǎo jiù yǎngchéng le shuìjiào qián kàn shū de xíguàn.", "Từ nhỏ tôi đã tập được thói quen đọc sách trước khi ngủ.", "养成了睡觉前看书的习惯"]]},
+
+    {hz:"留", py:"liú", pos:"động từ · v.", vn:"để dành, chừa lại; ở lại", hv:"LƯU", use:"Dùng khi CỐ Ý chừa lại thời gian, chỗ, đồ ăn cho ai / việc gì; hoặc khi Ở LẠI một nơi không đi: 给 + người + 留 + N, 留出 + thời gian, 留在 + nơi chốn. ≠ 剩 (HSK4 Bài 4: dùng xong còn THỪA, không cố ý). Ở lại nơi nào → 留在 + nơi (✗ 留河内工作).", tip:"Phần trên như cánh cửa + 田 ruộng: đóng cửa, ở lại giữ ruộng → LƯU lại. Hán Việt LƯU.",
+      ph:[["留出时间", "liúchū shíjiān", "chừa ra thời gian"], ["留在北京", "liú zài Běijīng", "ở lại Bắc Kinh"]],
+      se:[["毕业以后，我留在河内工作。", "Bìyè yǐhòu, wǒ liú zài Hénèi gōngzuò.", "Tốt nghiệp xong mình ở lại Hà Nội làm việc.", "留在河内"], ["我每天给自己留出一个小时看书、听音乐。", "Wǒ měi tiān gěi zìjǐ liúchū yí gè xiǎoshí kàn shū, tīng yīnyuè.", "Mỗi ngày tôi chừa cho mình một tiếng để đọc sách, nghe nhạc.", "留出一个小时"]]},
+
+    {hz:"礼貌", py:"lǐmào", pos:"danh từ / tính từ", vn:"lễ phép, lịch sự", hv:"LỄ MẠO", use:"Dùng khi nhận xét cách cư xử, lời nói LỊCH SỰ hay không: 有 / 没有 + 礼貌, 很礼貌, 礼貌地 + V. Trái nghĩa: 没有礼貌 / 不礼貌. Tôn trọng (động từ) → 尊重 (HSK4 Bài 5).", tip:"礼 (nghi lễ) + 貌 (dáng vẻ): dáng vẻ theo lễ → LỄ PHÉP. Hán Việt LỄ MẠO.",
+      ph:[["有礼貌", "yǒu lǐmào", "lễ phép"], ["不礼貌", "bù lǐmào", "bất lịch sự"]],
+      se:[["姐姐家的两个孩子很有礼貌。", "Jiějie jiā de liǎng gè háizi hěn yǒu lǐmào.", "Hai đứa nhỏ nhà chị rất lễ phép.", "有礼貌"], ["在电影院里大声说话很不礼貌。", "Zài diànyǐngyuàn lǐ dàshēng shuōhuà hěn bù lǐmào.", "Nói to trong rạp chiếu phim thì rất bất lịch sự.", "不礼貌"]]},
+
+    {hz:"家长", py:"jiāzhǎng", pos:"danh từ · n.", vn:"phụ huynh", hv:"GIA TRƯỞNG", use:"Dùng khi nói bố mẹ (người giám hộ) của HỌC SINH trong quan hệ với nhà trường: 学生 / 孩子的家长, 家长会, 很多家长. Bẫy Hán–Việt: không phải “gia trưởng”. Bố mẹ mình nói thường ngày → 父母 / 爸爸妈妈. 长 đọc zhǎng, không đọc cháng.", tip:"家 (nhà) + 长 (zhǎng: người đứng đầu): người lớn trong nhà của học sinh. Hán Việt GIA TRƯỞNG.",
+      ph:[["很多家长", "hěn duō jiāzhǎng", "nhiều phụ huynh"], ["家长会", "jiāzhǎng huì", "buổi họp phụ huynh"]],
+      se:[["以前他们和很多家长一样，觉得孩子上个好大学，人生才是成功的。", "Yǐqián tāmen hé hěn duō jiāzhǎng yíyàng, juéde háizi shàng gè hǎo dàxué, rénshēng cái shì chénggōng de.", "Trước đây anh chị cũng như nhiều phụ huynh, nghĩ con vào được đại học tốt thì đời mới thành công.", "很多家长"], ["明天下午学校要开家长会。", "Míngtiān xiàwǔ xuéxiào yào kāi jiāzhǎng huì.", "Chiều mai trường họp phụ huynh.", "家长会"]]},
+
+    {hz:"分数", py:"fēnshù", pos:"danh từ · n.", vn:"điểm số", hv:"PHÂN SỐ", use:"Dùng khi nói ĐIỂM của bài thi, bài kiểm tra nói chung: 分数 + 高 / 低, 考试分数, 孩子的分数. Bẫy Hán–Việt: ở bài này là “điểm số”, không phải phân số trong toán. Nói số điểm cụ thể → 分: 我考了90分 (✗ 90分数).", tip:"分 (điểm) + 数 (số). Hán Việt PHÂN SỐ.",
+      ph:[["考试分数", "kǎoshì fēnshù", "điểm thi"], ["分数很高", "fēnshù hěn gāo", "điểm rất cao"]],
+      se:[["他们只关心孩子的分数，结果孩子压力特别大。", "Tāmen zhǐ guānxīn háizi de fēnshù, jiéguǒ háizi yālì tèbié dà.", "Họ chỉ quan tâm điểm số của con, kết quả là con rất áp lực.", "分数"], ["这次考试的分数明天就能看到。", "Zhè cì kǎoshì de fēnshù míngtiān jiù néng kàndào.", "Điểm thi lần này mai là xem được.", "分数"]]},
+
+    {hz:"做法", py:"zuòfǎ", pos:"danh từ · n.", vn:"cách làm", hv:"TỐ PHÁP", use:"Dùng khi nhận xét CÁCH một người xử lý việc, hoặc hỏi cách làm một món: ……的做法, 这种做法, 做法 + Adj. 方法 (HSK3) = phương pháp nói chung (学习方法); 做法 = cách làm cụ thể trong một việc.", tip:"做 (làm) + 法 (phép, cách): cách làm. Cùng khuôn: 想法 · 看法 (Bài 7). Hán Việt TỐ PHÁP.",
+      ph:[["这种做法", "zhè zhǒng zuòfǎ", "cách làm này"], ["菜的做法", "cài de zuòfǎ", "cách nấu món ăn"]],
+      se:[["我觉得他们的做法真棒。", "Wǒ juéde tāmen de zuòfǎ zhēn bàng.", "Mình thấy cách làm của anh chị thật tuyệt.", "他们的做法"], ["你能告诉我这道菜的做法吗？", "Nǐ néng gàosu wǒ zhè dào cài de zuòfǎ ma?", "Cậu chỉ mình cách nấu món này được không?", "菜的做法"]]},
+
+    {hz:"棒", py:"bàng", pos:"tính từ · adj.", vn:"giỏi, tuyệt", hv:"BỔNG", use:"Dùng khi KHEN ngay trong lúc nói chuyện: làm tốt, hay, tuyệt quá: 真棒, 太棒了, V + 得 + 很棒. Khẩu ngữ; viết hồ sơ, giới thiệu trang trọng → 优秀 (bài này).", tip:"Nghĩa gốc là cái GẬY (木 gỗ + 奉) — chắc như gậy → “cứng”, giỏi. Hán Việt BỔNG.",
+      ph:[["真棒", "zhēn bàng", "giỏi thật, tuyệt thật"], ["太棒了", "tài bàng le", "tuyệt quá"]],
+      se:[["我觉得他们的做法真棒。", "Wǒ juéde tāmen de zuòfǎ zhēn bàng.", "Mình thấy cách làm của anh chị thật tuyệt.", "真棒"], ["你的中文说得太棒了！", "Nǐ de Zhōngwén shuō de tài bàng le!", "Cậu nói tiếng Trung đỉnh quá!", "太棒了"]]},
+
+    {hz:"重新", py:"chóngxīn", pos:"phó từ · adv.", vn:"lại từ đầu", hv:"TRÙNG TÂN", use:"Dùng khi BỎ cái cũ (chưa đạt, đã dừng) để làm LẠI TỪ ĐẦU theo cách mới: 重新 + V (重新写 / 重新开始 / 重新打开). ≠ 再次 (HSK4 Bài 10: thêm một lần nữa, trang trọng) · ≠ 再 / 又 (lặp lại). 重 ở đây đọc chóng, khác zhòng trong 重要.", tip:"重 (chồng lên, lặp) + 新 (mới): lặp lại cho mới → làm lại từ đầu. Hán Việt TRÙNG TÂN.",
+      ph:[["重新开始", "chóngxīn kāishǐ", "bắt đầu lại từ đầu"], ["重新写", "chóngxīn xiě", "viết lại"]],
+      se:[["老师让我把作文重新写一遍。", "Lǎoshī ràng wǒ bǎ zuòwén chóngxīn xiě yí biàn.", "Thầy bảo mình viết lại bài văn từ đầu.", "重新写"], ["如果可以重新选，我想学法律。", "Rúguǒ kěyǐ chóngxīn xuǎn, wǒ xiǎng xué fǎlǜ.", "Nếu được chọn lại, tôi muốn học luật.", "重新"]]},
+
+    {hz:"仍", py:"réng", pos:"phó từ · adv.", vn:"vẫn, vẫn còn", hv:"NHƯNG", use:"Dùng khi nói tình hình vẫn GIỮ NGUYÊN, không đổi — dùng trong văn viết, báo cáo: S + 仍 + V / Adj, 虽然 / 即使……，(S) + 仍……. Bẫy Hán–Việt: âm NHƯNG nhưng nghĩa là “vẫn”, không phải “nhưng mà” (→ 但是). Đứng SAU chủ ngữ (✗ 仍他……). Khẩu ngữ → 还 / 还是.", tip:"亻 người + 乃 (nãi: “là”): người VẪN là người ấy. Hán Việt NHƯNG.",
+      ph:[["仍很重要", "réng hěn zhòngyào", "vẫn rất quan trọng"], ["仍在工作", "réng zài gōngzuò", "vẫn đang làm việc"]],
+      se:[["虽然试了很多办法，但问题仍没有解决。", "Suīrán shì le hěn duō bànfǎ, dàn wèntí réng méiyǒu jiějué.", "Tuy đã thử nhiều cách, vấn đề vẫn chưa được giải quyết.", "仍没有解决"], ["我学中文五年了，现在仍在学。", "Wǒ xué Zhōngwén wǔ nián le, xiànzài réng zài xué.", "Tôi học tiếng Trung năm năm rồi, bây giờ vẫn đang học.", "仍在学"]]},
+
+    {hz:"准时", py:"zhǔnshí", pos:"tính từ · adj.", vn:"đúng giờ", hv:"CHUẨN THỜI", use:"Dùng khi nói người, tàu xe, sự kiện ĐÚNG MỐC GIỜ đã định, không sớm không muộn: 准时 + V (到 / 出发 / 开始), 很准时, 不准时. ≈ 按时 (HSK4 Bài 6: theo đúng lịch, đúng hạn — 按时吃药, 按时交作业; không nói ✗ 很按时). 及时 (Bài 7) = kịp lúc, đúng lúc cần.", tip:"准 (chuẩn) + 时 (giờ): chuẩn giờ. Hán Việt CHUẨN THỜI.",
+      ph:[["准时到", "zhǔnshí dào", "đến đúng giờ"], ["准时上课", "zhǔnshí shàngkè", "vào học đúng giờ"]],
+      se:[["明天上午九点见客户，请你准时到。", "Míngtiān shàngwǔ jiǔ diǎn jiàn kèhù, qǐng nǐ zhǔnshí dào.", "Chín giờ sáng mai gặp khách hàng, cậu nhớ đến đúng giờ.", "准时到"], ["我一般很准时，有时候还会早到五分钟。", "Wǒ yìbān hěn zhǔnshí, yǒushíhou hái huì zǎo dào wǔ fēnzhōng.", "Tôi thường rất đúng giờ, có khi còn đến sớm năm phút.", "准时"]]},
+
+    {hz:"优秀", py:"yōuxiù", pos:"tính từ · adj.", vn:"xuất sắc, ưu tú", hv:"ƯU TÚ", use:"Dùng khi đánh giá NGƯỜI, thành tích, tác phẩm ở mức RẤT TỐT, vượt hẳn mức thường — giọng trang trọng: 优秀的 + người / tác phẩm, 很优秀, 成绩优秀. Không khen đồ ăn, thời tiết (✗ 这个菜很优秀 → 这个菜很好吃). Khen ngay khi nói chuyện → 真棒 (bài này) / 真厉害.", tip:"优 (亻 người + 尤 nổi trội) + 秀 (禾 cây lúa + 乃: lúa trổ bông): người nổi trội như bông lúa đẹp. Hán Việt ƯU TÚ.",
+      ph:[["优秀的律师", "yōuxiù de lǜshī", "luật sư xuất sắc"], ["成绩优秀", "chéngjì yōuxiù", "thành tích xuất sắc"]],
+      se:[["她成绩好，能力也强，是一个非常优秀的学生。", "Tā chéngjì hǎo, nénglì yě qiáng, shì yí gè fēicháng yōuxiù de xuésheng.", "Cô ấy học giỏi, năng lực cũng tốt, là một sinh viên rất xuất sắc.", "优秀"], ["我觉得最优秀的人是我哥哥，他又努力又有能力。", "Wǒ juéde zuì yōuxiù de rén shì wǒ gēge, tā yòu nǔlì yòu yǒu nénglì.", "Tôi thấy người xuất sắc nhất là anh trai tôi, anh ấy vừa chăm chỉ vừa có năng lực.", "优秀"]]},
+
+    {hz:"一生", py:"yìshēng", pos:"danh từ · n.", vn:"cả đời, suốt đời", hv:"NHẤT SINH", use:"Dùng khi nói về TOÀN BỘ cuộc đời một người: (人) 的一生, 一生 + 都 / 只 + V, 一生的 + N. 一 đọc yì vì 生 thanh 1. Khái niệm “đời người” → 人生 (HSK4 Bài 9); khẩu ngữ → 一辈子 (◇ HSK6).", tip:"一 (một, cả) + 生 (đời sống): trọn một đời. Hán Việt NHẤT SINH.",
+      ph:[["人的一生", "rén de yìshēng", "cả đời người"], ["一生的朋友", "yìshēng de péngyou", "người bạn cả đời"]],
+      se:[["学习是人一生的事情，要活到老学到老。", "Xuéxí shì rén yìshēng de shìqing, yào huódào lǎo xuédào lǎo.", "Học là việc của cả đời người, phải sống đến già, học đến già.", "一生的事情"], ["我奶奶一生都生活在这个小城市。", "Wǒ nǎinai yìshēng dōu shēnghuó zài zhège xiǎo chéngshì.", "Bà mình cả đời sống ở thành phố nhỏ này.", "一生"]]},
+
+    {hz:"快速", py:"kuàisù", pos:"tính từ · adj.", vn:"nhanh chóng", hv:"KHOÁI TỐC", use:"Dùng khi nói việc diễn ra với TỐC ĐỘ nhanh — văn viết, thường đứng trước động từ: 快速 + V (变化 / 发展 / 阅读). Khẩu ngữ chỉ cần 快: 他走得很快 (✗ 他走得很快速).", tip:"快 (nhanh) + 速 (tốc — 速度, Bài 4). Hán Việt KHOÁI TỐC.",
+      ph:[["快速变化", "kuàisù biànhuà", "thay đổi nhanh chóng"], ["快速阅读", "kuàisù yuèdú", "đọc nhanh"]],
+      se:[["在世界快速变化的今天，“学而不厌”变得更加重要。", "Zài shìjiè kuàisù biànhuà de jīntiān, “xué ér bú yàn” biàndé gèngjiā zhòngyào.", "Trong thế giới thay đổi nhanh chóng hôm nay, “học không biết chán” càng thêm quan trọng.", "快速变化"], ["请大家先快速读一遍短文。", "Qǐng dàjiā xiān kuàisù dú yí biàn duǎnwén.", "Mời cả lớp đọc lướt nhanh đoạn văn một lượt.", "快速"]]},
+
+    {hz:"律师", py:"lǜshī", pos:"danh từ · n.", vn:"luật sư", hv:"LUẬT SƯ", use:"Dùng khi nói người làm nghề LUẬT SƯ: 当律师, 一位 / 一名 + 律师, 问律师. lǜ có hai chấm trên u: lǜshī, không đọc lùshī.", tip:"律 (luật — 法律, Bài 3) + 师 (thầy). Hán–Việt giống hệt tiếng Việt. Hán Việt LUẬT SƯ.",
+      ph:[["一位律师", "yí wèi lǜshī", "một vị luật sư"], ["当律师", "dāng lǜshī", "làm luật sư"]],
+      se:[["我有一位很优秀的律师朋友。", "Wǒ yǒu yí wèi hěn yōuxiù de lǜshī péngyou.", "Mình có một người bạn luật sư rất xuất sắc.", "律师朋友"], ["这个问题你最好问问律师。", "Zhège wèntí nǐ zuìhǎo wènwen lǜshī.", "Vấn đề này tốt nhất cậu nên hỏi luật sư.", "律师"]]},
+
+    {hz:"网页", py:"wǎngyè", pos:"danh từ · n.", vn:"trang web", hv:"VÕNG HIỆT", use:"Dùng khi nói MỘT TRANG hiện ra khi mở trên mạng: 做 / 打开 / 看 + 网页, 这个网页. Cả website → 网站 (HSK3): 学校网站 gồm nhiều 网页.", tip:"网 (mạng) + 页 (trang giấy): một trang trên mạng. Hán Việt VÕNG HIỆT.",
+      ph:[["做网页", "zuò wǎngyè", "làm trang web"], ["打开网页", "dǎkāi wǎngyè", "mở trang web"]],
+      se:[["爷爷每天去老年大学上课，学习做网页、弹钢琴。", "Yéye měi tiān qù lǎonián dàxué shàngkè, xuéxí zuò wǎngyè, tán gāngqín.", "Ngày nào ông cũng đến đại học cho người cao tuổi, học làm trang web, đánh đàn piano.", "做网页"], ["这个网页打不开，你再试试。", "Zhège wǎngyè dǎ bu kāi, nǐ zài shìshi.", "Trang này không mở được, cậu thử lại xem.", "这个网页"]]},
+
+    {hz:"弹", py:"tán", pos:"động từ · v.", vn:"gảy, đánh (đàn)", hv:"ĐÀN", use:"Dùng khi chơi các loại đàn dùng NGÓN TAY bấm hoặc gảy (piano, ghi-ta): 弹 + 钢琴, 弹得 + Adj, 会弹. MỘT CHỮ HAI ÂM: tán (gảy đàn) · dàn (viên đạn ◇). Đàn kéo (vĩ cầm) → 拉. ✗ 玩钢琴 → 弹钢琴.", tip:"弓 cây cung + 单: ngón tay bật dây đàn như bật dây cung. Hán Việt ĐÀN.",
+      ph:[["弹钢琴", "tán gāngqín", "đánh đàn piano"], ["弹得很好", "tán de hěn hǎo", "đàn rất hay"]],
+      se:[["小雪很喜欢弹钢琴，每天都会练习至少两个小时。", "Xiǎoxuě hěn xǐhuan tán gāngqín, měi tiān dōu huì liànxí zhìshǎo liǎng gè xiǎoshí.", "Tiểu Tuyết rất thích đánh piano, ngày nào cũng tập ít nhất hai tiếng.", "弹钢琴"], ["她一边弹一边唱，真好听。", "Tā yìbiān tán yìbiān chàng, zhēn hǎotīng.", "Cô ấy vừa đàn vừa hát, hay thật.", "弹"]]},
+
+    {hz:"钢琴", py:"gāngqín", pos:"danh từ · n.", vn:"đàn piano", hv:"CƯƠNG CẦM", use:"Dùng khi nói về ĐÀN PIANO: 弹钢琴, 学钢琴, 一台钢琴. Âm Hán–Việt “cương cầm” ít dùng → nhớ là piano. Động từ đi kèm là 弹.", tip:"钢 (钅 kim loại: thép) + 琴 (đàn): đàn có dây thép. Hán Việt CƯƠNG CẦM.",
+      ph:[["学钢琴", "xué gāngqín", "học đàn piano"], ["钢琴课", "gāngqín kè", "giờ học piano"]],
+      se:[["小雪很喜欢弹钢琴，每天都会练习至少两个小时。", "Xiǎoxuě hěn xǐhuan tán gāngqín, měi tiān dōu huì liànxí zhìshǎo liǎng gè xiǎoshí.", "Tiểu Tuyết rất thích đánh piano, ngày nào cũng tập ít nhất hai tiếng.", "弹钢琴"], ["我女儿每个周末都去上钢琴课。", "Wǒ nǚ'ér měi gè zhōumò dōu qù shàng gāngqín kè.", "Con gái mình cuối tuần nào cũng đi học piano.", "钢琴课"]]}
+  ]
+};
+
+/* ====================== phát âm ====================== */
+let zhVoice = null;
+function pickVoice(){
+  const vs = window.speechSynthesis ? speechSynthesis.getVoices() : [];
+  const zh = vs.filter(v => /^zh/i.test(v.lang));
+  zhVoice = zh.find(v => /CN|Hans|Chinese \(China\)|普通话|Mandarin/i.test(v.lang + v.name)) || zh[0] || null;
+}
+if (window.speechSynthesis){
+  pickVoice();
+  speechSynthesis.onvoiceschanged = pickVoice;
+}
+function speak(text, btn){
+  if (btn){
+    document.querySelectorAll('.spk.playing').forEach(b => b.classList.remove('playing'));
+    btn.classList.add('playing');
+    setTimeout(() => btn.classList.remove('playing'), 1400);
+  }
+  if (window.speechSynthesis && zhVoice){
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.voice = zhVoice; u.lang = zhVoice.lang; u.rate = 0.8;
+    speechSynthesis.speak(u);
+    return;
+  }
+  try{
+    const a = new Audio('https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=zh-CN&q=' + encodeURIComponent(text));
+    a.play().catch(() => {});
+  }catch(e){}
+}
+
+/* ====================== dựng thẻ ====================== */
+function esc(s){ return s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+const MARK = ['①','②','③','④','⑤'];
+
+function rows(list, hl){
+  return list.map((r, i) => {
+    let zh = esc(r[0]);
+    if (hl && r[3]){
+      const k = esc(r[3]);
+      zh = zh.replace(k, '<span class="hl">' + k + '</span>');
+    }
+    return `
+    <div class="item">
+      <button class="spk sm" data-say="${esc(r[0].replace(/[…]/g,''))}">🔊</button>
+      <div class="body">
+        <div class="zh han"><span class="idx">${MARK[i] || ''}</span>${zh}</div>
+        <div class="pz py">${esc(r[1])}</div>
+        <div class="vn2">${esc(r[2])}</div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function cardHTML(w, idx){
+  // mặt trước đổi theo chiều học
+  const front = (dir === 'zh')
+    ? `<div class="hz han">${esc(w.hz)}</div>
+       <button class="spk" data-say="${esc(w.hz)}" aria-label="Nghe đọc">🔊</button>`
+    : `<div class="vnfront">${esc(w.vn)}</div>`;
+
+  const st = marks[idx] || '';
+  const stCls = st ? ' st-' + st : '';
+  const pill = st
+    ? `<div class="state ${st}">${st === 'known' ? '✓ Đã thuộc' : '↻ Cần ôn thêm'}</div>`
+    : '';
+
+  return `
+  <div class="flip" data-i="${idx}">
+    <div class="inner">
+
+      <div class="face front${stCls}">
+        <div class="tag">${idx + 1}</div>
+        ${pill}
+        <div class="inner-front">${front}</div>
+        <div class="flipnote">chạm để lật ↻</div>
+      </div>
+
+      <div class="face back${stCls}">
+        <div class="tag">${idx + 1}</div>
+        <div class="pos">${esc(w.pos)}</div>
+
+        <div class="bhead">
+          <button class="spk" data-say="${esc(w.hz)}" aria-label="Nghe đọc">🔊</button>
+          <div>
+            <div class="hz han">${esc(w.hz)}</div>
+            <div class="pin py">${esc(w.py)}</div>
+          </div>
+        </div>
+
+        <div class="mean">
+          <div class="vn">${esc(w.vn)}</div>
+          <div class="hv">Hán Việt: ${esc(w.hv)}</div>
+        </div>
+
+        <div class="use">
+          <div class="ulab">Dùng khi nào</div>
+          <div class="utxt">${esc(w.use)}</div>
+        </div>
+
+        <div class="tip">
+          <div class="ulab">💡 Mẹo nhớ</div>
+          <div class="utxt">${esc(w.tip)}</div>
+        </div>
+
+        <div class="sec">
+          <h3>Cụm từ thường dùng</h3>
+          ${rows(w.ph, false)}
+        </div>
+
+        <div class="sec">
+          <h3>Câu ví dụ — theo thứ tự cụm từ ở trên</h3>
+          ${rows(w.se, true)}
+        </div>
+
+        <div class="acts">
+          <button class="ok${st === 'known' ? ' on' : ''}" data-mark="known">✓ Đã thuộc</button>
+          <button class="re${st === 'review' ? ' on' : ''}" data-mark="review">↻ Cần ôn thêm</button>
+        </div>
+        <div class="flipnote">chạm vào thẻ để lật lại ↺</div>
+      </div>
+
+    </div>
+  </div>`;
+}
+
+/* ====================== chiều cao thẻ lật ====================== */
+function fit(flipEl){
+  const inner = flipEl.querySelector('.inner');
+  const face = flipEl.querySelector(inner.classList.contains('flipped') ? '.back' : '.front');
+  inner.style.height = face.offsetHeight + 'px';
+}
+function fitAll(){ document.querySelectorAll('.flip').forEach(fit); }
+
+/* ====================== trạng thái ====================== */
+const stage = document.getElementById('stage');
+const nav = document.getElementById('nav');
+const progwrap = document.getElementById('progwrap');
+const countEl = document.getElementById('count');
+const progEl = document.getElementById('prog');
+
+const KEY = 'flashcard-hsk4-bai11';
+let marks = {};
+try{
+  const raw = localStorage.getItem(KEY);
+  if (raw) marks = JSON.parse(raw) || {};
+}catch(e){ marks = {}; }
+function save(){
+  try{ localStorage.setItem(KEY, JSON.stringify(marks)); }catch(e){}
+}
+
+let base = DATA.words.map((_, i) => i);
+let order = base.slice();
+let pos = 0;
+let mode = 'deck';
+let dir = 'zh';
+let filter = 'all';
+
+function applyFilter(){
+  order = base.filter(i => {
+    const m = marks[i];
+    if (filter === 'known')  return m === 'known';
+    if (filter === 'review') return m === 'review';
+    if (filter === 'new')    return !m;
+    return true;
+  });
+  if (pos >= order.length) pos = Math.max(0, order.length - 1);
+}
+
+function updateCounts(){
+  const vals = Object.values(marks);
+  const k = vals.filter(v => v === 'known').length;
+  const r = vals.filter(v => v === 'review').length;
+  const n = DATA.words.length - k - r;
+  document.getElementById('counts').innerHTML =
+    `<span class="cK">✓ Đã thuộc ${k}</span> · <span class="cR">↻ Cần ôn thêm ${r}</span> · Chưa phân loại ${n}`;
+}
+
+function mark(i, val){
+  if (marks[i] === val) delete marks[i]; else marks[i] = val;
+  save();
+  updateCounts();
+
+  const cur = order[pos];
+  applyFilter();
+
+  if (mode === 'grid'){ render(); return; }
+  if (order.length === 0){ render(); return; }
+
+  const at = order.indexOf(cur);
+  if (at === -1){ render(); }        // thẻ vừa phân loại đã bị bộ lọc ẩn đi
+  else { pos = at; go(1); }          // còn trong danh sách thì sang thẻ kế tiếp
+}
+
+function render(){
+  updateCounts();
+
+  if (order.length === 0){
+    stage.className = '';
+    stage.innerHTML = '<div class="empty">Không có thẻ nào trong mục này.</div>';
+    nav.classList.add('hidden');
+    progwrap.classList.add('hidden');
+    return;
+  }
+
+  if (mode === 'deck'){
+    stage.className = '';
+    stage.innerHTML = cardHTML(DATA.words[order[pos]], order[pos]);
+    nav.classList.remove('hidden');
+    progwrap.classList.remove('hidden');
+    countEl.textContent = (pos + 1) + ' / ' + order.length;
+    progEl.style.width = ((pos + 1) / order.length * 100) + '%';
+  } else {
+    stage.className = 'grid';
+    stage.innerHTML = order.map(i => cardHTML(DATA.words[i], i)).join('');
+    nav.classList.add('hidden');
+    progwrap.classList.add('hidden');
+  }
+  fitAll();
+  requestAnimationFrame(fitAll);
+}
+
+function go(d){
+  pos = (pos + d + order.length) % order.length;
+  render();
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+function flip(flipEl){
+  const inner = flipEl.querySelector('.inner');
+  inner.classList.toggle('flipped');
+  fit(flipEl);
+}
+
+/* ====================== sự kiện ====================== */
+stage.addEventListener('click', e => {
+  const sp = e.target.closest('.spk');
+  if (sp){ e.stopPropagation(); speak(sp.dataset.say, sp); return; }
+  const mk = e.target.closest('[data-mark]');
+  if (mk){
+    e.stopPropagation();
+    mark(parseInt(mk.closest('.flip').dataset.i, 10), mk.dataset.mark);
+    return;
+  }
+  const fl = e.target.closest('.flip');
+  if (fl) flip(fl);
+});
+
+document.getElementById('prev').onclick = () => go(-1);
+document.getElementById('next').onclick = () => go(1);
+
+document.getElementById('mode-deck').onclick = function(){
+  mode = 'deck'; this.classList.add('on');
+  document.getElementById('mode-grid').classList.remove('on');
+  render();
+};
+document.getElementById('mode-grid').onclick = function(){
+  mode = 'grid'; this.classList.add('on');
+  document.getElementById('mode-deck').classList.remove('on');
+  render();
+};
+document.getElementById('dir-zh').onclick = function(){
+  dir = 'zh'; this.classList.add('on');
+  document.getElementById('dir-vi').classList.remove('on');
+  render();
+};
+document.getElementById('dir-vi').onclick = function(){
+  dir = 'vi'; this.classList.add('on');
+  document.getElementById('dir-zh').classList.remove('on');
+  render();
+};
+document.getElementById('shuffle').onclick = () => {
+  for (let i = base.length - 1; i > 0; i--){
+    const j = Math.floor(Math.random() * (i + 1));
+    [base[i], base[j]] = [base[j], base[i]];
+  }
+  pos = 0; applyFilter(); render();
+};
+
+document.getElementById('reset').onclick = () => {
+  if (!Object.keys(marks).length) return;
+  if (!confirm('Xoá toàn bộ phân loại “đã thuộc / cần ôn thêm”?')) return;
+  marks = {}; save(); pos = 0; applyFilter(); render();
+};
+
+[['f-all','all'], ['f-new','new'], ['f-review','review'], ['f-known','known']].forEach(([id, val]) => {
+  document.getElementById(id).onclick = function(){
+    filter = val; pos = 0;
+    document.querySelectorAll('#f-all,#f-new,#f-review,#f-known').forEach(b => b.classList.remove('on'));
+    this.classList.add('on');
+    applyFilter(); render();
+  };
+});
+
+document.addEventListener('keydown', e => {
+  if (mode !== 'deck' || order.length === 0) return;
+  if (e.key === 'ArrowRight') go(1);
+  else if (e.key === 'ArrowLeft') go(-1);
+  else if (e.key === '1') mark(order[pos], 'known');
+  else if (e.key === '2') mark(order[pos], 'review');
+  else if (e.key === ' ' || e.key === 'Enter'){
+    e.preventDefault();
+    const fl = document.querySelector('.flip');
+    if (fl) flip(fl);
+  }
+});
+
+window.addEventListener('resize', fitAll);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
+window.addEventListener('load', fitAll);
+
+render();
+</script>
+<!-- CHAY-NET:dau -->
+<script src="../assets/chay-net.js" defer></script>
+<!-- CHAY-NET:cuoi -->
+</body>
+</html>

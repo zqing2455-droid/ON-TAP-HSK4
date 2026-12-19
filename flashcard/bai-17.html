@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="fc-key" content="flashcard-hsk4-bai17">
+<meta name="fc-han" content="运动让我更健康">
+<meta name="fc-total" content="41">
+<meta name="fc-sub" content="41 từ mới">
+<meta name="fc-lesson" content="17">
+<title>Flashcard từ vựng · HSK4 Bài 17</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700;900&family=Quicksand:wght@500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F4EC; --ink:#26221A; --soft:#7A6E64;
+  --accent:#E3963B; --rose:#C2697A; --green:#4F7E62; --blue:#4A7398;
+  --card:#FFFDF7; --line:#E4DCCB;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:var(--paper); color:var(--ink);
+  font-family:'Quicksand',sans-serif; font-weight:600;
+  padding:18px 14px 80px; line-height:1.5;
+}
+.wrap{max-width:720px;margin:0 auto}
+.backlink{font-size:.85rem;margin-bottom:10px}
+.backlink a{color:var(--soft);text-decoration:none;font-weight:700}
+.backlink a:hover{color:var(--ink)}
+.han{font-family:'Noto Serif SC',serif}
+.py{font-family:'Space Mono',monospace}
+
+/* ---------- đầu trang ---------- */
+header{text-align:center;margin-bottom:14px}
+header .kicker{font-size:.78rem;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:800}
+header h1{font-size:1.45rem;font-weight:800;letter-spacing:-.3px;margin-top:4px}
+header h1 .han{color:var(--rose)}
+header p{color:var(--soft);font-size:.9rem;margin-top:4px}
+
+/* ---------- thanh điều khiển ---------- */
+.bar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.bar + .bar{margin-top:0}
+.btn{
+  font-family:inherit;font-weight:700;font-size:.88rem;cursor:pointer;
+  background:var(--card);color:var(--soft);border:1.5px solid var(--line);
+  border-radius:999px;padding:9px 15px;min-height:42px;transition:.15s;
+}
+.btn:hover{color:var(--ink);border-color:var(--soft)}
+.btn.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+/* ---------- thẻ lật ---------- */
+.flip{perspective:1600px;margin-bottom:16px}
+.inner{
+  position:relative;width:100%;
+  transform-style:preserve-3d;
+  transition:transform .6s cubic-bezier(.4,.1,.3,1), height .35s ease;
+}
+.inner.flipped{transform:rotateY(180deg)}
+.face{
+  position:absolute;top:0;left:0;width:100%;
+  -webkit-backface-visibility:hidden;backface-visibility:hidden;
+  background:var(--card);border:1.5px solid var(--line);border-radius:22px;
+  box-shadow:0 3px 0 var(--line);
+  padding:20px 18px;cursor:pointer;
+}
+.face.back{transform:rotateY(180deg)}
+
+/* --- mặt trước --- */
+.front .inner-front{
+  min-height:270px;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center;gap:6px;
+}
+.front .hz{font-family:'Noto Serif SC',serif;font-weight:900;font-size:4.6rem;line-height:1.1;color:var(--rose)}
+.front .vnfront{font-size:1.75rem;font-weight:800;line-height:1.3;max-width:420px}
+
+.tag{
+  position:absolute;top:16px;left:16px;
+  width:30px;height:30px;border-radius:50%;
+  background:#F3E7D5;color:var(--accent);
+  font-size:.82rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+}
+.pos{
+  position:absolute;top:16px;right:16px;
+  font-size:.7rem;font-weight:800;letter-spacing:.4px;
+  color:#fff;background:var(--blue);border-radius:999px;padding:4px 10px;
+}
+.flipnote{
+  position:absolute;left:0;right:0;bottom:12px;text-align:center;
+  font-size:.74rem;color:var(--soft);opacity:.75;
+}
+.back .flipnote{position:static;margin-top:10px}
+
+/* ---------- phân loại ---------- */
+.state{
+  position:absolute;top:16px;right:16px;
+  font-size:.7rem;font-weight:800;border-radius:999px;padding:4px 10px;
+}
+.state.known{background:#E4EFE7;color:var(--green)}
+.state.review{background:#FAEBD5;color:#B0751E}
+.face.st-known{border-color:var(--green)}
+.face.st-review{border-color:var(--accent)}
+
+.acts{display:flex;gap:8px;margin-top:16px}
+.acts button{
+  flex:1 1 0;font-family:inherit;font-weight:800;font-size:.86rem;cursor:pointer;
+  border-radius:999px;padding:11px 8px;min-height:46px;
+  border:1.5px solid var(--line);background:var(--card);color:var(--soft);transition:.15s;
+}
+.acts button:hover{border-color:var(--soft);color:var(--ink)}
+.acts .ok.on{background:var(--green);border-color:var(--green);color:#fff}
+.acts .re.on{background:var(--accent);border-color:var(--accent);color:#fff}
+
+.counts{text-align:center;font-size:.82rem;color:var(--soft);margin:2px 0 14px}
+.counts .cK{color:var(--green);font-weight:800}
+.counts .cR{color:#B0751E;font-weight:800}
+.empty{
+  text-align:center;color:var(--soft);font-weight:700;
+  background:var(--card);border:1.5px dashed var(--line);border-radius:22px;padding:46px 20px;
+}
+
+/* --- mặt sau --- */
+.bhead{display:flex;align-items:center;gap:12px;margin:30px 0 4px}
+.bhead .hz{font-family:'Noto Serif SC',serif;font-weight:900;font-size:2.1rem;color:var(--rose);line-height:1.2}
+.bhead .pin{font-family:'Space Mono',monospace;font-size:.92rem;color:var(--soft)}
+.bhead .vnb{font-size:1.3rem;font-weight:800;line-height:1.3}
+
+.mean{
+  margin:10px 0 2px;
+  background:#FBF3E8;border:1.5px dashed var(--line);border-radius:14px;padding:10px 12px;
+}
+.mean .vn{font-size:1.12rem;font-weight:800;color:var(--ink)}
+.mean .hv{font-size:.72rem;font-weight:800;letter-spacing:1px;color:var(--accent);text-transform:uppercase;margin-top:3px}
+
+.use{
+  margin-top:10px;border-left:4px solid var(--green);
+  background:#F1F5F1;border-radius:0 12px 12px 0;padding:9px 12px;
+}
+.use .ulab{
+  font-size:.68rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;
+  color:var(--green);margin-bottom:2px;
+}
+.use .utxt{font-size:.9rem;font-weight:600;line-height:1.55}
+
+.tip{
+  margin-top:8px;border-left:4px solid var(--rose);
+  background:#FAF1F2;border-radius:0 12px 12px 0;padding:9px 12px;
+}
+.tip .ulab{
+  font-size:.68rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;
+  color:var(--rose);margin-bottom:2px;
+}
+.tip .utxt{font-size:.9rem;font-weight:600;line-height:1.55}
+
+.sec{margin-top:14px}
+.sec h3{
+  font-size:.7rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;
+  color:var(--soft);border-bottom:1.5px solid var(--line);padding-bottom:5px;margin-bottom:8px;
+}
+.item{display:flex;gap:10px;align-items:flex-start;padding:6px 0}
+.item + .item{border-top:1px dashed var(--line)}
+.item .body{flex:1 1 auto;min-width:0}
+.item .zh{font-family:'Noto Serif SC',serif;font-weight:700;font-size:1.18rem;line-height:1.35}
+.item .pz{font-family:'Space Mono',monospace;font-size:.74rem;color:var(--soft);margin-top:1px}
+.item .vn2{font-size:.9rem;color:var(--green);font-weight:700;margin-top:2px}
+.item .idx{font-family:'Quicksand',sans-serif;font-size:.8rem;color:var(--soft);margin-right:6px}
+.item .hl{color:var(--rose)}
+
+/* --- nút loa --- */
+.spk{
+  display:inline-flex;align-items:center;justify-content:center;
+  background:none;border:1.5px solid var(--line);border-radius:999px;
+  width:44px;height:44px;cursor:pointer;color:var(--accent);font-size:1.1rem;
+  transition:.15s;flex:0 0 auto;
+}
+.spk:hover{background:#F9F1E4;border-color:var(--accent)}
+.spk.sm{width:30px;height:30px;font-size:.8rem;margin-top:2px}
+.spk.playing{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+/* ---------- điều hướng ---------- */
+.nav{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:4px}
+.nav .arrow{
+  width:52px;height:52px;border-radius:50%;font-size:1.3rem;
+  background:var(--card);border:1.5px solid var(--line);color:var(--ink);
+  cursor:pointer;font-family:inherit;
+}
+.nav .arrow:hover{border-color:var(--soft)}
+.count{font-family:'Space Mono',monospace;font-size:.95rem;color:var(--soft);min-width:72px;text-align:center}
+.prog{height:6px;background:var(--line);border-radius:99px;margin-top:14px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .25s}
+
+.hint{text-align:center;color:var(--soft);font-size:.78rem;margin-top:16px;line-height:1.75}
+.hidden{display:none}
+
+/* ---------- chế độ xem tất cả ---------- */
+#stage.grid .flip{margin-bottom:14px}
+#stage.grid .front .inner-front{min-height:190px}
+#stage.grid .front .hz{font-size:3rem}
+#stage.grid .front .vnfront{font-size:1.3rem}
+
+@media(max-width:480px){
+  .front .hz{font-size:3.3rem}
+  .front .vnfront{font-size:1.45rem}
+  .item .zh{font-size:1.1rem}
+  .pos{font-size:.66rem;padding:3px 9px}
+}
+</style>
+<!-- MAM-XANH:dau -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@500;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/giao-dien.css">
+<!-- MAM-XANH:cuoi -->
+
+</head>
+<body>
+<div class="wrap">
+
+  <p class="backlink"><a href="./">← Danh sách flashcard</a></p>
+
+  <header>
+    <div class="kicker">新HSK教程 4 · Bài 17</div>
+    <h1><span class="han">运动让我更健康</span></h1>
+    <p>Flashcard từ vựng — 41 từ mới</p>
+  </header>
+
+  <div class="bar">
+    <button class="btn on" id="dir-zh">汉字 → Việt</button>
+    <button class="btn" id="dir-vi">Việt → 汉字</button>
+  </div>
+  <div class="bar">
+    <button class="btn on" id="mode-deck">Lật từng thẻ</button>
+    <button class="btn" id="mode-grid">Xem tất cả</button>
+    <button class="btn" id="shuffle">Trộn thẻ</button>
+    <button class="btn" id="reset">Xoá phân loại</button>
+  </div>
+  <div class="bar">
+    <button class="btn on" id="f-all">Tất cả</button>
+    <button class="btn" id="f-new">Chưa phân loại</button>
+    <button class="btn" id="f-review">Cần ôn thêm</button>
+    <button class="btn" id="f-known">Đã thuộc</button>
+  </div>
+
+  <div class="counts" id="counts"></div>
+
+  <div id="stage"></div>
+
+  <div class="nav" id="nav">
+    <button class="arrow" id="prev" aria-label="Thẻ trước">‹</button>
+    <div class="count" id="count">1 / 41</div>
+    <button class="arrow" id="next" aria-label="Thẻ sau">›</button>
+  </div>
+  <div class="prog" id="progwrap"><i id="prog" style="width:2%"></i></div>
+
+  <p class="hint">
+    Chạm vào thẻ để lật · nhấn 🔊 để nghe đọc · lật xong thì chọn “Đã thuộc” hoặc “Cần ôn thêm”<br>
+    Bàn phím: ← → đổi thẻ · phím cách lật thẻ · phím 1 đã thuộc · phím 2 cần ôn thêm<br>
+    Phân loại được lưu lại trên máy, lần sau mở vẫn còn
+  </p>
+
+</div>
+
+<script>
+const DATA = {
+  lesson: 17,
+  words: [
+    {hz:"路过", py:"lùguò", pos:"động từ · v.", vn:"đi ngang qua", hv:"LỘ QUÁ", use:"Dùng khi trên đường đi đến chỗ KHÁC mà có đi ngang một nơi (tiện ghé, tình cờ thấy), nơi đó không phải đích đến: (正好 / 每天) 路过 + nơi, 路过 + nơi + 的时候, 路过 + 了 + 一家……. Nơi chốn theo ngay sau, không thêm 在: ✗ 路过在超市 → 路过超市. Đích đến → 去: ✗ 我放假路过北京玩了一个星期 → 去北京玩了一个星期.", tip:"路 (足 chân + 各: đường chân đi) + 过 (qua): đi trên đường và qua mất → đi ngang qua. Hán Việt LỘ QUÁ.",
+      ph:[["路过你们家", "lùguò nǐmen jiā", "đi ngang qua nhà các bạn"], ["每天路过公园", "měi tiān lùguò gōngyuán", "ngày nào cũng đi qua công viên"]],
+      se:[["我一会儿正好路过咖啡店，帮你买一杯吧。", "Wǒ yíhuìr zhènghǎo lùguò kāfēi diàn, bāng nǐ mǎi yì bēi ba.", "Lát nữa mình đi ngang qua quán cà phê, mua giúp cậu một cốc nhé.", "路过咖啡店"], ["我每天上班都会路过一个公园和一家面包店。", "Wǒ měi tiān shàngbān dōu huì lùguò yí gè gōngyuán hé yì jiā miànbāo diàn.", "Ngày nào đi làm tôi cũng đi qua một công viên và một tiệm bánh mì.", "路过一个公园"]]},
+
+    {hz:"趟", py:"tàng", pos:"lượng từ · m.", vn:"chuyến, lượt (đi rồi về)", hv:"THẢNG", use:"Dùng khi đếm số LẦN ĐI LẠI tới một nơi (cả công đi và công về), hoặc đếm chuyến xe, chuyến tàu: 去 / 来 / 回 / 跑 + (了) + 一趟 + (nơi), 这趟 + 车 / 地铁. Chỉ đi với động từ ĐI LẠI: ✗ 看了一趟电影 → 看了一次电影. Đọc, xem từ đầu đến cuối → 遍 (再看一遍).", tip:"走 (đi) + 尚: có chân đi (走) thì mới thành một CHUYẾN. Hán Việt THẢNG.",
+      ph:[["去一趟健身房", "qù yí tàng jiànshēnfáng", "đi một chuyến đến phòng gym"], ["跑了两趟", "pǎo le liǎng tàng", "chạy đi chạy lại hai chuyến"]],
+      se:[["材料不够，我还得再跑一趟。", "Cáiliào búgòu, wǒ hái děi zài pǎo yí tàng.", "Giấy tờ chưa đủ, tôi còn phải chạy thêm một chuyến nữa.", "再跑一趟"], ["我去年回了三趟老家，每次都坐火车。", "Wǒ qùnián huí le sān tàng lǎojiā, měi cì dōu zuò huǒchē.", "Năm ngoái tôi về quê ba chuyến, lần nào cũng đi tàu hoả.", "回了三趟老家"]]},
+
+    {hz:"健身", py:"jiànshēn", pos:"động từ · v.", vn:"tập gym, tập thể hình, rèn sức khoẻ", hv:"KIỆN THÂN", use:"Dùng khi nói việc TẬP THEO BÀI cho người khoẻ, săn chắc (tập gym, tập theo video) thành một thói quen: 去 / 开始 / 坚持 + 健身, 在健身房 / 在家 + 健身, 健身 + 教练 / 卡. Trong 健身 đã có 身 nên không thêm tân ngữ: ✗ 健身身体 → 健身 / 锻炼身体. Chạy bộ, bơi, đá bóng nói chung → 锻炼 / 运动.", tip:"健 (亻 người + 建 xây) + 身 (thân): người “xây” lại thân mình. Hán Việt KIỆN THÂN.",
+      ph:[["开始健身", "kāishǐ jiànshēn", "bắt đầu tập gym"], ["去健身房健身", "qù jiànshēnfáng jiànshēn", "đến phòng gym tập"]],
+      se:[["我今年开始健身，每个星期去三次。", "Wǒ jīnnián kāishǐ jiànshēn, měi gè xīngqī qù sān cì.", "Năm nay tôi bắt đầu tập gym, mỗi tuần đi ba buổi.", "开始健身"], ["我觉得在家健身好，又方便又省钱。", "Wǒ juéde zàijiā jiànshēn hǎo, yòu fāngbiàn yòu shěngqián.", "Tôi thấy tập ở nhà tốt hơn, vừa tiện vừa tiết kiệm.", "在家健身"]]},
+
+    {hz:"体重", py:"tǐzhòng", pos:"danh từ · n.", vn:"cân nặng (của người)", hv:"THỂ TRỌNG", use:"Dùng khi nói CON SỐ cân nặng của cơ thể lúc khám sức khoẻ, tập luyện: 体重 + 增加 / 下降 + 了 (+ số 公斤), 体重 + (是) + số 公斤. Là danh từ chỉ NGƯỜI: hành lí nặng mấy cân → 重. ✗ 我增加体重了五公斤 → 我的体重增加了五公斤.", tip:"体 (亻 + 本) thân người + 重 nặng: thân người nặng bao nhiêu. Hán Việt THỂ TRỌNG.",
+      ph:[["体重增加", "tǐzhòng zēngjiā", "cân nặng tăng"], ["体重下降了", "tǐzhòng xiàjiàng le", "cân nặng giảm rồi"]],
+      se:[["医生，我的体重最近下降了两公斤。", "Yīshēng, wǒ de tǐzhòng zuìjìn xiàjiàng le liǎng gōngjīn.", "Bác sĩ ơi, dạo này cân nặng của tôi giảm hai cân.", "体重最近下降了"], ["如果体重增加了，我就少吃甜的，多走路。", "Rúguǒ tǐzhòng zēngjiā le, wǒ jiù shǎo chī tián de, duō zǒulù.", "Nếu cân nặng tăng, tôi sẽ ăn ít đồ ngọt, đi bộ nhiều hơn.", "体重增加了"]]},
+
+    {hz:"健身房", py:"jiànshēnfáng", pos:"danh từ · n.", vn:"phòng tập (gym)", hv:"KIỆN THÂN PHÒNG", use:"Dùng khi nói PHÒNG TẬP có máy móc, thảm tập, huấn luyện viên: 去 + 健身房, 一家健身房, 在健身房 + V. Lượng từ 家 khi nói cơ sở kinh doanh. Nhà thi đấu của trường, thành phố → 体育馆 (HSK3).", tip:"健身 (xây lại thân mình) + 房 (户 cánh cửa + 方: căn phòng): phòng để tập. Hán Việt KIỆN THÂN PHÒNG.",
+      ph:[["去健身房", "qù jiànshēnfáng", "đến phòng gym"], ["新开的健身房", "xīn kāi de jiànshēnfáng", "phòng gym mới mở"]],
+      se:[["我上个星期发现单位旁边新开了一家健身房。", "Wǒ shàng gè xīngqī fāxiàn dānwèi pángbiān xīn kāi le yì jiā jiànshēnfáng.", "Tuần trước em phát hiện cạnh cơ quan mới mở một phòng gym.", "一家健身房"], ["这家健身房晚上人特别多。", "Zhè jiā jiànshēnfáng wǎnshang rén tèbié duō.", "Phòng tập này buổi tối đông lắm.", "健身房"]]},
+
+    {hz:"会员", py:"huìyuán", pos:"danh từ · n.", vn:"hội viên, thành viên", hv:"HỘI VIÊN", use:"Dùng khi nói người ĐĂNG KÍ với cửa hàng, phòng tập, trang mạng để được ưu đãi: 办 + 会员(卡), 是……的会员, 新 / 老 + 会员. Làm thẻ → 办卡 (✗ 做卡). Người trong đội thể thao → 队员 (cùng bài).", tip:"会 (hội, họp lại) + 员 (người): người trong hội. Hán Việt HỘI VIÊN.",
+      ph:[["办会员卡", "bàn huìyuánkǎ", "làm thẻ hội viên"], ["新会员", "xīn huìyuán", "hội viên mới"]],
+      se:[["当时正好有打折活动，我就办了一张会员卡。", "Dāngshí zhènghǎo yǒu dǎzhé huódòng, wǒ jiù bàn le yì zhāng huìyuánkǎ.", "Lúc đó đúng đợt giảm giá nên em làm luôn một thẻ hội viên.", "一张会员卡"], ["您是我们店的会员吗？会员可以打九折。", "Nín shì wǒmen diàn de huìyuán ma? Huìyuán kěyǐ dǎ jiǔ zhé.", "Anh có phải hội viên của cửa hàng không ạ? Hội viên được giảm 10%.", "会员"]]},
+
+    {hz:"教练", py:"jiàoliàn", pos:"danh từ · n.", vn:"huấn luyện viên", hv:"GIÁO LUYỆN", use:"Dùng khi nói NGƯỜI kèm mình tập thể thao, lái xe, bơi (dạy động tác, kĩ năng): 健身 / 游泳 / 足球 + 教练, 一位 + 教练, gọi trực tiếp: 王教练. Dạy chữ, dạy ngoại ngữ → 老师 (✗ 我的中文教练). 教 ở đây đọc jiào, còn 教 + môn học đọc jiāo.", tip:"教 (dạy) + 练 (luyện): người dạy mình LUYỆN. Hán Việt GIÁO LUYỆN.",
+      ph:[["专业教练", "zhuānyè jiàoliàn", "huấn luyện viên chuyên nghiệp"], ["健身教练", "jiànshēn jiàoliàn", "huấn luyện viên thể hình"]],
+      se:[["你应该找一位游泳教练。", "Nǐ yīnggāi zhǎo yí wèi yóuyǒng jiàoliàn.", "Cậu nên tìm một huấn luyện viên bơi.", "游泳教练"], ["我觉得好教练不但要专业，还要有耐心。", "Wǒ juéde hǎo jiàoliàn búdàn yào zhuānyè, hái yào yǒu nàixīn.", "Tôi thấy huấn luyện viên giỏi không những phải chuyên nghiệp mà còn phải kiên nhẫn.", "好教练"]]},
+
+    {hz:"动作", py:"dòngzuò", pos:"danh từ · n.", vn:"động tác, cử động", hv:"ĐỘNG TÁC", use:"Dùng khi nói TỪNG CỬ ĐỘNG cụ thể của tay chân, thân người (tập, múa, võ), hoặc làm việc gì nhanh hay chậm tay: 做 + 动作, 动作 + 标准 / 准确 / 简单, 动作 + 快 / 慢. 动作 là danh từ, là một cử động. Cho cơ thể vận động một chút → 活动: ✗ 我们动作一下吧 → 我们活动一下吧.", tip:"动 (云 + 力 sức: dùng sức mà nhúc nhích) + 作 (làm): thân mình làm ra một cử động. Hán Việt ĐỘNG TÁC.",
+      ph:[["做动作", "zuò dòngzuò", "làm động tác"], ["动作标准", "dòngzuò biāozhǔn", "động tác chuẩn"]],
+      se:[["这个动作有点儿难，你慢点儿做。", "Zhège dòngzuò yǒudiǎnr nán, nǐ màn diǎnr zuò.", "Động tác này hơi khó, cậu làm chậm thôi.", "这个动作"], ["我觉得腿上的动作最难。", "Wǒ juéde tuǐ shàng de dòngzuò zuì nán.", "Tôi thấy động tác chân là khó nhất.", "腿上的动作"]]},
+
+    {hz:"科学", py:"kēxué", pos:"tính từ / danh từ", vn:"khoa học, hợp lí; khoa học (ngành)", hv:"KHOA HỌC", use:"Dùng khi nhận xét một CÁCH LÀM (ăn, ngủ, tập, học) có cơ sở, hợp lí hay không; hoặc nói về ngành khoa học: (很 / 不) 科学, 科学的方法, 科学地 + V, 对科学感兴趣. Là tính từ nên nhận 很 / 不. Công nghệ → 科技; kĩ thuật → 技术.", tip:"科 (禾 lúa + 斗 cái đấu: đong lúa, chia từng loại) + 学: học mà phân chia rành mạch → khoa học. Hán Việt KHOA HỌC.",
+      ph:[["不太科学", "bú tài kēxué", "không khoa học lắm"], ["科学的发展", "kēxué de fāzhǎn", "sự phát triển của khoa học"]],
+      se:[["这样学习不科学，学一个小时就应该休息一下。", "Zhèyàng xuéxí bù kēxué, xué yí gè xiǎoshí jiù yīnggāi xiūxi yíxià.", "Học như thế không khoa học, học một tiếng là nên nghỉ một chút.", "不科学"], ["我对科学很感兴趣，因为它能回答很多“为什么”。", "Wǒ duì kēxué hěn gǎn xìngqù, yīnwèi tā néng huídá hěn duō “wèishénme”.", "Tôi rất hứng thú với khoa học, vì nó trả lời được nhiều câu “tại sao”.", "对科学很感兴趣"]]},
+
+    {hz:"受伤", py:"shòushāng", pos:"động từ · v.", vn:"bị thương", hv:"THỤ THƯƠNG", use:"Dùng khi THÂN THỂ bị thương vì ngã, va đập, tập sai, tai nạn: S + 受伤 + 了, bộ phận + 受伤 + 了, 容易受伤, 受了 + (很重的) 伤. 受 đã là “bị”, không thêm 被, không mang tân ngữ: ✗ 我被受伤腿 → 我的腿受伤了. Ốm → 生病; đau lòng → 伤心 (Bài 12).", tip:"受 (trên một bàn tay đưa, dưới 又 một bàn tay đón: nhận lấy) + 伤 (vết thương): nhận lấy vết thương. Hán Việt THỤ THƯƠNG.",
+      ph:[["容易受伤", "róngyì shòushāng", "dễ bị thương"], ["腿受伤了", "tuǐ shòushāng le", "chân bị thương rồi"]],
+      se:[["我上个星期踢足球受伤了，医生让我休息一个月。", "Wǒ shàng gè xīngqī tī zúqiú shòushāng le, yīshēng ràng wǒ xiūxi yí gè yuè.", "Tuần trước tôi đá bóng bị thương, bác sĩ bảo nghỉ một tháng.", "踢足球受伤了"], ["我觉得踢足球容易受伤，上个月我的左脚就受伤了。", "Wǒ juéde tī zúqiú róngyì shòushāng, shàng gè yuè wǒ de zuǒjiǎo jiù shòushāng le.", "Tôi thấy đá bóng dễ bị thương, tháng trước chân trái tôi vừa bị đấy.", "容易受伤"]]},
+
+    {hz:"饼干", py:"bǐnggān", pos:"danh từ · n.", vn:"bánh quy", hv:"BÍNH CAN", use:"Dùng khi nói BÁNH QUY, bánh giòn khô ăn vặt: 吃 + 饼干, 一块 / 一包 + 饼干. 干 ở đây đọc gān (khô); 干 gàn là “làm”. 饼干 đọc rõ bǐng, còn 月饼 (Bài 13) đọc nhẹ bing.", tip:"饼 (饣 đồ ăn + 并: bánh) + 干 (khô): bánh khô → bánh quy. Hán Việt BÍNH CAN.",
+      ph:[["吃饼干", "chī bǐnggān", "ăn bánh quy"], ["几块饼干", "jǐ kuài bǐnggān", "vài cái bánh quy"]],
+      se:[["我带了饼干、酸奶和果汁，一会儿吃完了再去。", "Wǒ dài le bǐnggān, suānnǎi hé guǒzhī, yíhuìr chī wán le zài qù.", "Em có mang bánh quy, sữa chua với nước ép, lát nữa ăn xong rồi đi.", "饼干"], ["下午饿的时候，我会吃几块饼干。", "Xiàwǔ è de shíhou, wǒ huì chī jǐ kuài bǐnggān.", "Buổi chiều đói thì mình ăn vài cái bánh quy.", "几块饼干"]]},
+
+    {hz:"酸奶", py:"suānnǎi", pos:"danh từ · n.", vn:"sữa chua", hv:"TOAN NÃI", use:"Dùng khi nói SỮA CHUA (loại uống hoặc loại đặc): 喝 / 吃 + 酸奶, 一杯 / 一盒 + 酸奶. Người Trung Quốc thường nói 喝酸奶; loại đặc ăn bằng thìa thì nói 吃 cũng được. ✗ 奶酸 (theo trật tự tiếng Việt) → 酸奶.", tip:"酸 (chua) + 奶 (sữa): y như tiếng Việt, chỉ đảo thứ tự. Hán Việt TOAN NÃI.",
+      ph:[["喝酸奶", "hē suānnǎi", "uống sữa chua"], ["一杯酸奶", "yì bēi suānnǎi", "một cốc sữa chua"]],
+      se:[["我带了饼干、酸奶和果汁，一会儿吃完了再去。", "Wǒ dài le bǐnggān, suānnǎi hé guǒzhī, yíhuìr chī wán le zài qù.", "Em có mang bánh quy, sữa chua với nước ép, lát nữa ăn xong rồi đi.", "酸奶"], ["她早上一般都会喝杯酸奶。", "Tā zǎoshang yìbān dōu huì hē bēi suānnǎi.", "Buổi sáng cô ấy thường uống một cốc sữa chua.", "酸奶"]]},
+
+    {hz:"果汁", py:"guǒzhī", pos:"danh từ · n.", vn:"nước ép trái cây", hv:"QUẢ TRẤP", use:"Dùng khi gọi hoặc nói về NƯỚC ÉP từ trái cây: 喝 + 果汁, 一杯 / 一瓶 + 果汁, tên quả + 汁. Không nói 水果水. Nước táo → 苹果汁; nước có ga, trà… nói chung → 饮料 (HSK3).", tip:"果 (quả: trái trên cây 木) + 汁 (氵 nước + 十): nước từ quả. Hán Việt QUẢ TRẤP.",
+      ph:[["喝果汁", "hē guǒzhī", "uống nước ép"], ["新鲜的果汁", "xīnxiān de guǒzhī", "nước ép tươi"]],
+      se:[["我带了饼干、酸奶和果汁，一会儿吃完了再去。", "Wǒ dài le bǐnggān, suānnǎi hé guǒzhī, yíhuìr chī wán le zài qù.", "Em có mang bánh quy, sữa chua với nước ép, lát nữa ăn xong rồi đi.", "果汁"], ["你想喝咖啡还是果汁？", "Nǐ xiǎng hē kāfēi háishi guǒzhī?", "Cậu muốn uống cà phê hay nước ép?", "果汁"]]},
+
+    {hz:"其中", py:"qízhōng", pos:"danh từ · n.", vn:"trong đó, trong số đó", hv:"KỲ TRUNG", use:"Dùng khi đã nêu một NHÓM người hoặc vật, giờ tách ra nói MỘT PHẦN của nhóm đó: nhóm (có số) + ，其中 + số + ……, 其中 + 有……, 其中之一. Nhóm phải nói TRƯỚC, sau 其中 không nhắc lại nhóm: ✗ 其中我们班有五个男生 → 我们班有二十个人，其中五个是男生. Đồ vật để trong chỗ nào → 里.", tip:"其 (cái ấy) + 中 (giữa, trong): ở trong cái nhóm vừa nói ấy. Hán Việt KỲ TRUNG.",
+      ph:[["其中之一", "qízhōng zhīyī", "một trong số đó"], ["其中两个人", "qízhōng liǎng gè rén", "hai người trong số đó"]],
+      se:[["我们部门有八个人，其中三个会说中文。", "Wǒmen bùmén yǒu bā gè rén, qízhōng sān gè huì shuō Zhōngwén.", "Bộ phận tôi có tám người, trong đó ba người biết nói tiếng Trung.", "其中三个"], ["我有四个好朋友，其中两个是老师。", "Wǒ yǒu sì gè hǎo péngyou, qízhōng liǎng gè shì lǎoshī.", "Tôi có bốn người bạn thân, trong đó hai người là giáo viên.", "其中两个"]]},
+
+    {hz:"好处", py:"hǎochù", pos:"danh từ · n.", vn:"ích lợi, cái lợi", hv:"HẢO XỨ", use:"Dùng khi nói làm một VIỆC đem lại ích lợi gì cho sức khoẻ, việc học, cuộc sống: V / N + 对 + người / việc + 有 (很多) + 好处, ……的好处是……. “Tốt cho ai / cái gì” phải có 对: ✗ 跑步有好处身体 → 跑步对身体有好处. Ưu điểm trong tính cách, sản phẩm → 优点 (Bài 7).", tip:"好 (tốt) + 处 (chỗ, đã gặp trong 到处): chỗ TỐT của một việc. Hán Việt HẢO XỨ.",
+      ph:[["对身体有好处", "duì shēntǐ yǒu hǎochù", "có lợi cho sức khoẻ"], ["有很多好处", "yǒu hěn duō hǎochù", "có nhiều lợi ích"]],
+      se:[["你别一直看手机，这样对眼睛没有好处。", "Nǐ bié yìzhí kàn shǒujī, zhèyàng duì yǎnjing méiyǒu hǎochù.", "Cậu đừng nhìn điện thoại suốt, như thế không tốt cho mắt.", "没有好处"], ["学中文对我的工作有好处，我能直接跟中国客户交流了。", "Xué Zhōngwén duì wǒ de gōngzuò yǒu hǎochù, wǒ néng zhíjiē gēn Zhōngguó kèhù jiāoliú le.", "Học tiếng Trung có ích cho công việc của tôi, tôi đã giao tiếp thẳng được với khách Trung Quốc.", "有好处"]]},
+
+    {hz:"准确", py:"zhǔnquè", pos:"tính từ · adj.", vn:"chính xác, chuẩn xác", hv:"CHUẨN XÁC", use:"Dùng khi con số, thời gian, động tác, cách dùng từ KHỚP KHÍT, không lệch: 很 / 不太 + 准确, V + 得 + 准确, 准确的 + 时间 / 数字. Đúng chứ không sai → 正确; đúng chuẩn mẫu (phát âm) → 标准; “quả thật” → 确实 (✗ 这个菜准确好吃).", tip:"准 (nhắm trúng) + 确 (石 đá + 角 góc: chắc như góc đá): trúng và chắc → chính xác. Hán Việt CHUẨN XÁC.",
+      ph:[["把动作做准确", "bǎ dòngzuò zuò zhǔnquè", "làm động tác cho chuẩn xác"], ["准确的时间", "zhǔnquè de shíjiān", "thời gian chính xác"]],
+      se:[["准确的时间我还不知道，我问一下再告诉您。", "Zhǔnquè de shíjiān wǒ hái bù zhīdào, wǒ wèn yíxià zài gàosu nín.", "Giờ chính xác thì tôi chưa biết, tôi hỏi rồi báo anh/chị sau.", "准确的时间"], ["不太准确，昨天说没有雨，结果下了大雨。", "Bú tài zhǔnquè, zuótiān shuō méiyǒu yǔ, jiéguǒ xià le dàyǔ.", "Không chính xác lắm, hôm qua bảo không mưa, rốt cuộc lại mưa to.", "不太准确"]]},
+
+    {hz:"表扬", py:"biǎoyáng", pos:"động từ · v.", vn:"khen ngợi", hv:"BIỂU DƯƠNG", use:"Dùng khi kể NGƯỜI TRÊN (thầy cô, bố mẹ, sếp, huấn luyện viên) khen việc người dưới làm tốt: 表扬 + người (+ V + O), 被 (……) 表扬了, 受到表扬. Bạn bè khen nhau thì khen thẳng: → 你真棒 / 你做得真好, không nói 我表扬你.", tip:"表 (bày ra ngoài) + 扬 (扌 tay giơ lên): giơ cao điều tốt cho mọi người thấy → khen. Hán Việt BIỂU DƯƠNG.",
+      ph:[["老师表扬了他", "lǎoshī biǎoyáng le tā", "thầy cô đã khen cậu ấy"], ["受到表扬", "shòudào biǎoyáng", "được khen"]],
+      se:[["妈，今天经理表扬我工作认真。", "Mā, jīntiān jīnglǐ biǎoyáng wǒ gōngzuò rènzhēn.", "Mẹ ơi, hôm nay giám đốc khen con làm việc nghiêm túc.", "表扬我工作认真"], ["上个星期老师表扬我每天都来上课。", "Shàng gè xīngqī lǎoshī biǎoyáng wǒ měi tiān dōu lái shàngkè.", "Tuần trước cô giáo khen tôi ngày nào cũng đi học.", "表扬我每天都来上课"]]},
+
+    {hz:"鼓励", py:"gǔlì", pos:"động từ · v.", vn:"khích lệ, động viên", hv:"CỔ LỆ", use:"Dùng khi nói ai đó tiếp THÊM TỰ TIN để người khác dám làm hoặc làm TIẾP (việc chưa xong, chưa làm): 鼓励 + người + V, 给 + người + (很大的) 鼓励, 在……的鼓励下. 表扬 = khen việc ĐÃ làm; 鼓励 = thúc việc SẼ làm. Không thêm 对: ✗ 妈妈对我鼓励学中文 → 妈妈鼓励我学中文. Hò reo cổ vũ → 加油 (Bài 1).", tip:"鼓 (cái trống + 支 tay cầm dùi) + 励 (厉 + 力 sức): đánh trống tiếp thêm sức → khích lệ. Hán Việt CỔ LỆ.",
+      ph:[["鼓励他坚持下去", "gǔlì tā jiānchí xiàqù", "động viên anh ấy kiên trì tiếp"], ["在朋友的鼓励下", "zài péngyou de gǔlì xià", "nhờ bạn bè động viên"]],
+      se:[["因为老师一直鼓励我，我才坚持下来了。", "Yīnwèi lǎoshī yìzhí gǔlì wǒ, wǒ cái jiānchí xiàlái le.", "Nhờ thầy cô luôn động viên, tôi mới kiên trì được.", "一直鼓励我"], ["遇到困难的时候，姐姐总是鼓励我。", "Yùdào kùnnan de shíhou, jiějie zǒngshì gǔlì wǒ.", "Khi gặp khó khăn, chị gái luôn động viên tôi.", "总是鼓励我"]]},
+
+    {hz:"操场", py:"cāochǎng", pos:"danh từ · n.", vn:"sân trường, sân tập", hv:"THAO TRƯỜNG", use:"Dùng khi nói SÂN rộng trong trường để chạy, đá bóng, tập thể dục: 在 + 操场 (上) + V, 学校的操场. Bẫy Hán–Việt: “thao trường” tiếng Việt là bãi tập của bộ đội; 操场 là sân trường. Quảng trường → 广场 (◇).", tip:"操 (扌 tay + 品 + 木: tay giơ lên tập) + 场 (sân): sân tập. Hán Việt THAO TRƯỜNG.",
+      ph:[["在操场跑步", "zài cāochǎng pǎobù", "chạy bộ ở sân trường"], ["学校的操场", "xuéxiào de cāochǎng", "sân trường"]],
+      se:[["有人爱在操场跑步，有人喜欢通过打球锻炼身体。", "Yǒurén ài zài cāochǎng pǎobù, yǒurén xǐhuan tōngguò dǎqiú duànliàn shēntǐ.", "Có người thích chạy bộ ở sân trường, có người thích rèn luyện bằng cách chơi bóng.", "在操场跑步"], ["下课以后，同学们都去操场打球了。", "Xiàkè yǐhòu, tóngxuémen dōu qù cāochǎng dǎqiú le.", "Tan học, các bạn đều ra sân chơi bóng rồi.", "去操场打球"]]},
+
+    {hz:"之", py:"zhī", pos:"trợ từ · part.", vn:"(trợ từ nối định ngữ với danh từ, ≈ 的, văn viết)", hv:"CHI", use:"Dùng khi VIẾT hoặc nói trang trọng, nối phần bổ nghĩa với danh từ; hay gặp nhất trong “một trong những…”: ……的 + N + 之一, A + 之 + B. 之一 đứng CUỐI, trước danh từ không thêm 一个: ✗ 她是一个我最好的朋友之一. Nói hằng ngày → 的.", tip:"之 vốn vẽ bàn chân bước đi: bước từ vế trước sang vế sau → chữ nối. Hán Việt CHI.",
+      ph:[["其中之一", "qízhōng zhīyī", "một trong số đó"], ["最常见的运动之一", "zuì chángjiàn de yùndòng zhīyī", "một trong những môn thể thao phổ biến nhất"]],
+      se:[["可以说，乒乓球是中国人生活中最常见的运动之一。", "Kěyǐ shuō, pīngpāngqiú shì Zhōngguórén shēnghuó zhōng zuì chángjiàn de yùndòng zhīyī.", "Có thể nói bóng bàn là một trong những môn thể thao phổ biến nhất trong đời sống người Trung Quốc.", "最常见的运动之一"], ["她是我最好的朋友之一。", "Tā shì wǒ zuìhǎo de péngyou zhīyī.", "Cô ấy là một trong những người bạn thân nhất của mình.", "之"]]},
+
+    {hz:"火", py:"huǒ", pos:"tính từ · adj.", vn:"nổi, “hot”, đông khách", hv:"HOẢ", use:"Dùng khi nói một quán, bài hát, phim, kiểu dáng đang RẤT NHIỀU người tìm đến: 很 / 特别 + 火, 火 + 起来 / 了. Khẩu ngữ; trang trọng hơn → 流行, 受欢迎. Trời nóng, đồ ăn nóng → 热 (✗ 今天很火). Nghĩa gốc là danh từ “lửa” (小心火).", tip:"Hình ngọn lửa bốc lên: bán chạy như lửa bén → “hot”. Hán Việt HOẢ.",
+      ph:[["特别火", "tèbié huǒ", "cực kì hot"], ["火起来", "huǒ qǐlái", "nổi lên, hot lên"]],
+      se:[["健身房为什么会火起来？", "Jiànshēnfáng wèishénme huì huǒ qǐlái?", "Vì sao phòng gym lại “hot” lên?", "火起来"], ["这家奶茶店最近特别火，买一杯要排半个小时的队。", "Zhè jiā nǎichá diàn zuìjìn tèbié huǒ, mǎi yì bēi yào pái bàn gè xiǎoshí de duì.", "Quán trà sữa này dạo này hot lắm, mua một cốc phải xếp hàng nửa tiếng.", "特别火"]]},
+
+    {hz:"设备", py:"shèbèi", pos:"danh từ · n.", vn:"thiết bị, trang thiết bị", hv:"THIẾT BỊ", use:"Dùng khi nói MÁY MÓC, trang thiết bị của phòng tập, công ty, bệnh viện: 设备 + 全 / 新 / 好, 健身 / 医院的 + 设备. ◇ Cấp 5 (词语表 cuối sách đánh *). “Đủ thiết bị” → 设备全. Cả một bộ máy móc, không dùng cho đồ nhỏ như kéo, bút.", tip:"设 (讠 + 殳: sắp đặt) + 备 (sẵn, đã gặp trong 准备): sắp đặt sẵn để dùng. Hán Việt THIẾT BỊ.",
+      ph:[["设备全", "shèbèi quán", "thiết bị đầy đủ"], ["新设备", "xīn shèbèi", "thiết bị mới"]],
+      se:[["环境好、设备全，可以锻炼全身。", "Huánjìng hǎo, shèbèi quán, kěyǐ duànliàn quánshēn.", "Môi trường tốt, thiết bị đầy đủ, có thể rèn luyện toàn thân.", "设备全"], ["我们公司今年换了新设备。", "Wǒmen gōngsī jīnnián huàn le xīn shèbèi.", "Công ty mình năm nay đã thay thiết bị mới.", "新设备"]]},
+
+    {hz:"全身", py:"quánshēn", pos:"danh từ · n.", vn:"toàn thân, khắp người", hv:"TOÀN THÂN", use:"Dùng khi nói KHẮP người từ đầu đến chân (đau, ướt, rèn luyện): 锻炼 + 全身, 全身 + 都 + Adj, 全身是汗. 全 + danh từ đi liền, không thêm 的 (✗ 全的身) — như 全家, 全班 (Bài 12).", tip:"全 (trọn vẹn, Bài 12) + 身 (thân). Hán Việt TOÀN THÂN.",
+      ph:[["锻炼全身", "duànliàn quánshēn", "rèn luyện toàn thân"], ["全身都疼", "quánshēn dōu téng", "đau khắp người"]],
+      se:[["健身房环境好、设备全，可以锻炼全身。", "Jiànshēnfáng huánjìng hǎo, shèbèi quán, kěyǐ duànliàn quánshēn.", "Phòng gym môi trường tốt, thiết bị đầy đủ, có thể rèn luyện toàn thân.", "锻炼全身"], ["昨天爬了一天山，今天我全身都疼。", "Zuótiān pá le yì tiān shān, jīntiān wǒ quánshēn dōu téng.", "Hôm qua leo núi cả ngày, hôm nay mình đau khắp người.", "全身都疼"]]},
+
+    {hz:"仅仅", py:"jǐnjǐn", pos:"phó từ · adv.", vn:"chỉ, vẻn vẹn", hv:"CẬN CẬN", use:"Dùng khi nhấn mạnh con số, thời gian ÍT đến bất ngờ, hoặc “không chỉ có thế” — trang trọng: 仅仅 + (V) + số lượng / thời gian (，就……), 不仅仅是……. Đứng TRƯỚC con số / động từ. Nói hằng ngày → 只 / 才. Hai chữ đều thanh 3, đọc liền jínjǐn.", tip:"仅 đã gặp trong 不仅 (Bài 3: không chỉ); nói hai lần 仅仅 cho mạnh thêm: chỉ có thế thôi. Hán Việt CẬN CẬN.",
+      ph:[["仅仅一个月", "jǐnjǐn yí gè yuè", "chỉ vẻn vẹn một tháng"], ["仅仅学了三天", "jǐnjǐn xué le sān tiān", "chỉ học có ba ngày"]],
+      se:[["仅仅经过一个月左右的锻炼，杨同乐就感觉自己的身体比以前更健康了。", "Jǐnjǐn jīngguò yí gè yuè zuǒyòu de duànliàn, Yáng Tónglè jiù gǎnjué zìjǐ de shēntǐ bǐ yǐqián gèng jiànkāng le.", "Chỉ mới tập khoảng một tháng, Đồng Lạc đã thấy cơ thể mình khoẻ hơn trước.", "仅仅"], ["他仅仅学了一个星期就会游泳了。", "Tā jǐnjǐn xué le yí gè xīngqī jiù huì yóuyǒng le.", "Cậu ấy chỉ học có một tuần đã biết bơi.", "仅仅"]]},
+
+    {hz:"进步", py:"jìnbù", pos:"động từ · v.", vn:"tiến bộ", hv:"TIẾN BỘ", use:"Dùng khi nói trình độ, thành tích của ai KHÁ LÊN so với trước: S + 进步 + 了 / 很大 / 很快, 取得 + 进步, 有 + 进步. ◇ Cấp 5 (词语表 cuối sách đánh *). Không mang tân ngữ: ✗ 我进步了中文 → 我的中文进步了 / 我提高了中文水平. Đề cương ghi thêm tính từ (思想进步), ít dùng.", tip:"进 (辶 + 井: bước vào) + 步 (bước): bước tới trước. Hán Việt TIẾN BỘ.",
+      ph:[["取得进步", "qǔdé jìnbù", "có tiến bộ"], ["进步很大", "jìnbù hěn dà", "tiến bộ nhiều"]],
+      se:[["教练也表扬他取得了很大的进步。", "Jiàoliàn yě biǎoyáng tā qǔdé le hěn dà de jìnbù.", "Huấn luyện viên cũng khen anh ấy tiến bộ rất nhiều.", "进步"], ["你的口语进步真快！", "Nǐ de kǒuyǔ jìnbù zhēn kuài!", "Khẩu ngữ của cậu tiến bộ nhanh thật!", "进步"]]},
+
+    {hz:"帅", py:"shuài", pos:"tính từ · adj.", vn:"đẹp trai, bảnh, ngầu", hv:"SOÁI", use:"Dùng khi khen NAM GIỚI trông bảnh, phong độ; hoặc khen một cú ra tay đẹp mắt: 很 / 真 / 更 + 帅, 穿得 / 打得 + 真帅, 太帅了！. Khen nữ → 漂亮 / 好看. Phân biệt 帅 ↔ 师 (thầy: có thêm nét ngang trên đầu 巾).", tip:"Bên phải là 巾 (khăn, cờ): vị tướng (nguyên soái) đứng cạnh lá cờ → oai, bảnh. Hán Việt SOÁI.",
+      ph:[["更帅", "gèng shuài", "đẹp trai hơn, phong độ hơn"], ["真帅", "zhēn shuài", "bảnh thật"]],
+      se:[["随着身体越来越好，人看起来也会更帅。", "Suízhe shēntǐ yuèláiyuè hǎo, rén kàn qǐlái yě huì gèng shuài.", "Cơ thể càng ngày càng khoẻ thì trông người cũng phong độ hơn.", "更帅"], ["你今天穿得真帅，有什么好事吗？", "Nǐ jīntiān chuān de zhēn shuài, yǒu shénme hǎoshì ma?", "Hôm nay cậu mặc bảnh thế, có chuyện gì vui à?", "真帅"]]},
+
+    {hz:"不断", py:"búduàn", pos:"phó từ · adv.", vn:"không ngừng, liên tục", hv:"BẤT ĐOẠN", use:"Dùng khi một việc cứ LẶP LẠI, TĂNG THÊM mãi không dứt (nâng cao, cố gắng, tăng lên): S + 不断 + (地) + V hai âm tiết, 不断提高……. 不断 = cái mới nối thêm cái cũ. Trạng thái giữ nguyên từ đầu đến giờ → 一直: ✗ 我不断住在河内 → 我一直住在河内.", tip:"不 (không) + 断 (trái có 米, phải là 斤 rìu chặt đứt): không đứt quãng → liên tục. Hán Việt BẤT ĐOẠN.",
+      ph:[["不断提高", "búduàn tígāo", "không ngừng nâng cao"], ["不断增加", "búduàn zēngjiā", "liên tục tăng"]],
+      se:[["学外语要不断练习，我还差得远呢。", "Xué wàiyǔ yào búduàn liànxí, wǒ hái chà de yuǎn ne.", "Học ngoại ngữ phải luyện tập không ngừng, mình còn kém xa lắm.", "不断练习"], ["为了不断提高中文水平，我每天都听中文歌。", "Wèile búduàn tígāo Zhōngwén shuǐpíng, wǒ měi tiān dōu tīng Zhōngwén gē.", "Để không ngừng nâng cao trình độ tiếng Trung, ngày nào tôi cũng nghe nhạc Trung.", "不断提高"]]},
+
+    {hz:"梦想", py:"mèngxiǎng", pos:"danh từ / động từ", vn:"ước mơ; mơ ước", hv:"MỘNG TƯỞNG", use:"Dùng khi nói điều LỚN mình khao khát trong đời (nghề nghiệp, nơi muốn đến): ……的梦想是 + V, 有一个梦想, 梦想 + V. Bẫy Hán–Việt: “mộng tưởng” là viển vông, còn 梦想 mang nghĩa đẹp. Mong điều nhỏ, gần → 希望. Giấc mơ khi ngủ → 梦.", tip:"梦 (林 rừng + 夕 đêm: đêm tối như rừng, nằm mơ) + 想 (nghĩ): điều nằm mơ cũng nghĩ tới. Hán Việt MỘNG TƯỞNG.",
+      ph:[["我的梦想", "wǒ de mèngxiǎng", "ước mơ của tôi"], ["梦想成为……", "mèngxiǎng chéngwéi……", "mơ ước trở thành …"]],
+      se:[["我的梦想是去世界各地看看。", "Wǒ de mèngxiǎng shì qù shìjiè gèdì kànkan.", "Ước mơ của mình là đi khắp nơi trên thế giới.", "我的梦想"], ["我小时候梦想当老师，现在我真的当上老师了。", "Wǒ xiǎoshíhou mèngxiǎng dāng lǎoshī, xiànzài wǒ zhēnde dāng shàng lǎoshī le.", "Hồi nhỏ tôi mơ làm giáo viên, bây giờ tôi làm giáo viên thật rồi.", "梦想当老师"]]},
+
+    {hz:"赢", py:"yíng", pos:"động từ · v.", vn:"thắng", hv:"DOANH", use:"Dùng khi nói KẾT QUẢ một trận đấu, ván cờ, trò chơi: ai thắng, thắng ai, tỉ số bao nhiêu: S + 赢 + 了, 赢 + đối thủ / 比赛, 三比二赢了, 赢下 + 比赛. Thắng ai → 赢 + người (✗ 赢跟他 → 赢了他). 赢得 (cùng bài) = GIÀNH được, phải có tân ngữ: 赢得第一名. Trái nghĩa: 输.", tip:"Đọc vè năm phần: 亡 · 口 · 月 · 贝 · 凡 — 贝 (của quý) nằm ngay giữa hàng dưới: thắng là được của quý. Hán Việt DOANH.",
+      ph:[["赢了比赛", "yíng le bǐsài", "thắng trận"], ["我们队赢了", "wǒmen duì yíng le", "đội mình thắng rồi"]],
+      se:[["最后我们学校二比一赢了！", "Zuìhòu wǒmen xuéxiào èr bǐ yī yíng le!", "Cuối cùng trường mình thắng hai một!", "二比一赢了"], ["比赛跑步的时候，我常常赢，因为我跑得快。", "Bǐsài pǎobù de shíhou, wǒ chángcháng yíng, yīnwèi wǒ pǎo de kuài.", "Lúc thi chạy, tôi hay thắng vì tôi chạy nhanh.", "常常赢"]]},
+
+    {hz:"连", py:"lián", pos:"giới từ · prep.", vn:"đến cả, ngay cả", hv:"LIÊN", use:"Dùng khi đưa ra VÍ DỤ ÍT AI NGỜ NHẤT (dễ nhất, nhỏ nhất) để người nghe thấy cả tình hình: 连 + N / V + 都 / 也 + V, 连……都……，……更……. Có 连 thì sau phải có 都 / 也: ✗ 他连饭没吃 → 他连饭都没吃. 即使 là giả thiết, 连 là chuyện có thật.", tip:"辶 (đi) + 车 (xe): xe nối xe mà đi → NỐI LIỀN, kéo theo cả…. Hán Việt LIÊN.",
+      ph:[["连老人都坚持打球", "lián lǎorén dōu jiānchí dǎqiú", "đến cả người già cũng kiên trì chơi bóng"], ["连饭都没吃", "lián fàn dōu méi chī", "đến cơm cũng chưa ăn"]],
+      se:[["没有，我起晚了，连水都没来得及喝。", "Méiyǒu, wǒ qǐ wǎn le, lián shuǐ dōu méi láidejí hē.", "Chưa, tôi dậy muộn, đến nước cũng chưa kịp uống.", "连水都没来得及喝"], ["我最忙的时候连午饭都没时间吃。", "Wǒ zuì máng de shíhou lián wǔfàn dōu méi shíjiān chī.", "Lúc bận nhất, tôi đến cơm trưa cũng không có thời gian ăn.", "连午饭都没时间吃"]]},
+
+    {hz:"乒乓球", py:"pīngpāngqiú", pos:"danh từ · n.", vn:"bóng bàn", hv:"BINH BÀNG CẦU", use:"Dùng khi nói môn BÓNG BÀN hoặc quả bóng bàn: 打 + 乒乓球, 乒乓球 + 队 / 比赛 / 运动员. Chơi bóng bàn → 打 (✗ 玩乒乓球, ✗ 踢乒乓球). 踢 chỉ dùng cho bóng đá.", tip:"pīng – pāng là tiếng bóng nảy qua nảy lại; 乒 và 乓 như chữ 兵 mỗi bên thiếu một “chân”. Hán Việt BINH BÀNG CẦU.",
+      ph:[["打乒乓球", "dǎ pīngpāngqiú", "chơi bóng bàn"], ["乒乓球比赛", "pīngpāngqiú bǐsài", "trận đấu bóng bàn"]],
+      se:[["在中国，除了专业运动员，喜欢打乒乓球的普通人也特别多。", "Zài Zhōngguó, chúle zhuānyè yùndòngyuán, xǐhuan dǎ pīngpāngqiú de pǔtōng rén yě tèbié duō.", "Ở Trung Quốc, ngoài vận động viên chuyên nghiệp, người bình thường thích chơi bóng bàn cũng rất đông.", "打乒乓球"], ["我每个周末都跟同事打乒乓球。", "Wǒ měi gè zhōumò dōu gēn tóngshì dǎ pīngpāngqiú.", "Cuối tuần nào mình cũng chơi bóng bàn với đồng nghiệp.", "打乒乓球"]]},
+
+    {hz:"队", py:"duì", pos:"danh từ · n.", vn:"đội", hv:"ĐỘI", use:"Dùng khi nói một ĐỘI thi đấu, đội làm việc cùng nhau: 我们 / 哪个 + 队, tên môn + 队, 进入 + 队. Chữ đã gặp trong 排队 (Bài 6: xếp hàng). Đội bóng nói gọn → 球队.", tip:"阝 + 人: người đứng thành hàng → đội. Hán Việt ĐỘI.",
+      ph:[["国家队", "guójiā duì", "đội tuyển quốc gia"], ["我们队", "wǒmen duì", "đội chúng tôi"]],
+      se:[["听说你进入了学校的乒乓球队？", "Tīngshuō nǐ jìnrù le xuéxiào de pīngpāngqiú duì?", "Nghe nói cậu được vào đội bóng bàn của trường à?", "队"], ["今天我们队三比零赢了。", "Jīntiān wǒmen duì sān bǐ líng yíng le.", "Hôm nay đội mình thắng ba không.", "我们队"]]},
+
+    {hz:"项", py:"xiàng", pos:"lượng từ · m.", vn:"môn, hạng mục, điều", hv:"HẠNG", use:"Dùng khi đếm những việc chia thành TỪNG MỤC: môn thi đấu, hoạt động, nhiệm vụ, lựa chọn: 一 / 这 / 各 + 项 + 运动 / 比赛 / 活动 / 任务. Không đếm người, đồ vật. 项目 (Bài 8) = hạng mục, dự án. Món ăn → 道 (Bài 5).", tip:"工 (việc) + 页 (cái đầu): mỗi việc là một “đầu mục”. Hán Việt HẠNG.",
+      ph:[["一项运动", "yí xiàng yùndòng", "một môn thể thao"], ["这项活动", "zhè xiàng huódòng", "hoạt động này"]],
+      se:[["关于那家健身房，下列哪项正确？", "Guānyú nà jiā jiànshēnfáng, xiàliè nǎ xiàng zhèngquè?", "Về phòng gym đó, mục nào dưới đây đúng?", "项"], ["游泳是一项对身体有好处的运动。", "Yóuyǒng shì yí xiàng duì shēntǐ yǒu hǎochù de yùndòng.", "Bơi lội là một môn thể thao có lợi cho sức khoẻ.", "项"]]},
+
+    {hz:"赢得", py:"yíngdé", pos:"động từ · v.", vn:"giành được", hv:"DOANH ĐẮC", use:"Dùng khi nói thứ mình GIÀNH ĐƯỢC sau cố gắng: thứ hạng, trận thắng, lòng yêu mến, sự kính trọng: 赢得 + 第一名 / 比赛, 赢得 + (người) 的 + 喜爱 / 尊重. 得 đọc dé. Phải có tân ngữ: ✗ 我们队赢得了！ → 我们队赢了！", tip:"赢 (thắng) + 得 (được): thắng mà được về. Hán Việt DOANH ĐẮC.",
+      ph:[["赢得第一名", "yíngdé dì yī míng", "giành hạng nhất"], ["赢得比赛", "yíngdé bǐsài", "thắng trận đấu"]],
+      se:[["中国乒乓球队非常有名，常在各项比赛中赢得第一名。", "Zhōngguó pīngpāngqiú duì fēicháng yǒumíng, cháng zài gèxiàng bǐsài zhōng yíngdé dì yī míng.", "Đội bóng bàn Trung Quốc rất nổi tiếng, thường giành hạng nhất ở các giải đấu.", "赢得第一名"], ["他工作认真，赢得了大家的尊重。", "Tā gōngzuò rènzhēn, yíngdé le dàjiā de zūnzhòng.", "Anh ấy làm việc nghiêm túc nên được mọi người kính trọng.", "赢得"]]},
+
+    {hz:"叫作", py:"jiàozuò", pos:"động từ · v.", vn:"gọi là, được gọi là", hv:"KHIẾU TÁC", use:"Dùng khi nói TÊN GỌI, biệt danh mà người ta đặt cho một người, một vật, một nơi: (被) 叫作 + tên gọi, A + 叫作 + B. Giới thiệu tên mình → 我叫…… (✗ 我叫作小兰).", tip:"叫 (口 miệng gọi) + 作 (làm, coi như): gọi như là…. Hán Việt KHIẾU TÁC.",
+      ph:[["被叫作", "bèi jiàozuò", "được gọi là"], ["叫作什么", "jiàozuò shénme", "gọi là gì"]],
+      se:[["中国乒乓球队被叫作“梦之队”。", "Zhōngguó pīngpāngqiú duì bèi jiàozuò “mèng zhī duì”.", "Đội bóng bàn Trung Quốc được gọi là “đội tuyển trong mơ”.", "被叫作"], ["这种水果在你们那儿叫作什么？", "Zhè zhǒng shuǐguǒ zài nǐmen nàr jiàozuò shénme?", "Loại quả này ở chỗ các cậu gọi là gì?", "叫作什么"]]},
+
+    {hz:"梦", py:"mèng", pos:"danh từ / động từ", vn:"giấc mơ; mơ (thấy)", hv:"MỘNG", use:"Dùng khi nói GIẤC MƠ lúc ngủ; hoặc điều đẹp như mơ: 做 + 梦, 一个 + 好 / 奇怪的 + 梦 (danh từ), 梦 + 到 + N (động từ). Nằm mơ → 做梦 (✗ 看梦, ✗ 睡梦). Ước mơ của đời mình → 梦想.", tip:"林 (rừng) + 夕 (đêm): đêm xuống tối như trong rừng → nằm mơ. Hán Việt MỘNG.",
+      ph:[["做梦", "zuòmèng", "nằm mơ"], ["梦到小时候", "mèngdào xiǎoshíhou", "mơ thấy hồi nhỏ"]],
+      se:[["中国乒乓球队被叫作“梦之队”。", "Zhōngguó pīngpāngqiú duì bèi jiàozuò “mèng zhī duì”.", "Đội bóng bàn Trung Quốc được gọi là “đội tuyển trong mơ”.", "梦"], ["昨天晚上我梦到了小时候的家。", "Zuótiān wǎnshang wǒ mèngdào le xiǎoshíhou de jiā.", "Tối qua mình mơ thấy ngôi nhà hồi nhỏ.", "梦"]]},
+
+    {hz:"队员", py:"duìyuán", pos:"danh từ · n.", vn:"thành viên đội", hv:"ĐỘI VIÊN", use:"Dùng khi nói NGƯỜI trong một đội thi đấu, đội làm việc: 一名 + 队员, 队员们, 新 / 老 + 队员. Bẫy Hán–Việt: “đội viên” tiếng Việt hay chỉ thiếu niên quàng khăn đỏ. Người chơi thể thao chuyên nghiệp → 运动员.", tip:"队 (đội) + 员 (người). Hán Việt ĐỘI VIÊN.",
+      ph:[["队员们", "duìyuánmen", "các thành viên trong đội"], ["新队员", "xīn duìyuán", "thành viên mới"]],
+      se:[["为了不断提高自己的水平，队员们每天都要进行严格的训练。", "Wèile búduàn tígāo zìjǐ de shuǐpíng, duìyuánmen měi tiān dōu yào jìnxíng yángé de xùnliàn.", "Để không ngừng nâng cao trình độ, ngày nào các thành viên cũng phải tập luyện nghiêm ngặt.", "队员们"], ["我们篮球队一共有十二名队员。", "Wǒmen lánqiú duì yígòng yǒu shí'èr míng duìyuán.", "Đội bóng rổ của chúng mình có tất cả mười hai thành viên.", "队员"]]},
+
+    {hz:"训练", py:"xùnliàn", pos:"động từ · v.", vn:"huấn luyện, tập luyện (có kế hoạch)", hv:"HUẤN LUYỆN", use:"Dùng khi nói việc TẬP CÓ NGƯỜI CHỈ ĐẠO, có kế hoạch để đạt kĩ năng (vận động viên, bộ đội): 严格的 + 训练, 进行 + 训练, 训练 + người. ◇ Cấp 5 (词语表 cuối sách đánh *). Tự tập cho khoẻ → 锻炼; làm bài, tập nói cho quen → 练习: ✗ 训练身体 → 锻炼身体.", tip:"训 (讠 lời + 川 sông: lời dạy tuôn như sông) + 练 (luyện): dạy cho mà luyện. Hán Việt HUẤN LUYỆN.",
+      ph:[["严格的训练", "yángé de xùnliàn", "sự tập luyện nghiêm ngặt"], ["进行训练", "jìnxíng xùnliàn", "tiến hành tập luyện"]],
+      se:[["为了不断提高自己的水平，队员们每天都要进行严格的训练。", "Wèile búduàn tígāo zìjǐ de shuǐpíng, duìyuánmen měi tiān dōu yào jìnxíng yángé de xùnliàn.", "Để không ngừng nâng cao trình độ, ngày nào các thành viên cũng phải tập luyện nghiêm ngặt.", "严格的训练"], ["下个月有比赛，我们每天训练三个小时。", "Xià gè yuè yǒu bǐsài, wǒmen měi tiān xùnliàn sān gè xiǎoshí.", "Tháng sau có trận đấu, ngày nào bọn mình cũng tập ba tiếng.", "训练"]]},
+
+    {hz:"球队", py:"qiúduì", pos:"danh từ · n.", vn:"đội bóng", hv:"CẦU ĐỘI", use:"Dùng khi nói một ĐỘI BÓNG (bóng đá, bóng rổ, bóng bàn…): 喜欢的 + 球队, 学校的 + 球队, 为球队 + V. ✗ 队球 → 球队. Đội không chơi bóng (hát, bơi…) → 队.", tip:"球 (bóng) + 队 (đội): ngược thứ tự với tiếng Việt “đội bóng”. Hán Việt CẦU ĐỘI.",
+      ph:[["喜欢的球队", "xǐhuan de qiúduì", "đội bóng yêu thích"], ["为球队加油", "wèi qiúduì jiāyóu", "cổ vũ cho đội bóng"]],
+      se:[["正因为这样，球队才能在比赛中取得更好的成绩。", "Zhèng yīnwèi zhèyàng, qiúduì cái néng zài bǐsài zhōng qǔdé gèng hǎo de chéngjì.", "Chính vì thế đội mới đạt được thành tích tốt hơn trong thi đấu.", "球队"], ["你最喜欢哪个球队？", "Nǐ zuì xǐhuan nǎge qiúduì?", "Cậu thích đội bóng nào nhất?", "球队"]]},
+
+    {hz:"球迷", py:"qiúmí", pos:"danh từ · n.", vn:"người hâm mộ bóng", hv:"CẦU MÊ", use:"Dùng khi nói NGƯỜI MÊ BÓNG, cổ động viên của một đội bóng: 球迷 + 们, 是 (一个) + 球迷, 获得 + 球迷的喜爱. 球迷 là NGƯỜI; mê bóng → 喜欢足球 (✗ 我很球迷 → 我是球迷).", tip:"球 (bóng) + 迷 (辶 đi + 米: đi lạc, mê mẩn): mê bóng. Hán Việt CẦU MÊ.",
+      ph:[["球迷们", "qiúmímen", "các cổ động viên"], ["老球迷", "lǎo qiúmí", "người hâm mộ lâu năm"]],
+      se:[["球队获得了更多球迷的喜爱。", "Qiúduì huòdé le gèng duō qiúmí de xǐ'ài.", "Đội bóng được nhiều người hâm mộ yêu mến hơn.", "球迷的喜爱"], ["我爸爸是个球迷，晚上不睡觉也要看比赛。", "Wǒ bàba shì gè qiúmí, wǎnshang bú shuìjiào yě yào kàn bǐsài.", "Bố mình là dân mê bóng, đêm không ngủ cũng phải xem đá bóng.", "球迷"]]},
+
+    {hz:"大赛", py:"dàsài", pos:"danh từ · n.", vn:"giải đấu lớn, cuộc thi lớn", hv:"ĐẠI TÁI", use:"Dùng khi nói một GIẢI ĐẤU, CUỘC THI có quy mô lớn: 参加 + 大赛, 世界 / 唱歌 + 大赛. Trận đấu, cuộc thi nói chung → 比赛 (HSK3). Không nói 大比赛 thay cho tên giải.", tip:"大 (lớn) + 赛 (dưới có 贝: thi nhau giành phần thưởng). Hán Việt ĐẠI TÁI.",
+      ph:[["世界大赛", "shìjiè dàsài", "giải đấu thế giới"], ["唱歌大赛", "chànggē dàsài", "cuộc thi hát"]],
+      se:[["许多年轻的运动员都有一个梦想，那就是进入国家队，参加世界大赛。", "Xǔduō niánqīng de yùndòngyuán dōu yǒu yí gè mèngxiǎng, nà jiùshì jìnrù guójiā duì, cānjiā shìjiè dàsài.", "Nhiều vận động viên trẻ đều có một ước mơ, đó là vào đội tuyển quốc gia, dự các giải thế giới.", "世界大赛"], ["妹妹报名参加了学校的唱歌大赛。", "Mèimei bàomíng cānjiā le xuéxiào de chànggē dàsài.", "Em gái mình đã đăng kí dự cuộc thi hát của trường.", "唱歌大赛"]]}
+  ]
+};
+
+/* ====================== phát âm ====================== */
+let zhVoice = null;
+function pickVoice(){
+  const vs = window.speechSynthesis ? speechSynthesis.getVoices() : [];
+  const zh = vs.filter(v => /^zh/i.test(v.lang));
+  zhVoice = zh.find(v => /CN|Hans|Chinese \(China\)|普通话|Mandarin/i.test(v.lang + v.name)) || zh[0] || null;
+}
+if (window.speechSynthesis){
+  pickVoice();
+  speechSynthesis.onvoiceschanged = pickVoice;
+}
+function speak(text, btn){
+  if (btn){
+    document.querySelectorAll('.spk.playing').forEach(b => b.classList.remove('playing'));
+    btn.classList.add('playing');
+    setTimeout(() => btn.classList.remove('playing'), 1400);
+  }
+  if (window.speechSynthesis && zhVoice){
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.voice = zhVoice; u.lang = zhVoice.lang; u.rate = 0.8;
+    speechSynthesis.speak(u);
+    return;
+  }
+  try{
+    const a = new Audio('https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=zh-CN&q=' + encodeURIComponent(text));
+    a.play().catch(() => {});
+  }catch(e){}
+}
+
+/* ====================== dựng thẻ ====================== */
+function esc(s){ return s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+const MARK = ['①','②','③','④','⑤'];
+
+function rows(list, hl){
+  return list.map((r, i) => {
+    let zh = esc(r[0]);
+    if (hl && r[3]){
+      const k = esc(r[3]);
+      zh = zh.replace(k, '<span class="hl">' + k + '</span>');
+    }
+    return `
+    <div class="item">
+      <button class="spk sm" data-say="${esc(r[0].replace(/[…]/g,''))}">🔊</button>
+      <div class="body">
+        <div class="zh han"><span class="idx">${MARK[i] || ''}</span>${zh}</div>
+        <div class="pz py">${esc(r[1])}</div>
+        <div class="vn2">${esc(r[2])}</div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function cardHTML(w, idx){
+  // mặt trước đổi theo chiều học
+  const front = (dir === 'zh')
+    ? `<div class="hz han">${esc(w.hz)}</div>
+       <button class="spk" data-say="${esc(w.hz)}" aria-label="Nghe đọc">🔊</button>`
+    : `<div class="vnfront">${esc(w.vn)}</div>`;
+
+  const st = marks[idx] || '';
+  const stCls = st ? ' st-' + st : '';
+  const pill = st
+    ? `<div class="state ${st}">${st === 'known' ? '✓ Đã thuộc' : '↻ Cần ôn thêm'}</div>`
+    : '';
+
+  return `
+  <div class="flip" data-i="${idx}">
+    <div class="inner">
+
+      <div class="face front${stCls}">
+        <div class="tag">${idx + 1}</div>
+        ${pill}
+        <div class="inner-front">${front}</div>
+        <div class="flipnote">chạm để lật ↻</div>
+      </div>
+
+      <div class="face back${stCls}">
+        <div class="tag">${idx + 1}</div>
+        <div class="pos">${esc(w.pos)}</div>
+
+        <div class="bhead">
+          <button class="spk" data-say="${esc(w.hz)}" aria-label="Nghe đọc">🔊</button>
+          <div>
+            <div class="hz han">${esc(w.hz)}</div>
+            <div class="pin py">${esc(w.py)}</div>
+          </div>
+        </div>
+
+        <div class="mean">
+          <div class="vn">${esc(w.vn)}</div>
+          <div class="hv">Hán Việt: ${esc(w.hv)}</div>
+        </div>
+
+        <div class="use">
+          <div class="ulab">Dùng khi nào</div>
+          <div class="utxt">${esc(w.use)}</div>
+        </div>
+
+        <div class="tip">
+          <div class="ulab">💡 Mẹo nhớ</div>
+          <div class="utxt">${esc(w.tip)}</div>
+        </div>
+
+        <div class="sec">
+          <h3>Cụm từ thường dùng</h3>
+          ${rows(w.ph, false)}
+        </div>
+
+        <div class="sec">
+          <h3>Câu ví dụ — theo thứ tự cụm từ ở trên</h3>
+          ${rows(w.se, true)}
+        </div>
+
+        <div class="acts">
+          <button class="ok${st === 'known' ? ' on' : ''}" data-mark="known">✓ Đã thuộc</button>
+          <button class="re${st === 'review' ? ' on' : ''}" data-mark="review">↻ Cần ôn thêm</button>
+        </div>
+        <div class="flipnote">chạm vào thẻ để lật lại ↺</div>
+      </div>
+
+    </div>
+  </div>`;
+}
+
+/* ====================== chiều cao thẻ lật ====================== */
+function fit(flipEl){
+  const inner = flipEl.querySelector('.inner');
+  const face = flipEl.querySelector(inner.classList.contains('flipped') ? '.back' : '.front');
+  inner.style.height = face.offsetHeight + 'px';
+}
+function fitAll(){ document.querySelectorAll('.flip').forEach(fit); }
+
+/* ====================== trạng thái ====================== */
+const stage = document.getElementById('stage');
+const nav = document.getElementById('nav');
+const progwrap = document.getElementById('progwrap');
+const countEl = document.getElementById('count');
+const progEl = document.getElementById('prog');
+
+const KEY = 'flashcard-hsk4-bai17';
+let marks = {};
+try{
+  const raw = localStorage.getItem(KEY);
+  if (raw) marks = JSON.parse(raw) || {};
+}catch(e){ marks = {}; }
+function save(){
+  try{ localStorage.setItem(KEY, JSON.stringify(marks)); }catch(e){}
+}
+
+let base = DATA.words.map((_, i) => i);
+let order = base.slice();
+let pos = 0;
+let mode = 'deck';
+let dir = 'zh';
+let filter = 'all';
+
+function applyFilter(){
+  order = base.filter(i => {
+    const m = marks[i];
+    if (filter === 'known')  return m === 'known';
+    if (filter === 'review') return m === 'review';
+    if (filter === 'new')    return !m;
+    return true;
+  });
+  if (pos >= order.length) pos = Math.max(0, order.length - 1);
+}
+
+function updateCounts(){
+  const vals = Object.values(marks);
+  const k = vals.filter(v => v === 'known').length;
+  const r = vals.filter(v => v === 'review').length;
+  const n = DATA.words.length - k - r;
+  document.getElementById('counts').innerHTML =
+    `<span class="cK">✓ Đã thuộc ${k}</span> · <span class="cR">↻ Cần ôn thêm ${r}</span> · Chưa phân loại ${n}`;
+}
+
+function mark(i, val){
+  if (marks[i] === val) delete marks[i]; else marks[i] = val;
+  save();
+  updateCounts();
+
+  const cur = order[pos];
+  applyFilter();
+
+  if (mode === 'grid'){ render(); return; }
+  if (order.length === 0){ render(); return; }
+
+  const at = order.indexOf(cur);
+  if (at === -1){ render(); }        // thẻ vừa phân loại đã bị bộ lọc ẩn đi
+  else { pos = at; go(1); }          // còn trong danh sách thì sang thẻ kế tiếp
+}
+
+function render(){
+  updateCounts();
+
+  if (order.length === 0){
+    stage.className = '';
+    stage.innerHTML = '<div class="empty">Không có thẻ nào trong mục này.</div>';
+    nav.classList.add('hidden');
+    progwrap.classList.add('hidden');
+    return;
+  }
+
+  if (mode === 'deck'){
+    stage.className = '';
+    stage.innerHTML = cardHTML(DATA.words[order[pos]], order[pos]);
+    nav.classList.remove('hidden');
+    progwrap.classList.remove('hidden');
+    countEl.textContent = (pos + 1) + ' / ' + order.length;
+    progEl.style.width = ((pos + 1) / order.length * 100) + '%';
+  } else {
+    stage.className = 'grid';
+    stage.innerHTML = order.map(i => cardHTML(DATA.words[i], i)).join('');
+    nav.classList.add('hidden');
+    progwrap.classList.add('hidden');
+  }
+  fitAll();
+  requestAnimationFrame(fitAll);
+}
+
+function go(d){
+  pos = (pos + d + order.length) % order.length;
+  render();
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+function flip(flipEl){
+  const inner = flipEl.querySelector('.inner');
+  inner.classList.toggle('flipped');
+  fit(flipEl);
+}
+
+/* ====================== sự kiện ====================== */
+stage.addEventListener('click', e => {
+  const sp = e.target.closest('.spk');
+  if (sp){ e.stopPropagation(); speak(sp.dataset.say, sp); return; }
+  const mk = e.target.closest('[data-mark]');
+  if (mk){
+    e.stopPropagation();
+    mark(parseInt(mk.closest('.flip').dataset.i, 10), mk.dataset.mark);
+    return;
+  }
+  const fl = e.target.closest('.flip');
+  if (fl) flip(fl);
+});
+
+document.getElementById('prev').onclick = () => go(-1);
+document.getElementById('next').onclick = () => go(1);
+
+document.getElementById('mode-deck').onclick = function(){
+  mode = 'deck'; this.classList.add('on');
+  document.getElementById('mode-grid').classList.remove('on');
+  render();
+};
+document.getElementById('mode-grid').onclick = function(){
+  mode = 'grid'; this.classList.add('on');
+  document.getElementById('mode-deck').classList.remove('on');
+  render();
+};
+document.getElementById('dir-zh').onclick = function(){
+  dir = 'zh'; this.classList.add('on');
+  document.getElementById('dir-vi').classList.remove('on');
+  render();
+};
+document.getElementById('dir-vi').onclick = function(){
+  dir = 'vi'; this.classList.add('on');
+  document.getElementById('dir-zh').classList.remove('on');
+  render();
+};
+document.getElementById('shuffle').onclick = () => {
+  for (let i = base.length - 1; i > 0; i--){
+    const j = Math.floor(Math.random() * (i + 1));
+    [base[i], base[j]] = [base[j], base[i]];
+  }
+  pos = 0; applyFilter(); render();
+};
+
+document.getElementById('reset').onclick = () => {
+  if (!Object.keys(marks).length) return;
+  if (!confirm('Xoá toàn bộ phân loại “đã thuộc / cần ôn thêm”?')) return;
+  marks = {}; save(); pos = 0; applyFilter(); render();
+};
+
+[['f-all','all'], ['f-new','new'], ['f-review','review'], ['f-known','known']].forEach(([id, val]) => {
+  document.getElementById(id).onclick = function(){
+    filter = val; pos = 0;
+    document.querySelectorAll('#f-all,#f-new,#f-review,#f-known').forEach(b => b.classList.remove('on'));
+    this.classList.add('on');
+    applyFilter(); render();
+  };
+});
+
+document.addEventListener('keydown', e => {
+  if (mode !== 'deck' || order.length === 0) return;
+  if (e.key === 'ArrowRight') go(1);
+  else if (e.key === 'ArrowLeft') go(-1);
+  else if (e.key === '1') mark(order[pos], 'known');
+  else if (e.key === '2') mark(order[pos], 'review');
+  else if (e.key === ' ' || e.key === 'Enter'){
+    e.preventDefault();
+    const fl = document.querySelector('.flip');
+    if (fl) flip(fl);
+  }
+});
+
+window.addEventListener('resize', fitAll);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
+window.addEventListener('load', fitAll);
+
+render();
+</script>
+<!-- CHAY-NET:dau -->
+<script src="../assets/chay-net.js" defer></script>
+<!-- CHAY-NET:cuoi -->
+</body>
+</html>
