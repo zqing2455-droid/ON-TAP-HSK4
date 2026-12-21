@@ -1,0 +1,675 @@
+{
+ "so": 15,
+ "han": "我去应聘了",
+ "sub": "37 từ mới",
+ "pool": [
+  {
+   "h": "应聘",
+   "p": "yìngpìn",
+   "v": "ứng tuyển, dự tuyển",
+   "hv": "ỨNG SÍNH",
+   "loai": "động từ"
+  },
+  {
+   "h": "招聘",
+   "p": "zhāopìn",
+   "v": "tuyển dụng, tuyển người",
+   "hv": "CHIÊU SÍNH",
+   "loai": "động từ"
+  },
+  {
+   "h": "考虑",
+   "p": "kǎolǜ",
+   "v": "cân nhắc, suy xét",
+   "hv": "KHẢO LỰ",
+   "loai": "động từ"
+  },
+  {
+   "h": "经历",
+   "p": "jīnglì",
+   "v": "những gì đã trải qua; trải qua",
+   "hv": "KINH LỊCH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "消息",
+   "p": "xiāoxi",
+   "v": "tin, tin tức (báo cho biết)",
+   "hv": "TIÊU TỨC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "期中",
+   "p": "qīzhōng",
+   "v": "giữa kì",
+   "hv": "KỲ TRUNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "医药",
+   "p": "yīyào",
+   "v": "y dược, thuốc men",
+   "hv": "Y DƯỢC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "实习",
+   "p": "shíxí",
+   "v": "thực tập",
+   "hv": "THỰC TẬP",
+   "loai": "động từ"
+  },
+  {
+   "h": "单位",
+   "p": "dānwèi",
+   "v": "cơ quan, nơi làm việc",
+   "hv": "ĐƠN VỊ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "毕业生",
+   "p": "bìyèshēng",
+   "v": "sinh viên, học sinh tốt nghiệp",
+   "hv": "TẤT NGHIỆP SINH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "报名",
+   "p": "bàomíng",
+   "v": "đăng kí, ghi danh",
+   "hv": "BÁO DANH",
+   "loai": "động từ"
+  },
+  {
+   "h": "面试",
+   "p": "miànshì",
+   "v": "phỏng vấn (tuyển người)",
+   "hv": "DIỆN THÍ",
+   "loai": "động từ"
+  },
+  {
+   "h": "由",
+   "p": "yóu",
+   "v": "do (ai làm)",
+   "hv": "DO",
+   "loai": "giới từ"
+  },
+  {
+   "h": "不论",
+   "p": "búlùn",
+   "v": "bất kể, dù",
+   "hv": "BẤT LUẬN",
+   "loai": "liên từ"
+  },
+  {
+   "h": "肯定",
+   "p": "kěndìng",
+   "v": "chắc chắn; dứt khoát",
+   "hv": "KHẲNG ĐỊNH",
+   "loai": "phó từ"
+  },
+  {
+   "h": "填写",
+   "p": "tiánxiě",
+   "v": "điền, viết vào",
+   "hv": "ĐIỀN TẢ",
+   "loai": "động từ"
+  },
+  {
+   "h": "笔试",
+   "p": "bǐshì",
+   "v": "thi viết",
+   "hv": "BÚT THÍ",
+   "loai": "động từ"
+  },
+  {
+   "h": "答",
+   "p": "dá",
+   "v": "trả lời, làm (bài)",
+   "hv": "ĐÁP",
+   "loai": "động từ"
+  },
+  {
+   "h": "部门",
+   "p": "bùmén",
+   "v": "bộ phận, phòng ban",
+   "hv": "BỘ MÔN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "负责人",
+   "p": "fùzérén",
+   "v": "người phụ trách",
+   "hv": "PHỤ TRÁCH NHÂN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "激动",
+   "p": "jīdòng",
+   "v": "xúc động mạnh, phấn khích",
+   "hv": "KÍCH ĐỘNG",
+   "loai": "tính từ"
+  },
+  {
+   "h": "扔",
+   "p": "rēng",
+   "v": "ném, quăng; vứt (bỏ)",
+   "hv": "NHƯNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "理发",
+   "p": "lǐfà",
+   "v": "cắt tóc",
+   "hv": "LÝ PHÁT",
+   "loai": "động từ"
+  },
+  {
+   "h": "能够",
+   "p": "nénggòu",
+   "v": "có thể, có khả năng (làm được)",
+   "hv": "NĂNG CẤU",
+   "loai": "trợ động từ"
+  },
+  {
+   "h": "短信",
+   "p": "duǎnxìn",
+   "v": "tin nhắn (SMS)",
+   "hv": "ĐOẢN TÍN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "镜子",
+   "p": "jìngzi",
+   "v": "gương",
+   "hv": "KÍNH TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "自我",
+   "p": "zìwǒ",
+   "v": "tự (mình), bản thân",
+   "hv": "TỰ NGÃ",
+   "loai": "đại từ"
+  },
+  {
+   "h": "运用",
+   "p": "yùnyòng",
+   "v": "vận dụng",
+   "hv": "VẬN DỤNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "规定",
+   "p": "guīdìng",
+   "v": "quy định",
+   "hv": "QUY ĐỊNH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "完全",
+   "p": "wánquán",
+   "v": "hoàn toàn, trọn vẹn",
+   "hv": "HOÀN TOÀN",
+   "loai": "phó từ"
+  },
+  {
+   "h": "不如",
+   "p": "bùrú",
+   "v": "không bằng; chi bằng",
+   "hv": "BẤT NHƯ",
+   "loai": "động từ"
+  },
+  {
+   "h": "职业",
+   "p": "zhíyè",
+   "v": "nghề nghiệp",
+   "hv": "CHỨC NGHIỆP",
+   "loai": "danh từ"
+  },
+  {
+   "h": "工厂",
+   "p": "gōngchǎng",
+   "v": "nhà máy, xưởng",
+   "hv": "CÔNG XƯỞNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "课堂",
+   "p": "kètáng",
+   "v": "lớp học, giờ học (trên lớp)",
+   "hv": "KHOÁ ĐƯỜNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "例如",
+   "p": "lìrú",
+   "v": "ví dụ như, chẳng hạn",
+   "hv": "LỆ NHƯ",
+   "loai": "động từ"
+  },
+  {
+   "h": "细节",
+   "p": "xìjié",
+   "v": "chi tiết",
+   "hv": "TẾ TIẾT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "答案",
+   "p": "dá’àn",
+   "v": "đáp án, câu trả lời",
+   "hv": "ĐÁP ÁN",
+   "loai": "danh từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "爸、妈，我＿＿成功了！",
+   "a": "应聘",
+   "o": [
+    "负责人",
+    "医药",
+    "自我"
+   ],
+   "p": "Bà, mā, wǒ yìngpìn chénggōng le!",
+   "v": "Bố mẹ ơi, con ứng tuyển thành công rồi!"
+  },
+  {
+   "q": "我们家附近的超市正在＿＿，你去问问吧。",
+   "a": "招聘",
+   "o": [
+    "单位",
+    "职业",
+    "负责人"
+   ],
+   "p": "Wǒmen jiā fùjìn de chāoshì zhèngzài zhāopìn, nǐ qù wènwèn ba.",
+   "v": "Siêu thị gần nhà mình đang tuyển người, em qua hỏi thử xem."
+  },
+  {
+   "q": "这件事太大了，让我再＿＿几天。",
+   "a": "考虑",
+   "o": [
+    "部门",
+    "镜子",
+    "肯定"
+   ],
+   "p": "Zhè jiàn shì tài dà le, ràng wǒ zài kǎolǜ jǐ tiān.",
+   "v": "Việc này lớn quá, cho tôi suy nghĩ thêm vài ngày."
+  },
+  {
+   "q": "我先介绍一下自己的学习＿＿。",
+   "a": "经历",
+   "o": [
+    "不如",
+    "招聘",
+    "考虑"
+   ],
+   "p": "Wǒ xiān jièshào yíxià zìjǐ de xuéxí jīnglì.",
+   "v": "Em xin giới thiệu trước về quá trình học tập của mình."
+  },
+  {
+   "q": "还没有＿＿，再等等吧。",
+   "a": "消息",
+   "o": [
+    "不如",
+    "面试",
+    "笔试"
+   ],
+   "p": "Hái méiyǒu xiāoxi, zài děngděng ba.",
+   "v": "Vẫn chưa có tin, đợi thêm chút nữa đi."
+  },
+  {
+   "q": "＿＿考试后就再也没见过你了。",
+   "a": "期中",
+   "o": [
+    "例如",
+    "填写",
+    "笔试"
+   ],
+   "p": "Qīzhōng kǎoshì hòu jiù zài yě méi jiànguo nǐ le.",
+   "v": "Từ sau kì thi giữa kì là không gặp lại cậu nữa."
+  },
+  {
+   "q": "我最近去一家＿＿公司应聘了。",
+   "a": "医药",
+   "o": [
+    "填写",
+    "答",
+    "扔"
+   ],
+   "p": "Wǒ zuìjìn qù yì jiā yīyào gōngsī yìngpìn le.",
+   "v": "Gần đây tớ đi ứng tuyển vào một công ty y dược."
+  },
+  {
+   "q": "你这么早就考虑＿＿了？",
+   "a": "实习",
+   "o": [
+    "答案",
+    "消息",
+    "肯定"
+   ],
+   "p": "Nǐ zhème zǎo jiù kǎolǜ shíxí le?",
+   "v": "Cậu nghĩ chuyện thực tập sớm thế cơ à?"
+  },
+  {
+   "q": "现在很多＿＿在招聘毕业生时，都很重视有没有实习经历。",
+   "a": "单位",
+   "o": [
+    "肯定",
+    "考虑",
+    "运用"
+   ],
+   "p": "Xiànzài hěn duō dānwèi zài zhāopìn bìyèshēng shí, dōu hěn zhòngshì yǒu méiyǒu shíxí jīnglì.",
+   "v": "Bây giờ nhiều nơi khi tuyển sinh viên tốt nghiệp đều rất coi trọng chuyện đã từng thực tập hay chưa."
+  },
+  {
+   "q": "很多单位招聘＿＿时，比较重视什么？",
+   "a": "毕业生",
+   "o": [
+    "面试",
+    "笔试",
+    "例如"
+   ],
+   "p": "Hěn duō dānwèi zhāopìn bìyèshēng shí, bǐjiào zhòngshì shénme?",
+   "v": "Nhiều nơi khi tuyển sinh viên tốt nghiệp thường coi trọng điều gì?"
+  },
+  {
+   "q": "HSK考试在网上＿＿就可以。",
+   "a": "报名",
+   "o": [
+    "肯定",
+    "医药",
+    "短信"
+   ],
+   "p": "HSK kǎoshì zài wǎngshàng bàomíng jiù kěyǐ.",
+   "v": "Thi HSK đăng kí trên mạng là được."
+  },
+  {
+   "q": "妈，我十点要去＿＿，结束以后给您打电话。",
+   "a": "面试",
+   "o": [
+    "激动",
+    "规定",
+    "经历"
+   ],
+   "p": "Mā, wǒ shí diǎn yào qù miànshì, jiéshù yǐhòu gěi nín dǎ diànhuà.",
+   "v": "Mẹ ơi, mười giờ con phải đi phỏng vấn, xong con gọi cho mẹ."
+  },
+  {
+   "q": "这件事＿＿我们部门负责。",
+   "a": "由",
+   "o": [
+    "短信",
+    "激动",
+    "考虑"
+   ],
+   "p": "Zhè jiàn shì yóu wǒmen bùmén fùzé.",
+   "v": "Việc này do bộ phận chúng tôi phụ trách."
+  },
+  {
+   "q": "＿＿你选哪家公司，我都支持你。",
+   "a": "不论",
+   "o": [
+    "理发",
+    "部门",
+    "工厂"
+   ],
+   "p": "Búlùn nǐ xuǎn nǎ jiā gōngsī, wǒ dōu zhīchí nǐ.",
+   "v": "Dù cậu chọn công ty nào, mình cũng ủng hộ cậu."
+  },
+  {
+   "q": "我很＿＿，是老师自己告诉我的。",
+   "a": "肯定",
+   "o": [
+    "能够",
+    "答案",
+    "填写"
+   ],
+   "p": "Wǒ hěn kěndìng, shì lǎoshī zìjǐ gàosu wǒ de.",
+   "v": "Mình rất chắc chắn, chính cô giáo nói với mình mà."
+  },
+  {
+   "q": "我先在网上报名，＿＿个人信息。",
+   "a": "填写",
+   "o": [
+    "自我",
+    "能够",
+    "完全"
+   ],
+   "p": "Wǒ xiān zài wǎngshàng bàomíng, tiánxiě gèrén xìnxī.",
+   "v": "Tớ đăng kí trên mạng trước, điền thông tin cá nhân."
+  },
+  {
+   "q": "＿＿都考些什么？",
+   "a": "笔试",
+   "o": [
+    "短信",
+    "单位",
+    "课堂"
+   ],
+   "p": "Bǐshì dōu kǎo xiē shénme?",
+   "v": "Thi viết thì thi những gì?"
+  },
+  {
+   "q": "看来你笔试＿＿得不错，那你面试得怎么样？",
+   "a": "答",
+   "o": [
+    "消息",
+    "自我",
+    "不论"
+   ],
+   "p": "Kànlái nǐ bǐshì dá de búcuò, nà nǐ miànshì de zěnmeyàng?",
+   "v": "Xem ra cậu làm bài thi viết tốt đấy, thế phỏng vấn thì sao?"
+  },
+  {
+   "q": "那天是由＿＿负责人来面试的，我有点儿紧张。",
+   "a": "部门",
+   "o": [
+    "报名",
+    "实习",
+    "扔"
+   ],
+   "p": "Nà tiān shì yóu bùmén fùzérén lái miànshì de, wǒ yǒu diǎnr jǐnzhāng.",
+   "v": "Hôm đó là người phụ trách bộ phận phỏng vấn, tớ hơi run."
+  },
+  {
+   "q": "您有什么问题，可以直接跟＿＿联系。",
+   "a": "负责人",
+   "o": [
+    "不如",
+    "招聘",
+    "不论"
+   ],
+   "p": "Nín yǒu shénme wèntí, kěyǐ zhíjiē gēn fùzérén liánxì.",
+   "v": "Anh có vấn đề gì thì có thể liên hệ thẳng với người phụ trách."
+  },
+  {
+   "q": "昨天我们队得了第一，大家＿＿得跳了起来。",
+   "a": "激动",
+   "o": [
+    "完全",
+    "消息",
+    "填写"
+   ],
+   "p": "Zuótiān wǒmen duì de le dìyī, dàjiā jīdòng de tiào le qǐlái.",
+   "v": "Hôm qua đội mình được giải nhất, mọi người phấn khích nhảy cẫng lên."
+  },
+  {
+   "q": "别＿＿，洗干净还能穿。",
+   "a": "扔",
+   "o": [
+    "课堂",
+    "激动",
+    "镜子"
+   ],
+   "p": "Bié rēng, xǐ gānjìng hái néng chuān.",
+   "v": "Đừng vứt, giặt sạch vẫn mặc được."
+  },
+  {
+   "q": "我要先去＿＿，我们十点见吧。",
+   "a": "理发",
+   "o": [
+    "镜子",
+    "完全",
+    "不论"
+   ],
+   "p": "Wǒ yào xiān qù lǐfà, wǒmen shí diǎn jiàn ba.",
+   "v": "Mình phải đi cắt tóc trước, mười giờ gặp nhé."
+  },
+  {
+   "q": "我希望＿＿去中国留学。",
+   "a": "能够",
+   "o": [
+    "完全",
+    "肯定",
+    "填写"
+   ],
+   "p": "Wǒ xīwàng nénggòu qù Zhōngguó liúxué.",
+   "v": "Em mong có thể sang Trung Quốc du học."
+  },
+  {
+   "q": "一天下午，李文突然收到一条＿＿，说他通过了面试。",
+   "a": "短信",
+   "o": [
+    "不论",
+    "肯定",
+    "实习"
+   ],
+   "p": "Yì tiān xiàwǔ, Lǐ Wén tūrán shōudào yì tiáo duǎnxìn, shuō tā tōngguò le miànshì.",
+   "v": "Một buổi chiều, Lý Văn bỗng nhận được một tin nhắn báo cậu đã qua vòng phỏng vấn."
+  },
+  {
+   "q": "他还打算在＿＿前把自我介绍练一练。",
+   "a": "镜子",
+   "o": [
+    "例如",
+    "填写",
+    "完全"
+   ],
+   "p": "Tā hái dǎsuan zài jìngzi qián bǎ zìwǒ jièshào liàn yi liàn.",
+   "v": "Cậu còn định đứng trước gương tập phần tự giới thiệu."
+  },
+  {
+   "q": "李文打算在镜子前把＿＿介绍练一练。",
+   "a": "自我",
+   "o": [
+    "经历",
+    "例如",
+    "课堂"
+   ],
+   "p": "Lǐ Wén dǎsuan zài jìngzi qián bǎ zìwǒ jièshào liàn yi liàn.",
+   "v": "Lý Văn định đứng trước gương tập phần tự giới thiệu."
+  },
+  {
+   "q": "他希望不仅能够＿＿专业知识完成任务，还能够积累更多经验。",
+   "a": "运用",
+   "o": [
+    "负责人",
+    "毕业生",
+    "肯定"
+   ],
+   "p": "Tā xīwàng bùjǐn nénggòu yùnyòng zhuānyè zhīshi wánchéng rènwu, hái nénggòu jīlěi gèng duō jīngyàn.",
+   "v": "Cậu hi vọng không những vận dụng được kiến thức chuyên ngành để hoàn thành nhiệm vụ mà còn tích luỹ thêm kinh nghiệm."
+  },
+  {
+   "q": "图书馆有＿＿，不能在里边吃东西。",
+   "a": "规定",
+   "o": [
+    "理发",
+    "扔",
+    "招聘"
+   ],
+   "p": "Túshūguǎn yǒu guīdìng, bù néng zài lǐbian chī dōngxi.",
+   "v": "Thư viện có quy định, không được ăn uống bên trong."
+  },
+  {
+   "q": "我＿＿同意您的看法。",
+   "a": "完全",
+   "o": [
+    "面试",
+    "课堂",
+    "规定"
+   ],
+   "p": "Wǒ wánquán tóngyì nín de kànfǎ.",
+   "v": "Em hoàn toàn đồng ý với ý kiến của anh."
+  },
+  {
+   "q": "天气这么好，＿＿去公园散散步吧。",
+   "a": "不如",
+   "o": [
+    "毕业生",
+    "职业",
+    "单位"
+   ],
+   "p": "Tiānqì zhème hǎo, bùrú qù gōngyuán sànsan bù ba.",
+   "v": "Trời đẹp thế này, chi bằng ra công viên đi dạo đi."
+  },
+  {
+   "q": "我的＿＿是护士。",
+   "a": "职业",
+   "o": [
+    "考虑",
+    "激动",
+    "不论"
+   ],
+   "p": "Wǒ de zhíyè shì hùshi.",
+   "v": "Nghề của tôi là y tá."
+  },
+  {
+   "q": "实习的地方有公司、＿＿，也有学校和医院。",
+   "a": "工厂",
+   "o": [
+    "理发",
+    "招聘",
+    "报名"
+   ],
+   "p": "Shíxí de dìfang yǒu gōngsī, gōngchǎng, yě yǒu xuéxiào hé yīyuàn.",
+   "v": "Nơi thực tập có công ty, nhà máy, cũng có trường học và bệnh viện."
+  },
+  {
+   "q": "＿＿上学到的知识和实际工作并不完全一样。",
+   "a": "课堂",
+   "o": [
+    "肯定",
+    "由",
+    "自我"
+   ],
+   "p": "Kètáng shang xuédào de zhīshi hé shíjì gōngzuò bìng bù wánquán yíyàng.",
+   "v": "Kiến thức học trên lớp và công việc thực tế không hẳn giống nhau."
+  },
+  {
+   "q": "＿＿：有些事情，在课本上学不如自己做一遍。",
+   "a": "例如",
+   "o": [
+    "镜子",
+    "单位",
+    "自我"
+   ],
+   "p": "Lìrú: yǒuxiē shìqing, zài kèběn shang xué bùrú zìjǐ zuò yí biàn.",
+   "v": "Chẳng hạn: có những việc học trong sách không bằng tự tay làm một lần."
+  },
+  {
+   "q": "只有在做的时候，才会发现有很多＿＿需要注意。",
+   "a": "细节",
+   "o": [
+    "报名",
+    "不论",
+    "由"
+   ],
+   "p": "Zhǐyǒu zài zuò de shíhou, cái huì fāxiàn yǒu hěn duō xìjié xūyào zhùyì.",
+   "v": "Chỉ khi bắt tay vào làm mới thấy có nhiều chi tiết phải để ý."
+  },
+  {
+   "q": "还有一些问题，在书上找不到＿＿。",
+   "a": "答案",
+   "o": [
+    "不论",
+    "理发",
+    "扔"
+   ],
+   "p": "Háiyǒu yìxiē wèntí, zài shū shang zhǎo bu dào dá’àn.",
+   "v": "Còn một số vấn đề không tìm được lời giải trong sách."
+  }
+ ]
+}

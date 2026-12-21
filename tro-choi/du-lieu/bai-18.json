@@ -1,0 +1,711 @@
+{
+ "so": 18,
+ "han": "科技改变生活",
+ "sub": "39 từ mới",
+ "pool": [
+  {
+   "h": "猜",
+   "p": "cāi",
+   "v": "đoán",
+   "hv": "SAI",
+   "loai": "động từ"
+  },
+  {
+   "h": "共享单车",
+   "p": "gòngxiǎng dānchē",
+   "v": "xe đạp dùng chung, xe đạp công cộng",
+   "hv": "CỘNG HƯỞNG ĐƠN XA",
+   "loai": "danh từ"
+  },
+  {
+   "h": "对",
+   "p": "duì",
+   "v": "hướng vào, chĩa vào, quay về phía",
+   "hv": "ĐỐI",
+   "loai": "động từ"
+  },
+  {
+   "h": "说明",
+   "p": "shuōmíng",
+   "v": "bản hướng dẫn; nói rõ, trình bày rõ",
+   "hv": "THUYẾT MINH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "办事",
+   "p": "bànshì",
+   "v": "làm việc, lo việc (giải quyết một việc cụ thể)",
+   "hv": "BIỆN SỰ",
+   "loai": "động từ"
+  },
+  {
+   "h": "出口",
+   "p": "chūkǒu",
+   "v": "lối ra, cửa ra",
+   "hv": "XUẤT KHẨU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "推",
+   "p": "tuī",
+   "v": "đẩy; dắt (xe)",
+   "hv": "THÔI",
+   "loai": "động từ"
+  },
+  {
+   "h": "二维码",
+   "p": "èrwéimǎ",
+   "v": "mã QR",
+   "hv": "NHỊ DUY MÃ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "注册",
+   "p": "zhùcè",
+   "v": "đăng kí (tài khoản, tên)",
+   "hv": "CHÚ SÁCH",
+   "loai": "động từ"
+  },
+  {
+   "h": "费用",
+   "p": "fèiyong",
+   "v": "chi phí, khoản tiền phải trả",
+   "hv": "PHÍ DỤNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "差点儿",
+   "p": "chàdiǎnr",
+   "v": "suýt nữa, suýt",
+   "hv": "SAI ĐIỂM NHI",
+   "loai": "phó từ"
+  },
+  {
+   "h": "拍",
+   "p": "pāi",
+   "v": "chụp (ảnh), quay (video, phim)",
+   "hv": "PHÁCH",
+   "loai": "động từ"
+  },
+  {
+   "h": "讨论",
+   "p": "tǎolùn",
+   "v": "thảo luận",
+   "hv": "THẢO LUẬN",
+   "loai": "động từ"
+  },
+  {
+   "h": "互联网",
+   "p": "hùliánwǎng",
+   "v": "Internet, mạng Internet",
+   "hv": "HỖ LIÊN VÕNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "各个",
+   "p": "gègè",
+   "v": "các, từng… một",
+   "hv": "CÁC CÁ",
+   "loai": "đại từ"
+  },
+  {
+   "h": "小组",
+   "p": "xiǎozǔ",
+   "v": "nhóm nhỏ, tổ",
+   "hv": "TIỂU TỔ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "演",
+   "p": "yǎn",
+   "v": "diễn, đóng (vai)",
+   "hv": "DIỄN",
+   "loai": "động từ"
+  },
+  {
+   "h": "厨师",
+   "p": "chúshī",
+   "v": "đầu bếp",
+   "hv": "TRÙ SƯ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "各地",
+   "p": "gèdì",
+   "v": "các nơi, khắp nơi",
+   "hv": "CÁC ĐỊA",
+   "loai": "danh từ"
+  },
+  {
+   "h": "著名",
+   "p": "zhùmíng",
+   "v": "nổi tiếng (trang trọng)",
+   "hv": "TRỨ DANH",
+   "loai": "tính từ"
+  },
+  {
+   "h": "小吃",
+   "p": "xiǎochī",
+   "v": "món ăn vặt, món ăn đường phố",
+   "hv": "TIỂU NGẬT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "点赞",
+   "p": "diǎnzàn",
+   "v": "bấm thích, thả tim",
+   "hv": "ĐIỂM TÁN",
+   "loai": "động từ"
+  },
+  {
+   "h": "上门",
+   "p": "shàngmén",
+   "v": "đến tận nhà",
+   "hv": "THƯỢNG MÔN",
+   "loai": "động từ"
+  },
+  {
+   "h": "到底",
+   "p": "dàodǐ",
+   "v": "rốt cuộc, cuối cùng là",
+   "hv": "ĐÁO ĐỂ",
+   "loai": "phó từ"
+  },
+  {
+   "h": "仅",
+   "p": "jǐn",
+   "v": "chỉ, vỏn vẹn",
+   "hv": "CẬN",
+   "loai": "phó từ"
+  },
+  {
+   "h": "推出",
+   "p": "tuīchū",
+   "v": "tung ra, cho ra mắt",
+   "hv": "THÔI XUẤT",
+   "loai": "động từ"
+  },
+  {
+   "h": "AI眼镜",
+   "p": "AI yǎnjìng",
+   "v": "kính AI, kính thông minh",
+   "hv": "AI NHÃN KÍNH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "3D打印机",
+   "p": "3D dǎyìnjī",
+   "v": "máy in 3D",
+   "hv": "3D ĐẢ ẤN CƠ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "多样",
+   "p": "duōyàng",
+   "v": "đa dạng",
+   "hv": "ĐA DẠNG",
+   "loai": "tính từ"
+  },
+  {
+   "h": "预约",
+   "p": "yùyuē",
+   "v": "đặt lịch hẹn trước",
+   "hv": "DỰ ƯỚC",
+   "loai": "động từ"
+  },
+  {
+   "h": "然而",
+   "p": "rán’ér",
+   "v": "tuy nhiên, thế nhưng",
+   "hv": "NHIÊN NHI",
+   "loai": "liên từ"
+  },
+  {
+   "h": "不必",
+   "p": "búbì",
+   "v": "không cần, khỏi phải",
+   "hv": "BẤT TẤT",
+   "loai": "phó từ"
+  },
+  {
+   "h": "按",
+   "p": "àn",
+   "v": "theo, dựa theo; ấn, bấm",
+   "hv": "ÁN",
+   "loai": "giới từ"
+  },
+  {
+   "h": "现有",
+   "p": "xiànyǒu",
+   "v": "hiện có, đang có sẵn",
+   "hv": "HIỆN HỮU",
+   "loai": "tính từ"
+  },
+  {
+   "h": "取",
+   "p": "qǔ",
+   "v": "lấy (về), nhận",
+   "hv": "THỦ",
+   "loai": "động từ"
+  },
+  {
+   "h": "原因",
+   "p": "yuányīn",
+   "v": "nguyên nhân, lí do",
+   "hv": "NGUYÊN NHÂN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "亲戚",
+   "p": "qīnqi",
+   "v": "họ hàng, bà con",
+   "hv": "THÂN THÍCH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "提出",
+   "p": "tíchū",
+   "v": "nêu ra, đưa ra (ý kiến, yêu cầu)",
+   "hv": "ĐỀ XUẤT",
+   "loai": "động từ"
+  },
+  {
+   "h": "大大",
+   "p": "dàdà",
+   "v": "rất nhiều, đáng kể",
+   "hv": "ĐẠI ĐẠI",
+   "loai": "phó từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "我＿＿是两百块，对不对？",
+   "a": "猜",
+   "o": [
+    "费用",
+    "出口",
+    "不必"
+   ],
+   "p": "Wǒ cāi shì liǎngbǎi kuài, duì búduì?",
+   "v": "Tôi đoán là hai trăm tệ, đúng không?"
+  },
+  {
+   "q": "没有公交车了，我骑＿＿回家。",
+   "a": "共享单车",
+   "o": [
+    "然而",
+    "上门",
+    "预约"
+   ],
+   "p": "Méiyǒu gōngjiāochē le, wǒ qí gòngxiǎng dānchē huíjiā.",
+   "v": "Hết xe buýt rồi, tôi đạp xe đạp công cộng về nhà."
+  },
+  {
+   "q": "大家＿＿着手机笑一笑！",
+   "a": "对",
+   "o": [
+    "到底",
+    "仅",
+    "厨师"
+   ],
+   "p": "Dàjiā duìzhe shǒujī xiào yi xiào!",
+   "v": "Mọi người nhìn vào điện thoại cười lên nào!"
+  },
+  {
+   "q": "对不起，我来晚了，我向您＿＿一下原因。",
+   "a": "说明",
+   "o": [
+    "著名",
+    "上门",
+    "猜"
+   ],
+   "p": "Duìbùqǐ, wǒ lái wǎn le, wǒ xiàng nín shuōmíng yíxià yuányīn.",
+   "v": "Xin lỗi, em đến muộn, em xin trình bày rõ lý do với anh."
+  },
+  {
+   "q": "我在银行＿＿呢，一个小时以后见吧。",
+   "a": "办事",
+   "o": [
+    "著名",
+    "仅",
+    "共享单车"
+   ],
+   "p": "Wǒ zài yínháng bànshì ne, yí gè xiǎoshí yǐhòu jiàn ba.",
+   "v": "Tôi đang làm thủ tục ở ngân hàng, một tiếng nữa gặp nhé."
+  },
+  {
+   "q": "快到那边那个＿＿时又推了一小段。",
+   "a": "出口",
+   "o": [
+    "拍",
+    "讨论",
+    "著名"
+   ],
+   "p": "Kuài dào nàbiān nàge chūkǒu shí yòu tuī le yì xiǎo duàn.",
+   "v": "Gần đến lối ra đằng kia thì tớ lại dắt xe thêm một đoạn ngắn."
+  },
+  {
+   "q": "快到那边那个出口时又＿＿了一小段。",
+   "a": "推",
+   "o": [
+    "各地",
+    "说明",
+    "小吃"
+   ],
+   "p": "Kuài dào nàbiān nàge chūkǒu shí yòu tuī le yì xiǎo duàn.",
+   "v": "Gần đến lối ra đằng kia thì tớ lại dắt xe thêm một đoạn ngắn."
+  },
+  {
+   "q": "对着共享单车上的＿＿扫一下，在App上完成注册就可以了。",
+   "a": "二维码",
+   "o": [
+    "各个",
+    "取",
+    "仅"
+   ],
+   "p": "Duìzhe gòngxiǎng dānchē shàng de èrwéimǎ sǎo yíxià, zài App shàng wánchéng zhùcè jiù kěyǐ le.",
+   "v": "Hướng vào mã QR trên xe quét một cái, đăng kí xong trên App là được."
+  },
+  {
+   "q": "在App上完成＿＿就可以了。",
+   "a": "注册",
+   "o": [
+    "原因",
+    "然而",
+    "出口"
+   ],
+   "p": "Zài App shàng wánchéng zhùcè jiù kěyǐ le.",
+   "v": "Đăng kí xong trên App là được."
+  },
+  {
+   "q": "怎么使用、＿＿标准什么的App上都有说明。",
+   "a": "费用",
+   "o": [
+    "现有",
+    "对",
+    "到底"
+   ],
+   "p": "Zěnme shǐyòng, fèiyong biāozhǔn shénme de App shàng dōu yǒu shuōmíng.",
+   "v": "Cách dùng, mức phí… trên App đều có hướng dẫn."
+  },
+  {
+   "q": "我今天起晚了，＿＿迟到。",
+   "a": "差点儿",
+   "o": [
+    "共享单车",
+    "点赞",
+    "对"
+   ],
+   "p": "Wǒ jīntiān qǐ wǎn le, chàdiǎnr chídào.",
+   "v": "Hôm nay mình dậy muộn, suýt nữa thì đến trễ."
+  },
+  {
+   "q": "您好，可以帮我们＿＿一张照片吗？",
+   "a": "拍",
+   "o": [
+    "二维码",
+    "到底",
+    "共享单车"
+   ],
+   "p": "Nínhǎo, kěyǐ bāng wǒmen pāi yì zhāng zhàopiān ma?",
+   "v": "Chào anh, anh chụp giúp bọn em một tấm ảnh được không?"
+  },
+  {
+   "q": "这道题有点儿难，我们一起＿＿一下吧。",
+   "a": "讨论",
+   "o": [
+    "著名",
+    "大大",
+    "不必"
+   ],
+   "p": "Zhè dào tí yǒudiǎnr nán, wǒmen yìqǐ tǎolùn yíxià ba.",
+   "v": "Bài này hơi khó, chúng mình cùng thảo luận một chút nhé."
+  },
+  {
+   "q": "爷爷，我是通过＿＿工作的。",
+   "a": "互联网",
+   "o": [
+    "仅",
+    "提出",
+    "然而"
+   ],
+   "p": "Yéye, wǒ shì tōngguò hùliánwǎng gōngzuò de.",
+   "v": "Ông ơi, cháu làm việc qua mạng Internet ạ."
+  },
+  {
+   "q": "老师叫＿＿小组拍个短视频，介绍中国美食。",
+   "a": "各个",
+   "o": [
+    "讨论",
+    "说明",
+    "AI眼镜"
+   ],
+   "p": "Lǎoshī jiào gègè xiǎozǔ pāi gè duǎn shìpín, jièshào Zhōngguó měishí.",
+   "v": "Cô bảo các nhóm quay một video ngắn giới thiệu món ngon Trung Quốc."
+  },
+  {
+   "q": "我们＿＿讨论后决定，由AI小语演厨师。",
+   "a": "小组",
+   "o": [
+    "猜",
+    "注册",
+    "推"
+   ],
+   "p": "Wǒmen xiǎozǔ tǎolùn hòu juédìng, yóu AI Xiǎoyǔ yǎn chúshī.",
+   "v": "Nhóm tớ thảo luận xong quyết định để AI Tiểu Ngữ đóng vai đầu bếp."
+  },
+  {
+   "q": "由AI小语＿＿厨师，做出中国各地的著名小吃。",
+   "a": "演",
+   "o": [
+    "大大",
+    "原因",
+    "到底"
+   ],
+   "p": "Yóu AI Xiǎoyǔ yǎn chúshī, zuòchū Zhōngguó gèdì de zhùmíng xiǎochī.",
+   "v": "Để AI Tiểu Ngữ đóng vai đầu bếp, làm ra các món ăn vặt nổi tiếng khắp Trung Quốc."
+  },
+  {
+   "q": "由AI小语演＿＿，做出中国各地的著名小吃。",
+   "a": "厨师",
+   "o": [
+    "讨论",
+    "大大",
+    "到底"
+   ],
+   "p": "Yóu AI Xiǎoyǔ yǎn chúshī, zuòchū Zhōngguó gèdì de zhùmíng xiǎochī.",
+   "v": "Để AI Tiểu Ngữ đóng vai đầu bếp, làm ra các món ăn vặt nổi tiếng khắp Trung Quốc."
+  },
+  {
+   "q": "让小语带大家到中国＿＿走一走、看一看。",
+   "a": "各地",
+   "o": [
+    "注册",
+    "仅",
+    "现有"
+   ],
+   "p": "Ràng Xiǎoyǔ dài dàjiā dào Zhōngguó gèdì zǒu yi zǒu, kàn yi kàn.",
+   "v": "Để Tiểu Ngữ đưa mọi người đi đây đi đó khắp Trung Quốc."
+  },
+  {
+   "q": "做出中国各地的＿＿小吃。",
+   "a": "著名",
+   "o": [
+    "原因",
+    "按",
+    "厨师"
+   ],
+   "p": "Zuòchū Zhōngguó gèdì de zhùmíng xiǎochī.",
+   "v": "Làm ra các món ăn vặt nổi tiếng khắp Trung Quốc."
+  },
+  {
+   "q": "视频里，小语做的＿＿丰富多样，看起来好吃极了。",
+   "a": "小吃",
+   "o": [
+    "办事",
+    "不必",
+    "拍"
+   ],
+   "p": "Shìpín lǐ, Xiǎoyǔ zuò de xiǎochī fēngfù duōyàng, kàn qǐlái hǎochī jíle.",
+   "v": "Trong video, các món ăn vặt Tiểu Ngữ làm rất phong phú, trông ngon cực kì."
+  },
+  {
+   "q": "后来这个视频让我同学放到了互联网上，很多人都来＿＿。",
+   "a": "点赞",
+   "o": [
+    "厨师",
+    "著名",
+    "不必"
+   ],
+   "p": "Hòulái zhège shìpín ràng wǒ tóngxué fàngdào le hùliánwǎng shàng, hěn duō rén dōu lái diǎnzàn.",
+   "v": "Sau đó video này được bạn tớ đăng lên mạng, rất nhiều người vào thả tim."
+  },
+  {
+   "q": "您好，我家的空调坏了，你们可以＿＿修理吗？",
+   "a": "上门",
+   "o": [
+    "著名",
+    "现有",
+    "AI眼镜"
+   ],
+   "p": "Nínhǎo, wǒ jiā de kōngtiáo huài le, nǐmen kěyǐ shàngmén xiūlǐ ma?",
+   "v": "Chào anh, điều hoà nhà tôi hỏng rồi, bên anh có thể đến tận nhà sửa không?"
+  },
+  {
+   "q": "你＿＿几点来啊？",
+   "a": "到底",
+   "o": [
+    "互联网",
+    "办事",
+    "然而"
+   ],
+   "p": "Nǐ dàodǐ jǐ diǎn lái a?",
+   "v": "Rốt cuộc mấy giờ cậu đến hả?"
+  },
+  {
+   "q": "从地铁站出来，＿＿用两分钟就能走到我们店。",
+   "a": "仅",
+   "o": [
+    "推",
+    "注册",
+    "共享单车"
+   ],
+   "p": "Cóng dìtiě zhàn chūlái, jǐn yòng liǎng fēnzhōng jiù néng zǒudào wǒmen diàn.",
+   "v": "Từ ga tàu điện ngầm ra, chỉ mất hai phút là đi bộ tới cửa hàng chúng tôi."
+  },
+  {
+   "q": "那家店新＿＿了一种奶茶，我们去尝尝吧。",
+   "a": "推出",
+   "o": [
+    "按",
+    "出口",
+    "现有"
+   ],
+   "p": "Nà jiā diàn xīn tuīchū le yì zhǒng nǎichá, wǒmen qù chángcháng ba.",
+   "v": "Quán đó mới ra một loại trà sữa, mình đi nếm thử đi."
+  },
+  {
+   "q": "三人从共享单车聊到＿＿和3D打印机。",
+   "a": "AI眼镜",
+   "o": [
+    "办事",
+    "各个",
+    "多样"
+   ],
+   "p": "Sān rén cóng gòngxiǎng dānchē liáodào AI yǎnjìng hé 3D dǎyìnjī.",
+   "v": "Ba người từ chuyện xe đạp công cộng nói sang kính AI và máy in 3D."
+  },
+  {
+   "q": "三人从共享单车聊到AI眼镜和＿＿。",
+   "a": "3D打印机",
+   "o": [
+    "办事",
+    "各个",
+    "多样"
+   ],
+   "p": "Sān rén cóng gòngxiǎng dānchē liáodào AI yǎnjìng hé 3D dǎyìnjī.",
+   "v": "Ba người từ chuyện xe đạp công cộng nói sang kính AI và máy in 3D."
+  },
+  {
+   "q": "视频里，小语做的小吃丰富＿＿，看起来好吃极了。",
+   "a": "多样",
+   "o": [
+    "办事",
+    "厨师",
+    "不必"
+   ],
+   "p": "Shìpín lǐ, Xiǎoyǔ zuò de xiǎochī fēngfù duōyàng, kàn qǐlái hǎochī jíle.",
+   "v": "Trong video, các món ăn vặt Tiểu Ngữ làm rất phong phú, trông ngon cực kì."
+  },
+  {
+   "q": "您好，我想＿＿明天下午三点理发。",
+   "a": "预约",
+   "o": [
+    "多样",
+    "互联网",
+    "亲戚"
+   ],
+   "p": "Nínhǎo, wǒ xiǎng yùyuē míngtiān xiàwǔ sān diǎn lǐfà.",
+   "v": "Chào chị, tôi muốn đặt lịch cắt tóc lúc ba giờ chiều mai."
+  },
+  {
+   "q": "我复习了一个月，＿＿考得不太好。",
+   "a": "然而",
+   "o": [
+    "出口",
+    "对",
+    "二维码"
+   ],
+   "p": "Wǒ fùxí le yí gè yuè, rán’ér kǎo de bú tài hǎo.",
+   "v": "Tôi ôn bài cả tháng, thế nhưng thi không tốt lắm."
+  },
+  {
+   "q": "＿＿给我钱了，是我请你的。",
+   "a": "不必",
+   "o": [
+    "猜",
+    "注册",
+    "著名"
+   ],
+   "p": "Búbì gěi wǒ qián le, shì wǒ qǐng nǐ de.",
+   "v": "Không cần đưa tiền mình đâu, mình mời cậu mà."
+  },
+  {
+   "q": "你＿＿一下“5”就可以了。",
+   "a": "按",
+   "o": [
+    "AI眼镜",
+    "上门",
+    "点赞"
+   ],
+   "p": "Nǐ àn yíxià “5” jiù kěyǐ le.",
+   "v": "Cậu bấm số “5” là được."
+  },
+  {
+   "q": "经理，＿＿的椅子不够，还要再借十把。",
+   "a": "现有",
+   "o": [
+    "小吃",
+    "不必",
+    "出口"
+   ],
+   "p": "Jīnglǐ, xiànyǒu de yǐzi búgòu, háiyào zài jiè shí bǎ.",
+   "v": "Giám đốc ơi, số ghế hiện có không đủ, phải mượn thêm mười cái."
+  },
+  {
+   "q": "服务内容有上门做饭、照顾小动物、＿＿东西等。",
+   "a": "取",
+   "o": [
+    "大大",
+    "小吃",
+    "按"
+   ],
+   "p": "Fúwù nèiróng yǒu shàngmén zuòfàn, zhàogù xiǎo dòngwù, qǔ dōngxi děng.",
+   "v": "Nội dung dịch vụ gồm đến nhà nấu ăn, chăm sóc thú nhỏ, lấy đồ…"
+  },
+  {
+   "q": "由于工作等＿＿，她需要经常出差。",
+   "a": "原因",
+   "o": [
+    "预约",
+    "差点儿",
+    "点赞"
+   ],
+   "p": "Yóuyú gōngzuò děng yuányīn, tā xūyào jīngcháng chūchāi.",
+   "v": "Vì công việc và các lí do khác, chị phải đi công tác thường xuyên."
+  },
+  {
+   "q": "她觉得方便多了，不必再找＿＿帮忙。",
+   "a": "亲戚",
+   "o": [
+    "办事",
+    "取",
+    "讨论"
+   ],
+   "p": "Tā juéde fāngbiàn duō le, búbì zài zhǎo qīnqi bāngmáng.",
+   "v": "Chị thấy tiện hơn nhiều, không phải nhờ họ hàng giúp nữa."
+  },
+  {
+   "q": "服务人员就会按她＿＿的要求上门照顾小猫。",
+   "a": "提出",
+   "o": [
+    "互联网",
+    "厨师",
+    "仅"
+   ],
+   "p": "Fúwù rényuán jiù huì àn tā tíchū de yāoqiú shàngmén zhàogù xiǎo māo.",
+   "v": "Nhân viên sẽ đến nhà chăm mèo theo yêu cầu chị đưa ra."
+  },
+  {
+   "q": "＿＿减轻了她的压力，赵女士也特别满意。",
+   "a": "大大",
+   "o": [
+    "小吃",
+    "说明",
+    "演"
+   ],
+   "p": "Dàdà jiǎnqīng le tā de yālì, Zhào nǚshì yě tèbié mǎnyì.",
+   "v": "Giảm hẳn áp lực cho chị, chị Triệu cũng rất hài lòng."
+  }
+ ]
+}

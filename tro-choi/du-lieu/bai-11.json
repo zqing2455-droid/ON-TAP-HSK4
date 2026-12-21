@@ -1,0 +1,747 @@
+{
+ "so": 11,
+ "han": "活到老学到老",
+ "sub": "41 từ mới",
+ "pool": [
+  {
+   "h": "即使",
+   "p": "jíshǐ",
+   "v": "dù cho, cho dù (… thì vẫn …)",
+   "hv": "TỨC SỬ",
+   "loai": "liên từ"
+  },
+  {
+   "h": "丰富",
+   "p": "fēngfù",
+   "v": "phong phú, dồi dào",
+   "hv": "PHONG PHÚ",
+   "loai": "tính từ"
+  },
+  {
+   "h": "羡慕",
+   "p": "xiànmù",
+   "v": "ao ước, thích (được như người khác)",
+   "hv": "TIỆN MỘ",
+   "loai": "động từ"
+  },
+  {
+   "h": "无聊",
+   "p": "wúliáo",
+   "v": "chán, buồn tẻ; vô vị",
+   "hv": "VÔ LIÊU",
+   "loai": "tính từ"
+  },
+  {
+   "h": "老年",
+   "p": "lǎonián",
+   "v": "tuổi già, (người) cao tuổi",
+   "hv": "LÃO NIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "散步",
+   "p": "sànbù",
+   "v": "đi dạo, tản bộ",
+   "hv": "TẢN BỘ",
+   "loai": "động từ"
+  },
+  {
+   "h": "活",
+   "p": "huó",
+   "v": "sống; sống động, linh hoạt; việc (phải làm)",
+   "hv": "HOẠT",
+   "loai": "động từ"
+  },
+  {
+   "h": "继续",
+   "p": "jìxù",
+   "v": "tiếp tục",
+   "hv": "KẾ TỤC",
+   "loai": "động từ"
+  },
+  {
+   "h": "网友",
+   "p": "wǎngyǒu",
+   "v": "bạn trên mạng; cư dân mạng",
+   "hv": "VÕNG HỮU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "线上",
+   "p": "xiànshàng",
+   "v": "trực tuyến, online",
+   "hv": "TUYẾN THƯỢNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "资料",
+   "p": "zīliào",
+   "v": "tài liệu, tư liệu",
+   "hv": "TƯ LIỆU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "自学",
+   "p": "zìxué",
+   "v": "tự học (không có thầy)",
+   "hv": "TỰ HỌC",
+   "loai": "động từ"
+  },
+  {
+   "h": "获取",
+   "p": "huòqǔ",
+   "v": "thu nhận, lấy được (thông tin, kiến thức)",
+   "hv": "HOẠCH THỦ",
+   "loai": "động từ"
+  },
+  {
+   "h": "数字",
+   "p": "shùzì",
+   "v": "kỹ thuật số; con số, chữ số",
+   "hv": "SỐ TỰ",
+   "loai": "tính từ"
+  },
+  {
+   "h": "点名",
+   "p": "diǎnmíng",
+   "v": "điểm danh",
+   "hv": "ĐIỂM DANH",
+   "loai": "động từ"
+  },
+  {
+   "h": "教授",
+   "p": "jiàoshòu",
+   "v": "giáo sư",
+   "hv": "GIÁO THỤ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "线下",
+   "p": "xiànxià",
+   "v": "trực tiếp, offline",
+   "hv": "TUYẾN HẠ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "视频",
+   "p": "shìpín",
+   "v": "video",
+   "hv": "THỊ TẦN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "记录",
+   "p": "jìlù",
+   "v": "bản ghi, ghi chép",
+   "hv": "KÝ LỤC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "口语",
+   "p": "kǒuyǔ",
+   "v": "khẩu ngữ, kỹ năng nói",
+   "hv": "KHẨU NGỮ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "科技",
+   "p": "kējì",
+   "v": "khoa học công nghệ",
+   "hv": "KHOA KỸ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "打招呼",
+   "p": "dǎ zhāohu",
+   "v": "chào hỏi",
+   "hv": "ĐẢ CHIÊU HÔ",
+   "loai": "cụm cố định"
+  },
+  {
+   "h": "成功",
+   "p": "chénggōng",
+   "v": "thành công",
+   "hv": "THÀNH CÔNG",
+   "loai": "tính từ"
+  },
+  {
+   "h": "目的",
+   "p": "mùdì",
+   "v": "mục đích",
+   "hv": "MỤC ĐÍCH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "养成",
+   "p": "yǎngchéng",
+   "v": "tạo thành, rèn được (thói quen)",
+   "hv": "DƯỠNG THÀNH",
+   "loai": "động từ"
+  },
+  {
+   "h": "留",
+   "p": "liú",
+   "v": "để dành, chừa lại; ở lại",
+   "hv": "LƯU",
+   "loai": "động từ"
+  },
+  {
+   "h": "礼貌",
+   "p": "lǐmào",
+   "v": "lễ phép, lịch sự",
+   "hv": "LỄ MẠO",
+   "loai": "danh từ"
+  },
+  {
+   "h": "家长",
+   "p": "jiāzhǎng",
+   "v": "phụ huynh",
+   "hv": "GIA TRƯỞNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "分数",
+   "p": "fēnshù",
+   "v": "điểm số",
+   "hv": "PHÂN SỐ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "做法",
+   "p": "zuòfǎ",
+   "v": "cách làm",
+   "hv": "TỐ PHÁP",
+   "loai": "danh từ"
+  },
+  {
+   "h": "棒",
+   "p": "bàng",
+   "v": "giỏi, tuyệt",
+   "hv": "BỔNG",
+   "loai": "tính từ"
+  },
+  {
+   "h": "重新",
+   "p": "chóngxīn",
+   "v": "lại từ đầu",
+   "hv": "TRÙNG TÂN",
+   "loai": "phó từ"
+  },
+  {
+   "h": "仍",
+   "p": "réng",
+   "v": "vẫn, vẫn còn",
+   "hv": "NHƯNG",
+   "loai": "phó từ"
+  },
+  {
+   "h": "准时",
+   "p": "zhǔnshí",
+   "v": "đúng giờ",
+   "hv": "CHUẨN THỜI",
+   "loai": "tính từ"
+  },
+  {
+   "h": "优秀",
+   "p": "yōuxiù",
+   "v": "xuất sắc, ưu tú",
+   "hv": "ƯU TÚ",
+   "loai": "tính từ"
+  },
+  {
+   "h": "一生",
+   "p": "yìshēng",
+   "v": "cả đời, suốt đời",
+   "hv": "NHẤT SINH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "快速",
+   "p": "kuàisù",
+   "v": "nhanh chóng",
+   "hv": "KHOÁI TỐC",
+   "loai": "tính từ"
+  },
+  {
+   "h": "律师",
+   "p": "lǜshī",
+   "v": "luật sư",
+   "hv": "LUẬT SƯ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "网页",
+   "p": "wǎngyè",
+   "v": "trang web",
+   "hv": "VÕNG HIỆT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "弹",
+   "p": "tán",
+   "v": "gảy, đánh (đàn)",
+   "hv": "ĐÀN",
+   "loai": "động từ"
+  },
+  {
+   "h": "钢琴",
+   "p": "gāngqín",
+   "v": "đàn piano",
+   "hv": "CƯƠNG CẦM",
+   "loai": "danh từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "＿＿很累，我也要去上课。",
+   "a": "即使",
+   "o": [
+    "做法",
+    "准时",
+    "口语"
+   ],
+   "p": "Jíshǐ hěn lèi, wǒ yě yào qù shàngkè.",
+   "v": "Dù rất mệt, em vẫn muốn đi học."
+  },
+  {
+   "q": "她当了十年老师，经验很＿＿。",
+   "a": "丰富",
+   "o": [
+    "科技",
+    "教授",
+    "养成"
+   ],
+   "p": "Tā dāng le shí nián lǎoshī, jīngyàn hěn fēngfù.",
+   "v": "Cô ấy dạy học mười năm rồi, kinh nghiệm rất phong phú."
+  },
+  {
+   "q": "你在家就能上班，我真＿＿你！",
+   "a": "羡慕",
+   "o": [
+    "准时",
+    "教授",
+    "无聊"
+   ],
+   "p": "Nǐ zài jiā jiù néng shàngbān, wǒ zhēn xiànmù nǐ!",
+   "v": "Cậu ở nhà cũng làm việc được, mình ao ước ghê!"
+  },
+  {
+   "q": "那个电影很＿＿，我看了半个小时就睡着了。",
+   "a": "无聊",
+   "o": [
+    "视频",
+    "线下",
+    "分数"
+   ],
+   "p": "Nàge diànyǐng hěn wúliáo, wǒ kàn le bàn gè xiǎoshí jiù shuìzháo le.",
+   "v": "Phim đó chán lắm, mình xem nửa tiếng là ngủ mất."
+  },
+  {
+   "q": "这里的＿＿人真不少。",
+   "a": "老年",
+   "o": [
+    "即使",
+    "散步",
+    "重新"
+   ],
+   "p": "Zhèlǐ de lǎoniánrén zhēn bù shǎo.",
+   "v": "Ở đây đông người cao tuổi thật đấy."
+  },
+  {
+   "q": "李文和白家月在公园里＿＿聊天儿。",
+   "a": "散步",
+   "o": [
+    "分数",
+    "一生",
+    "网页"
+   ],
+   "p": "Lǐ Wén hé Bái Jiāyuè zài gōngyuán lǐ sànbù liáotiānr.",
+   "v": "Lý Văn và Gia Nguyệt đi dạo, trò chuyện trong công viên."
+  },
+  {
+   "q": "真是＿＿到老学到老啊。",
+   "a": "活",
+   "o": [
+    "丰富",
+    "一生",
+    "无聊"
+   ],
+   "p": "Zhēn shì huódào lǎo xuédào lǎo a.",
+   "v": "Đúng là sống đến già, học đến già nhỉ."
+  },
+  {
+   "q": "他总说，老年人也要＿＿学习。",
+   "a": "继续",
+   "o": [
+    "教授",
+    "科技",
+    "准时"
+   ],
+   "p": "Tā zǒng shuō, lǎoniánrén yě yào jìxù xuéxí.",
+   "v": "Ông hay bảo người già cũng phải học tiếp."
+  },
+  {
+   "q": "我都七八十岁了，还上网和＿＿们聊天儿呢。",
+   "a": "网友",
+   "o": [
+    "留",
+    "养成",
+    "羡慕"
+   ],
+   "p": "Wǒ dōu qī-bāshí suì le, hái shàngwǎng hé wǎngyǒumen liáotiānr ne.",
+   "v": "Ông bảy tám chục tuổi rồi mà vẫn lên mạng tán gẫu với bạn mạng đây này."
+  },
+  {
+   "q": "今天雨太大了，晚上我们在＿＿上课。",
+   "a": "线上",
+   "o": [
+    "留",
+    "继续",
+    "无聊"
+   ],
+   "p": "Jīntiān yǔ tài dà le, wǎnshang wǒmen zài xiànshàng shàngkè.",
+   "v": "Hôm nay mưa to quá, tối nay chúng mình học trực tuyến."
+  },
+  {
+   "q": "我一会儿就把＿＿发给您。",
+   "a": "资料",
+   "o": [
+    "仍",
+    "即使",
+    "散步"
+   ],
+   "p": "Wǒ yíhuìr jiù bǎ zīliào fā gěi nín.",
+   "v": "Lát nữa em gửi tài liệu cho anh/chị ngay ạ."
+  },
+  {
+   "q": "我没上过课，是看网上的视频＿＿的。",
+   "a": "自学",
+   "o": [
+    "打招呼",
+    "老年",
+    "仍"
+   ],
+   "p": "Wǒ méi shàngguo kè, shì kàn wǎngshàng de shìpín zìxué de.",
+   "v": "Mình chưa học lớp nào, mình tự học qua video trên mạng đấy."
+  },
+  {
+   "q": "有了网络，人人都能很方便地＿＿新知识。",
+   "a": "获取",
+   "o": [
+    "做法",
+    "即使",
+    "老年"
+   ],
+   "p": "Yǒu le wǎngluò, rénrén dōu néng hěn fāngbiàn de huòqǔ xīn zhīshi.",
+   "v": "Có mạng internet rồi, ai cũng có thể thu nhận kiến thức mới rất dễ dàng."
+  },
+  {
+   "q": "我们今天的课是在＿＿教室上的。",
+   "a": "数字",
+   "o": [
+    "资料",
+    "律师",
+    "一生"
+   ],
+   "p": "Wǒmen jīntiān de kè shì zài shùzì jiàoshì shàng de.",
+   "v": "Tiết hôm nay bọn mình học ở phòng học số."
+  },
+  {
+   "q": "教授在线上＿＿，特别节约时间。",
+   "a": "点名",
+   "o": [
+    "科技",
+    "成功",
+    "打招呼"
+   ],
+   "p": "Jiàoshòu zài xiànshàng diǎnmíng, tèbié jiéyuē shíjiān.",
+   "v": "Giáo sư điểm danh online, tiết kiệm thời gian cực."
+  },
+  {
+   "q": "李＿＿不在北京，这个问题咱们怎么解决呢？",
+   "a": "教授",
+   "o": [
+    "养成",
+    "无聊",
+    "活"
+   ],
+   "p": "Lǐ jiàoshòu bú zài Běijīng, zhège wèntí zánmen zěnme jiějué ne?",
+   "v": "Giáo sư Lý không ở Bắc Kinh, vấn đề này mình giải quyết sao đây?"
+  },
+  {
+   "q": "不用像＿＿那样一个个叫名字，特别节约时间。",
+   "a": "线下",
+   "o": [
+    "留",
+    "优秀",
+    "打招呼"
+   ],
+   "p": "Búyòng xiàng xiànxià nàyàng yí gègè jiào míngzi, tèbié jiéyuē shíjiān.",
+   "v": "Không phải gọi tên từng người như lớp trực tiếp, tiết kiệm thời gian cực."
+  },
+  {
+   "q": "课后还能在学校网站上找到＿＿记录看。",
+   "a": "视频",
+   "o": [
+    "即使",
+    "继续",
+    "优秀"
+   ],
+   "p": "Kèhòu hái néng zài xuéxiào wǎngzhàn shàng zhǎodào shìpín jìlù kàn.",
+   "v": "Sau giờ vẫn vào trang web của trường tìm video ghi lại để xem được."
+  },
+  {
+   "q": "课后还能在学校网站上找到视频＿＿看。",
+   "a": "记录",
+   "o": [
+    "即使",
+    "继续",
+    "优秀"
+   ],
+   "p": "Kèhòu hái néng zài xuéxiào wǎngzhàn shàng zhǎodào shìpín jìlù kàn.",
+   "v": "Sau giờ vẫn vào trang web của trường tìm video ghi lại để xem được."
+  },
+  {
+   "q": "我就是不在教室，也可以学习中文，和同学一起练＿＿。",
+   "a": "口语",
+   "o": [
+    "成功",
+    "打招呼",
+    "获取"
+   ],
+   "p": "Wǒ jiùshì bú zài jiàoshì, yě kěyǐ xuéxí Zhōngwén, hé tóngxué yìqǐ liàn kǒuyǔ.",
+   "v": "Dù không ở lớp, tớ vẫn học được tiếng Trung, cùng các bạn luyện nói."
+  },
+  {
+   "q": "＿＿真是让获取知识变得简单多了。",
+   "a": "科技",
+   "o": [
+    "丰富",
+    "快速",
+    "继续"
+   ],
+   "p": "Kējì zhēn shì ràng huòqǔ zhīshi biàndé jiǎndān duō le.",
+   "v": "Công nghệ đúng là khiến việc tiếp nhận kiến thức đơn giản hơn nhiều."
+  },
+  {
+   "q": "我的新邻居很热情，每天早上都跟我＿＿。",
+   "a": "打招呼",
+   "o": [
+    "记录",
+    "网友",
+    "律师"
+   ],
+   "p": "Wǒ de xīn línjū hěn rèqíng, měi tiān zǎoshang dōu gēn wǒ dǎ zhāohu.",
+   "v": "Hàng xóm mới của tôi rất nhiệt tình, sáng nào cũng chào tôi."
+  },
+  {
+   "q": "祝贺你，你的咖啡馆开得真＿＿！",
+   "a": "成功",
+   "o": [
+    "打招呼",
+    "目的",
+    "弹"
+   ],
+   "p": "Zhùhè nǐ, nǐ de kāfēiguǎn kāi de zhēn chénggōng!",
+   "v": "Chúc mừng bạn, quán cà phê của bạn mở thành công thật!"
+  },
+  {
+   "q": "会议的＿＿是讨论下个月的计划。",
+   "a": "目的",
+   "o": [
+    "优秀",
+    "即使",
+    "散步"
+   ],
+   "p": "Huìyì de mùdì shì tǎolùn xià gè yuè de jìhuà.",
+   "v": "Mục đích cuộc họp là bàn kế hoạch tháng sau."
+  },
+  {
+   "q": "我上学的时候就＿＿了早起的习惯。",
+   "a": "养成",
+   "o": [
+    "即使",
+    "口语",
+    "老年"
+   ],
+   "p": "Wǒ shàngxué de shíhou jiù yǎngchéng le zǎoqǐ de xíguàn.",
+   "v": "Hồi đi học mình đã rèn được thói quen dậy sớm."
+  },
+  {
+   "q": "毕业以后，我＿＿在河内工作。",
+   "a": "留",
+   "o": [
+    "分数",
+    "准时",
+    "线上"
+   ],
+   "p": "Bìyè yǐhòu, wǒ liú zài Hénèi gōngzuò.",
+   "v": "Tốt nghiệp xong mình ở lại Hà Nội làm việc."
+  },
+  {
+   "q": "姐姐家的两个孩子很有＿＿。",
+   "a": "礼貌",
+   "o": [
+    "快速",
+    "优秀",
+    "自学"
+   ],
+   "p": "Jiějie jiā de liǎng gè háizi hěn yǒu lǐmào.",
+   "v": "Hai đứa nhỏ nhà chị rất lễ phép."
+  },
+  {
+   "q": "以前他们和很多＿＿一样，觉得孩子上个好大学，人生才是成功的。",
+   "a": "家长",
+   "o": [
+    "养成",
+    "棒",
+    "丰富"
+   ],
+   "p": "Yǐqián tāmen hé hěn duō jiāzhǎng yíyàng, juéde háizi shàng gè hǎo dàxué, rénshēng cái shì chénggōng de.",
+   "v": "Trước đây anh chị cũng như nhiều phụ huynh, nghĩ con vào được đại học tốt thì đời mới thành công."
+  },
+  {
+   "q": "他们只关心孩子的＿＿，结果孩子压力特别大。",
+   "a": "分数",
+   "o": [
+    "数字",
+    "羡慕",
+    "自学"
+   ],
+   "p": "Tāmen zhǐ guānxīn háizi de fēnshù, jiéguǒ háizi yālì tèbié dà.",
+   "v": "Họ chỉ quan tâm điểm số của con, kết quả là con rất áp lực."
+  },
+  {
+   "q": "我觉得他们的＿＿真棒。",
+   "a": "做法",
+   "o": [
+    "打招呼",
+    "重新",
+    "点名"
+   ],
+   "p": "Wǒ juéde tāmen de zuòfǎ zhēn bàng.",
+   "v": "Mình thấy cách làm của anh chị thật tuyệt."
+  },
+  {
+   "q": "我觉得他们的做法真＿＿。",
+   "a": "棒",
+   "o": [
+    "律师",
+    "老年",
+    "打招呼"
+   ],
+   "p": "Wǒ juéde tāmen de zuòfǎ zhēn bàng.",
+   "v": "Mình thấy cách làm của anh chị thật tuyệt."
+  },
+  {
+   "q": "老师让我把作文＿＿写一遍。",
+   "a": "重新",
+   "o": [
+    "科技",
+    "打招呼",
+    "视频"
+   ],
+   "p": "Lǎoshī ràng wǒ bǎ zuòwén chóngxīn xiě yí biàn.",
+   "v": "Thầy bảo mình viết lại bài văn từ đầu."
+  },
+  {
+   "q": "虽然试了很多办法，但问题＿＿没有解决。",
+   "a": "仍",
+   "o": [
+    "自学",
+    "快速",
+    "线下"
+   ],
+   "p": "Suīrán shì le hěn duō bànfǎ, dàn wèntí réng méiyǒu jiějué.",
+   "v": "Tuy đã thử nhiều cách, vấn đề vẫn chưa được giải quyết."
+  },
+  {
+   "q": "明天上午九点见客户，请你＿＿到。",
+   "a": "准时",
+   "o": [
+    "弹",
+    "资料",
+    "家长"
+   ],
+   "p": "Míngtiān shàngwǔ jiǔ diǎn jiàn kèhù, qǐng nǐ zhǔnshí dào.",
+   "v": "Chín giờ sáng mai gặp khách hàng, cậu nhớ đến đúng giờ."
+  },
+  {
+   "q": "她成绩好，能力也强，是一个非常＿＿的学生。",
+   "a": "优秀",
+   "o": [
+    "活",
+    "礼貌",
+    "留"
+   ],
+   "p": "Tā chéngjì hǎo, nénglì yě qiáng, shì yí gè fēicháng yōuxiù de xuésheng.",
+   "v": "Cô ấy học giỏi, năng lực cũng tốt, là một sinh viên rất xuất sắc."
+  },
+  {
+   "q": "学习是人＿＿的事情，要活到老学到老。",
+   "a": "一生",
+   "o": [
+    "成功",
+    "继续",
+    "棒"
+   ],
+   "p": "Xuéxí shì rén yìshēng de shìqing, yào huódào lǎo xuédào lǎo.",
+   "v": "Học là việc của cả đời người, phải sống đến già, học đến già."
+  },
+  {
+   "q": "在世界＿＿变化的今天，“学而不厌”变得更加重要。",
+   "a": "快速",
+   "o": [
+    "网友",
+    "视频",
+    "留"
+   ],
+   "p": "Zài shìjiè kuàisù biànhuà de jīntiān, “xué ér bú yàn” biàndé gèngjiā zhòngyào.",
+   "v": "Trong thế giới thay đổi nhanh chóng hôm nay, “học không biết chán” càng thêm quan trọng."
+  },
+  {
+   "q": "我有一位很优秀的＿＿朋友。",
+   "a": "律师",
+   "o": [
+    "即使",
+    "弹",
+    "无聊"
+   ],
+   "p": "Wǒ yǒu yí wèi hěn yōuxiù de lǜshī péngyou.",
+   "v": "Mình có một người bạn luật sư rất xuất sắc."
+  },
+  {
+   "q": "爷爷每天去老年大学上课，学习做＿＿、弹钢琴。",
+   "a": "网页",
+   "o": [
+    "活",
+    "仍",
+    "准时"
+   ],
+   "p": "Yéye měi tiān qù lǎonián dàxué shàngkè, xuéxí zuò wǎngyè, tán gāngqín.",
+   "v": "Ngày nào ông cũng đến đại học cho người cao tuổi, học làm trang web, đánh đàn piano."
+  },
+  {
+   "q": "小雪很喜欢＿＿钢琴，每天都会练习至少两个小时。",
+   "a": "弹",
+   "o": [
+    "打招呼",
+    "教授",
+    "老年"
+   ],
+   "p": "Xiǎoxuě hěn xǐhuan tán gāngqín, měi tiān dōu huì liànxí zhìshǎo liǎng gè xiǎoshí.",
+   "v": "Tiểu Tuyết rất thích đánh piano, ngày nào cũng tập ít nhất hai tiếng."
+  },
+  {
+   "q": "小雪很喜欢弹＿＿，每天都会练习至少两个小时。",
+   "a": "钢琴",
+   "o": [
+    "打招呼",
+    "自学",
+    "活"
+   ],
+   "p": "Xiǎoxuě hěn xǐhuan tán gāngqín, měi tiān dōu huì liànxí zhìshǎo liǎng gè xiǎoshí.",
+   "v": "Tiểu Tuyết rất thích đánh piano, ngày nào cũng tập ít nhất hai tiếng."
+  }
+ ]
+}

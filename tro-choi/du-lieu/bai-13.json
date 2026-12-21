@@ -1,0 +1,783 @@
+{
+ "so": 13,
+ "han": "美好的日子",
+ "sub": "43 từ mới",
+ "pool": [
+  {
+   "h": "喊",
+   "p": "hǎn",
+   "v": "hét, la to; gọi to (ai)",
+   "hv": "HẢM",
+   "loai": "động từ"
+  },
+  {
+   "h": "节假日",
+   "p": "jiéjiàrì",
+   "v": "ngày lễ và ngày nghỉ (nói gộp)",
+   "hv": "TIẾT GIẢ NHẬT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "千万",
+   "p": "qiānwàn",
+   "v": "nhất định (phải); tuyệt đối (đừng)",
+   "hv": "THIÊN VẠN",
+   "loai": "phó từ"
+  },
+  {
+   "h": "开玩笑",
+   "p": "kāi wánxiào",
+   "v": "nói đùa, đùa",
+   "hv": "KHAI NGOẠN TIẾU",
+   "loai": "cụm cố định"
+  },
+  {
+   "h": "熊",
+   "p": "xióng",
+   "v": "con gấu",
+   "hv": "HÙNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "老虎",
+   "p": "lǎohǔ",
+   "v": "con hổ, cọp",
+   "hv": "LÃO HỔ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "级",
+   "p": "jí",
+   "v": "cấp, bậc",
+   "hv": "CẤP",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "树林",
+   "p": "shùlín",
+   "v": "rừng cây (nhỏ), khu cây",
+   "hv": "THỤ LÂM",
+   "loai": "danh từ"
+  },
+  {
+   "h": "景区",
+   "p": "jǐngqū",
+   "v": "khu thắng cảnh, khu du lịch",
+   "hv": "CẢNH KHU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "区",
+   "p": "qū",
+   "v": "khu, khu vực; quận",
+   "hv": "KHU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "美",
+   "p": "měi",
+   "v": "đẹp",
+   "hv": "MỸ",
+   "loai": "tính từ"
+  },
+  {
+   "h": "香",
+   "p": "xiāng",
+   "v": "thơm; (món ăn) thơm ngon",
+   "hv": "HƯƠNG",
+   "loai": "tính từ"
+  },
+  {
+   "h": "演出",
+   "p": "yǎnchū",
+   "v": "biểu diễn; buổi diễn",
+   "hv": "DIỄN XUẤT",
+   "loai": "động từ"
+  },
+  {
+   "h": "赶",
+   "p": "gǎn",
+   "v": "gặp đúng (lúc), trùng vào (dịp)",
+   "hv": "CẢN",
+   "loai": "động từ"
+  },
+  {
+   "h": "巧",
+   "p": "qiǎo",
+   "v": "khéo (trùng hợp), đúng dịp",
+   "hv": "XẢO",
+   "loai": "tính từ"
+  },
+  {
+   "h": "月饼",
+   "p": "yuèbing",
+   "v": "bánh trung thu",
+   "hv": "NGUYỆT BÍNH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "葡萄",
+   "p": "pútao",
+   "v": "nho",
+   "hv": "BỒ ĐÀO",
+   "loai": "danh từ"
+  },
+  {
+   "h": "街道",
+   "p": "jiēdào",
+   "v": "đường phố",
+   "hv": "NHAI ĐẠO",
+   "loai": "danh từ"
+  },
+  {
+   "h": "剧院",
+   "p": "jùyuàn",
+   "v": "nhà hát",
+   "hv": "KỊCH VIỆN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "之中",
+   "p": "zhīzhōng",
+   "v": "trong (số), trong (trạng thái)",
+   "hv": "CHI TRUNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "左右",
+   "p": "zuǒyòu",
+   "v": "khoảng, chừng, trên dưới",
+   "hv": "TẢ HỮU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "大约",
+   "p": "dàyuē",
+   "v": "khoảng, ước chừng",
+   "hv": "ĐẠI ƯỚC",
+   "loai": "phó từ"
+  },
+  {
+   "h": "出现",
+   "p": "chūxiàn",
+   "v": "xuất hiện; nảy sinh",
+   "hv": "XUẤT HIỆN",
+   "loai": "động từ"
+  },
+  {
+   "h": "铁路",
+   "p": "tiělù",
+   "v": "đường sắt",
+   "hv": "THIẾT LỘ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "人员",
+   "p": "rényuán",
+   "v": "người (làm một công việc), nhân sự",
+   "hv": "NHÂN VIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "反向",
+   "p": "fǎnxiàng",
+   "v": "ngược chiều, theo hướng ngược lại",
+   "hv": "PHẢN HƯỚNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "团圆",
+   "p": "tuányuán",
+   "v": "đoàn tụ, sum họp (gia đình)",
+   "hv": "ĐOÀN VIÊN",
+   "loai": "động từ"
+  },
+  {
+   "h": "烤",
+   "p": "kǎo",
+   "v": "nướng",
+   "hv": "KHẢO",
+   "loai": "động từ"
+  },
+  {
+   "h": "西红柿",
+   "p": "xīhóngshì",
+   "v": "cà chua",
+   "hv": "TÂY HỒNG THỊ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "作为",
+   "p": "zuòwéi",
+   "v": "với tư cách là; coi là, làm",
+   "hv": "TÁC VI",
+   "loai": "giới từ"
+  },
+  {
+   "h": "传统",
+   "p": "chuántǒng",
+   "v": "(thuộc) truyền thống; nếp cũ",
+   "hv": "TRUYỀN THỐNG",
+   "loai": "tính từ"
+  },
+  {
+   "h": "有着",
+   "p": "yǒuzhe",
+   "v": "có, mang (điều trừu tượng, lâu bền)",
+   "hv": "HỮU TRƯỚC",
+   "loai": "động từ"
+  },
+  {
+   "h": "回忆",
+   "p": "huíyì",
+   "v": "nhớ lại, hồi tưởng",
+   "hv": "HỒI ỨC",
+   "loai": "động từ"
+  },
+  {
+   "h": "仍然",
+   "p": "réngrán",
+   "v": "vẫn, vẫn còn",
+   "hv": "NHƯNG NHIÊN",
+   "loai": "phó từ"
+  },
+  {
+   "h": "意义",
+   "p": "yìyì",
+   "v": "ý nghĩa (giá trị, tầm quan trọng)",
+   "hv": "Ý NGHĨA",
+   "loai": "danh từ"
+  },
+  {
+   "h": "到来",
+   "p": "dàolái",
+   "v": "đến (mùa, lễ, thời điểm)",
+   "hv": "ĐÁO LAI",
+   "loai": "động từ"
+  },
+  {
+   "h": "美食",
+   "p": "měishí",
+   "v": "món ngon, đồ ăn ngon",
+   "hv": "MỸ THỰC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "年夜饭",
+   "p": "niányèfàn",
+   "v": "bữa cơm tất niên (đêm giao thừa)",
+   "hv": "NIÊN DẠ PHẠN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "童年",
+   "p": "tóngnián",
+   "v": "tuổi thơ",
+   "hv": "ĐỒNG NIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "记忆",
+   "p": "jìyì",
+   "v": "ký ức",
+   "hv": "KÝ ỨC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "已",
+   "p": "yǐ",
+   "v": "đã",
+   "hv": "DĨ",
+   "loai": "phó từ"
+  },
+  {
+   "h": "中年",
+   "p": "zhōngnián",
+   "v": "trung niên",
+   "hv": "TRUNG NIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "兄弟",
+   "p": "xiōngdì",
+   "v": "anh em (trai)",
+   "hv": "HUYNH ĐỆ",
+   "loai": "danh từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "我刚才＿＿了你好几遍，你都没听见。",
+   "a": "喊",
+   "o": [
+    "大约",
+    "传统",
+    "作为"
+   ],
+   "p": "Wǒ gāngcái hǎn le nǐ hǎo jǐ biàn, nǐ dōu méi tīngjiàn.",
+   "v": "Vừa nãy mình gọi cậu mấy lần mà cậu không nghe thấy."
+  },
+  {
+   "q": "＿＿人太多了，我们换个时间去吧。",
+   "a": "节假日",
+   "o": [
+    "千万",
+    "赶",
+    "美"
+   ],
+   "p": "Jiéjiàrì rén tài duō le, wǒmen huàn gè shíjiān qù ba.",
+   "v": "Ngày lễ đông người quá, mình đổi lúc khác đi nhé."
+  },
+  {
+   "q": "明天七点考试，你＿＿别起晚了。",
+   "a": "千万",
+   "o": [
+    "童年",
+    "美",
+    "反向"
+   ],
+   "p": "Míngtiān qī diǎn kǎoshì, nǐ qiānwàn bié qǐwǎn le.",
+   "v": "Mai bảy giờ thi, cậu tuyệt đối đừng dậy muộn đấy."
+  },
+  {
+   "q": "别生气，我是跟你＿＿的。",
+   "a": "开玩笑",
+   "o": [
+    "左右",
+    "反向",
+    "老虎"
+   ],
+   "p": "Bié shēngqì, wǒ shì gēn nǐ kāi wánxiào de.",
+   "v": "Đừng giận, mình đùa cậu thôi."
+  },
+  {
+   "q": "爸爸、妈妈，快看，＿＿和老虎都在这儿呢！",
+   "a": "熊",
+   "o": [
+    "传统",
+    "香",
+    "演出"
+   ],
+   "p": "Bàba, māma, kuài kàn, xióng hé lǎohǔ dōu zài zhèr ne!",
+   "v": "Bố ơi, mẹ ơi, nhìn kìa, gấu với hổ đều ở đây này!"
+  },
+  {
+   "q": "你去的那家动物园有＿＿吗？",
+   "a": "老虎",
+   "o": [
+    "已",
+    "大约",
+    "作为"
+   ],
+   "p": "Nǐ qù de nà jiā dòngwùyuán yǒu lǎohǔ ma?",
+   "v": "Vườn thú cậu đến có hổ không?"
+  },
+  {
+   "q": "那个叫东北虎，是国家一＿＿保护动物。",
+   "a": "级",
+   "o": [
+    "香",
+    "老虎",
+    "兄弟"
+   ],
+   "p": "Nàge jiào Dōngběihǔ, shì guójiā yī jí bǎohù dòngwù.",
+   "v": "Con kia là hổ Đông Bắc, động vật được bảo vệ cấp một quốc gia."
+  },
+  {
+   "q": "那边＿＿里还有很多动物呢。",
+   "a": "树林",
+   "o": [
+    "喊",
+    "有着",
+    "开玩笑"
+   ],
+   "p": "Nàbiān shùlín lǐ háiyǒu hěn duō dòngwù ne.",
+   "v": "Trong khu rừng bên kia còn nhiều con thú nữa."
+  },
+  {
+   "q": "真不错，这＿＿真大、真美！",
+   "a": "景区",
+   "o": [
+    "开玩笑",
+    "赶",
+    "出现"
+   ],
+   "p": "Zhēn búcuò, zhè jǐngqū zhēn dà, zhēn měi!",
+   "v": "Tuyệt thật, khu du lịch này rộng quá, đẹp quá!"
+  },
+  {
+   "q": "你住在哪个＿＿？",
+   "a": "区",
+   "o": [
+    "千万",
+    "级",
+    "反向"
+   ],
+   "p": "Nǐ zhù zài nǎge qū?",
+   "v": "Cậu ở quận nào?"
+  },
+  {
+   "q": "真不错，这景区真大、真＿＿！",
+   "a": "美",
+   "o": [
+    "开玩笑",
+    "之中",
+    "意义"
+   ],
+   "p": "Zhēn búcuò, zhè jǐngqū zhēn dà, zhēn měi!",
+   "v": "Tuyệt thật, khu du lịch này rộng quá, đẹp quá!"
+  },
+  {
+   "q": "妈，您在做什么好吃的？真＿＿啊！",
+   "a": "香",
+   "o": [
+    "葡萄",
+    "已",
+    "兄弟"
+   ],
+   "p": "Mā, nín zài zuò shénme hǎochī de? Zhēn xiāng a!",
+   "v": "Mẹ ơi, mẹ đang nấu món gì ngon thế? Thơm quá!"
+  },
+  {
+   "q": "星期六的＿＿几点开始？",
+   "a": "演出",
+   "o": [
+    "节假日",
+    "熊",
+    "记忆"
+   ],
+   "p": "Xīngqīliù de yǎnchū jǐ diǎn kāishǐ?",
+   "v": "Buổi diễn hôm thứ Bảy mấy giờ bắt đầu?"
+  },
+  {
+   "q": "今天考试和开会＿＿在了一块儿，我只好先去考试。",
+   "a": "赶",
+   "o": [
+    "兄弟",
+    "葡萄",
+    "香"
+   ],
+   "p": "Jīntiān kǎoshì hé kāihuì gǎn zài le yíkuàir, wǒ zhǐhǎo xiān qù kǎoshì.",
+   "v": "Hôm nay thi với họp trùng vào một lúc, tôi đành đi thi trước."
+  },
+  {
+   "q": "老师，太＿＿了，没想到在这儿遇见您！",
+   "a": "巧",
+   "o": [
+    "演出",
+    "大约",
+    "铁路"
+   ],
+   "p": "Lǎoshī, tài qiǎo le, méi xiǎngdào zài zhèr yùjiàn nín!",
+   "v": "Cô ơi, trùng hợp quá, không ngờ gặp cô ở đây!"
+  },
+  {
+   "q": "来，大家快吃＿＿，这儿还有葡萄、西瓜。",
+   "a": "月饼",
+   "o": [
+    "团圆",
+    "到来",
+    "巧"
+   ],
+   "p": "Lái, dàjiā kuài chī yuèbing, zhèr háiyǒu pútao, xīguā.",
+   "v": "Nào, mọi người ăn bánh trung thu đi, ở đây còn có nho với dưa hấu."
+  },
+  {
+   "q": "来，大家快吃月饼，这儿还有＿＿、西瓜。",
+   "a": "葡萄",
+   "o": [
+    "团圆",
+    "到来",
+    "巧"
+   ],
+   "p": "Lái, dàjiā kuài chī yuèbing, zhèr háiyǒu pútao, xīguā.",
+   "v": "Nào, mọi người ăn bánh trung thu đi, ở đây còn có nho với dưa hấu."
+  },
+  {
+   "q": "我记得那天，外面的＿＿、剧院有很多演出活动。",
+   "a": "街道",
+   "o": [
+    "反向",
+    "出现",
+    "千万"
+   ],
+   "p": "Wǒ jìde nà tiān, wàimiàn de jiēdào, jùyuàn yǒu hěn duō yǎnchū huódòng.",
+   "v": "Em nhớ hôm đó, ngoài phố với trong nhà hát có rất nhiều chương trình biểu diễn."
+  },
+  {
+   "q": "外面的街道、＿＿有很多演出活动。",
+   "a": "剧院",
+   "o": [
+    "已",
+    "有着",
+    "喊"
+   ],
+   "p": "Wàimiàn de jiēdào, jùyuàn yǒu hěn duō yǎnchū huódòng.",
+   "v": "Đường phố và nhà hát bên ngoài có rất nhiều hoạt động biểu diễn."
+  },
+  {
+   "q": "我妹妹就是这三个人＿＿的一个。",
+   "a": "之中",
+   "o": [
+    "大约",
+    "传统",
+    "开玩笑"
+   ],
+   "p": "Wǒ mèimei jiùshì zhè sān gè rén zhīzhōng de yí gè.",
+   "v": "Em gái mình là một trong ba người này."
+  },
+  {
+   "q": "我八点半＿＿到。",
+   "a": "左右",
+   "o": [
+    "级",
+    "仍然",
+    "香"
+   ],
+   "p": "Wǒ bā diǎn bàn zuǒyòu dào.",
+   "v": "Khoảng tám rưỡi mình đến."
+  },
+  {
+   "q": "我们公司＿＿有三百人。",
+   "a": "大约",
+   "o": [
+    "人员",
+    "区",
+    "月饼"
+   ],
+   "p": "Wǒmen gōngsī dàyuē yǒu sānbǎi rén.",
+   "v": "Công ty mình có khoảng ba trăm người."
+  },
+  {
+   "q": "我过生日那天，她突然＿＿在我家门口。",
+   "a": "出现",
+   "o": [
+    "中年",
+    "熊",
+    "传统"
+   ],
+   "p": "Wǒ guò shēngrì nà tiān, tā tūrán chūxiàn zài wǒ jiā ménkǒu.",
+   "v": "Hôm sinh nhật mình, cô ấy bỗng xuất hiện trước cửa nhà mình."
+  },
+  {
+   "q": "他是一名＿＿工作人员。",
+   "a": "铁路",
+   "o": [
+    "仍然",
+    "演出",
+    "喊"
+   ],
+   "p": "Tā shì yì míng tiělù gōngzuò rényuán.",
+   "v": "Anh ấy là một nhân viên đường sắt."
+  },
+  {
+   "q": "他是一名铁路工作＿＿，今年中秋假期，要负责铁路安全检查。",
+   "a": "人员",
+   "o": [
+    "作为",
+    "开玩笑",
+    "千万"
+   ],
+   "p": "Tā shì yì míng tiělù gōngzuò rényuán, jīnnián Zhōngqiū jiàqī, yào fùzé tiělù ānquán jiǎnchá.",
+   "v": "Anh là nhân viên đường sắt, kỳ nghỉ Trung thu năm nay phải phụ trách kiểm tra an toàn đường sắt."
+  },
+  {
+   "q": "周力的父母知道儿子这次不能回家后，就决定来一次“＿＿团圆”。",
+   "a": "反向",
+   "o": [
+    "大约",
+    "区",
+    "熊"
+   ],
+   "p": "Zhōu Lì de fùmǔ zhīdào érzi zhè cì bù néng huíjiā hòu, jiù juédìng lái yí cì “fǎnxiàng tuányuán”.",
+   "v": "Biết lần này con trai không về được, bố mẹ Chu Lực quyết định làm một chuyến “đoàn viên ngược chiều”."
+  },
+  {
+   "q": "周力的父母知道儿子这次不能回家后，就决定来一次“反向＿＿”。",
+   "a": "团圆",
+   "o": [
+    "大约",
+    "区",
+    "熊"
+   ],
+   "p": "Zhōu Lì de fùmǔ zhīdào érzi zhè cì bù néng huíjiā hòu, jiù juédìng lái yí cì “fǎnxiàng tuányuán”.",
+   "v": "Biết lần này con trai không về được, bố mẹ Chu Lực quyết định làm một chuyến “đoàn viên ngược chiều”."
+  },
+  {
+   "q": "面包＿＿好了，快来尝尝吧。",
+   "a": "烤",
+   "o": [
+    "街道",
+    "西红柿",
+    "区"
+   ],
+   "p": "Miànbāo kǎo hǎo le, kuài lái chángchang ba.",
+   "v": "Bánh mì nướng xong rồi, mau lại nếm thử đi."
+  },
+  {
+   "q": "在儿子家，他们做了一桌儿子爱吃的饭菜，还有＿＿鸡蛋汤。",
+   "a": "西红柿",
+   "o": [
+    "千万",
+    "演出",
+    "有着"
+   ],
+   "p": "Zài érzi jiā, tāmen zuò le yì zhuō érzi ài chī de fàncài, háiyǒu xīhóngshì jīdàn tāng.",
+   "v": "Ở nhà con trai, họ nấu cả một bàn món con thích, còn có canh cà chua trứng."
+  },
+  {
+   "q": "＿＿你的朋友，我支持你去留学。",
+   "a": "作为",
+   "o": [
+    "回忆",
+    "意义",
+    "有着"
+   ],
+   "p": "Zuòwéi nǐ de péngyou, wǒ zhīchí nǐ qù liúxué.",
+   "v": "Là bạn cậu, mình ủng hộ cậu đi du học."
+  },
+  {
+   "q": "有啊，中秋节也是越南的＿＿节日。",
+   "a": "传统",
+   "o": [
+    "已",
+    "年夜饭",
+    "演出"
+   ],
+   "p": "Yǒu a, Zhōngqiūjié yě shì Yuènán de chuántǒng jiérì.",
+   "v": "Có chứ, Trung thu cũng là ngày lễ truyền thống của Việt Nam."
+  },
+  {
+   "q": "对我们家来说，这个老房子＿＿特别的意义。",
+   "a": "有着",
+   "o": [
+    "树林",
+    "老虎",
+    "节假日"
+   ],
+   "p": "Duì wǒmen jiā láishuō, zhège lǎo fángzi yǒuzhe tèbié de yìyì.",
+   "v": "Với nhà mình, ngôi nhà cũ này mang ý nghĩa đặc biệt."
+  },
+  {
+   "q": "每次＿＿起那时候，我都想笑。",
+   "a": "回忆",
+   "o": [
+    "作为",
+    "左右",
+    "铁路"
+   ],
+   "p": "Měi cì huíyì qǐ nà shíhou, wǒ dōu xiǎng xiào.",
+   "v": "Mỗi lần nhớ lại hồi đó, mình đều buồn cười."
+  },
+  {
+   "q": "爷爷八十岁了，＿＿每天早上去公园锻炼。",
+   "a": "仍然",
+   "o": [
+    "区",
+    "到来",
+    "月饼"
+   ],
+   "p": "Yéye bāshí suì le, réngrán měi tiān zǎoshang qù gōngyuán duànliàn.",
+   "v": "Ông tám mươi tuổi rồi mà sáng nào vẫn ra công viên tập thể dục."
+  },
+  {
+   "q": "春节对中国人来说有着特别的＿＿。",
+   "a": "意义",
+   "o": [
+    "已",
+    "烤",
+    "到来"
+   ],
+   "p": "Chūnjié duì Zhōngguórén láishuō yǒuzhe tèbié de yìyì.",
+   "v": "Tết mang ý nghĩa đặc biệt đối với người Trung Quốc."
+  },
+  {
+   "q": "春节＿＿时，人们不管在哪里，都想回家过年。",
+   "a": "到来",
+   "o": [
+    "剧院",
+    "童年",
+    "区"
+   ],
+   "p": "Chūnjié dàolái shí, rénmen bùguǎn zài nǎlǐ, dōu xiǎng huíjiā guònián.",
+   "v": "Khi Tết đến, dù ở đâu người ta cũng muốn về nhà ăn Tết."
+  },
+  {
+   "q": "春节前也最忙，既要收拾房子、打扫卫生，又要准备各种＿＿。",
+   "a": "美食",
+   "o": [
+    "仍然",
+    "团圆",
+    "烤"
+   ],
+   "p": "Chūnjié qián yě zuì máng, jì yào shōushi fángzi, dǎsǎo wèishēng, yòu yào zhǔnbèi gèzhǒng měishí.",
+   "v": "Trước Tết cũng là lúc bận nhất, vừa phải dọn dẹp nhà cửa, vừa phải chuẩn bị đủ món ngon."
+  },
+  {
+   "q": "除夕这天晚上，一家人一边吃＿＿，一边看春晚。",
+   "a": "年夜饭",
+   "o": [
+    "喊",
+    "级",
+    "出现"
+   ],
+   "p": "Chúxī zhè tiān wǎnshang, yì jiā rén yìbiān chī niányèfàn, yìbiān kàn Chūnwǎn.",
+   "v": "Tối giao thừa, cả nhà vừa ăn cơm tất niên vừa xem Gala Tết."
+  },
+  {
+   "q": "每当回忆起＿＿，我最美好的记忆很多也发生在过年时。",
+   "a": "童年",
+   "o": [
+    "作为",
+    "烤",
+    "仍然"
+   ],
+   "p": "Měidāng huíyì qǐ tóngnián, wǒ zuì měihǎo de jìyì hěn duō yě fāshēng zài guònián shí.",
+   "v": "Mỗi lần nhớ lại tuổi thơ, nhiều ký ức đẹp nhất của tôi cũng là vào dịp Tết."
+  },
+  {
+   "q": "每当回忆起童年，我最美好的＿＿很多也发生在过年时。",
+   "a": "记忆",
+   "o": [
+    "作为",
+    "烤",
+    "仍然"
+   ],
+   "p": "Měidāng huíyì qǐ tóngnián, wǒ zuì měihǎo de jìyì hěn duō yě fāshēng zài guònián shí.",
+   "v": "Mỗi lần nhớ lại tuổi thơ, nhiều ký ức đẹp nhất của tôi cũng là vào dịp Tết."
+  },
+  {
+   "q": "虽然现在＿＿人到中年，离开了家，但是春节仍然是我最喜欢的节日。",
+   "a": "已",
+   "o": [
+    "记忆",
+    "回忆",
+    "兄弟"
+   ],
+   "p": "Suīrán xiànzài yǐ rén dào zhōngnián, líkāi le jiā, dànshì Chūnjié réngrán shì wǒ zuì xǐhuan de jiérì.",
+   "v": "Tuy giờ đã đến tuổi trung niên, đã rời nhà, nhưng Tết vẫn là ngày lễ tôi thích nhất."
+  },
+  {
+   "q": "虽然现在已人到＿＿，离开了家，但是春节仍然是我最喜欢的节日。",
+   "a": "中年",
+   "o": [
+    "回忆",
+    "千万",
+    "传统"
+   ],
+   "p": "Suīrán xiànzài yǐ rén dào zhōngnián, líkāi le jiā, dànshì Chūnjié réngrán shì wǒ zuì xǐhuan de jiérì.",
+   "v": "Tuy giờ đã đến tuổi trung niên, đã rời nhà, nhưng Tết vẫn là ngày lễ tôi thích nhất."
+  },
+  {
+   "q": "过年时也更想父母、＿＿姐妹。",
+   "a": "兄弟",
+   "o": [
+    "美",
+    "回忆",
+    "已"
+   ],
+   "p": "Guònián shí yě gèng xiǎng fùmǔ, xiōngdì jiěmèi.",
+   "v": "Đến Tết lại càng nhớ bố mẹ, anh chị em."
+  }
+ ]
+}

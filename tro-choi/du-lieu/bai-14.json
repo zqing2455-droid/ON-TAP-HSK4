@@ -1,0 +1,747 @@
+{
+ "so": 14,
+ "han": "合适才买",
+ "sub": "41 từ mới",
+ "pool": [
+  {
+   "h": "究竟",
+   "p": "jiūjìng",
+   "v": "rốt cuộc, cuối cùng thì (dùng để hỏi dồn)",
+   "hv": "CỨU CÁNH",
+   "loai": "phó từ"
+  },
+  {
+   "h": "抱歉",
+   "p": "bàoqiàn",
+   "v": "áy náy, xin lỗi (vì không đáp ứng được)",
+   "hv": "BÃO KHIỂM",
+   "loai": "tính từ"
+  },
+  {
+   "h": "暂时",
+   "p": "zànshí",
+   "v": "tạm thời, lúc này (chưa)",
+   "hv": "TẠM THỜI",
+   "loai": "tính từ"
+  },
+  {
+   "h": "满",
+   "p": "mǎn",
+   "v": "đủ (tới một mức); đầy, kín",
+   "hv": "MÃN",
+   "loai": "động từ"
+  },
+  {
+   "h": "超过",
+   "p": "chāoguò",
+   "v": "vượt quá, hơn (một mức)",
+   "hv": "SIÊU QUÁ",
+   "loai": "động từ"
+  },
+  {
+   "h": "茶叶",
+   "p": "cháyè",
+   "v": "chè khô, trà (lá)",
+   "hv": "TRÀ DIỆP",
+   "loai": "danh từ"
+  },
+  {
+   "h": "分为",
+   "p": "fēnwéi",
+   "v": "chia thành, gồm có",
+   "hv": "PHÂN VI",
+   "loai": "động từ"
+  },
+  {
+   "h": "两",
+   "p": "liǎng",
+   "v": "lạng ta Trung Quốc (50 gam)",
+   "hv": "LƯỠNG",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "盒子",
+   "p": "hézi",
+   "v": "cái hộp",
+   "hv": "HẠP TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "装",
+   "p": "zhuāng",
+   "v": "đựng, cho vào, đóng vào",
+   "hv": "TRANG",
+   "loai": "động từ"
+  },
+  {
+   "h": "顾客",
+   "p": "gùkè",
+   "v": "khách hàng, khách mua hàng",
+   "hv": "CỐ KHÁCH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "减",
+   "p": "jiǎn",
+   "v": "giảm, bớt, trừ",
+   "hv": "GIẢM",
+   "loai": "động từ"
+  },
+  {
+   "h": "首先",
+   "p": "shǒuxiān",
+   "v": "trước hết, đầu tiên",
+   "hv": "THỦ TIÊN",
+   "loai": "phó từ"
+  },
+  {
+   "h": "牌子",
+   "p": "páizi",
+   "v": "nhãn hiệu, hãng; tấm biển",
+   "hv": "BÀI TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "降价",
+   "p": "jiàngjià",
+   "v": "hạ giá, giảm giá",
+   "hv": "GIÁNG GIÁ",
+   "loai": "động từ"
+  },
+  {
+   "h": "各位",
+   "p": "gèwèi",
+   "v": "quý vị, các vị",
+   "hv": "CÁC VỊ",
+   "loai": "đại từ"
+  },
+  {
+   "h": "本",
+   "p": "běn",
+   "v": "(của) chúng tôi, này",
+   "hv": "BẢN (BỔN)",
+   "loai": "đại từ"
+  },
+  {
+   "h": "假日",
+   "p": "jiàrì",
+   "v": "ngày nghỉ",
+   "hv": "GIẢ NHẬT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "低价",
+   "p": "dījià",
+   "v": "giá thấp",
+   "hv": "ĐÊ GIÁ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "促销",
+   "p": "cùxiāo",
+   "v": "khuyến mãi (để bán chạy)",
+   "hv": "XÚC TIÊU",
+   "loai": "động từ"
+  },
+  {
+   "h": "广播",
+   "p": "guǎngbō",
+   "v": "loa thông báo, phát thanh; phát (tin)",
+   "hv": "QUẢNG BÁ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "广告",
+   "p": "guǎnggào",
+   "v": "quảng cáo",
+   "hv": "QUẢNG CÁO",
+   "loai": "danh từ"
+  },
+  {
+   "h": "样式",
+   "p": "yàngshì",
+   "v": "kiểu dáng, mẫu mã",
+   "hv": "DẠNG THỨC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "价钱",
+   "p": "jiàqián",
+   "v": "giá tiền, giá cả",
+   "hv": "GIÁ TIỀN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "缺",
+   "p": "quē",
+   "v": "thiếu",
+   "hv": "KHUYẾT",
+   "loai": "động từ"
+  },
+  {
+   "h": "表示",
+   "p": "biǎoshì",
+   "v": "bày tỏ, cho biết; mang ý là",
+   "hv": "BIỂU THỊ",
+   "loai": "động từ"
+  },
+  {
+   "h": "加上",
+   "p": "jiāshàng",
+   "v": "cộng thêm, thêm vào đó",
+   "hv": "GIA THƯỢNG",
+   "loai": "liên từ"
+  },
+  {
+   "h": "态度",
+   "p": "tàidù",
+   "v": "thái độ",
+   "hv": "THÁI ĐỘ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "商业",
+   "p": "shāngyè",
+   "v": "thương mại, thương nghiệp",
+   "hv": "THƯƠNG NGHIỆP",
+   "loai": "danh từ"
+  },
+  {
+   "h": "商品",
+   "p": "shāngpǐn",
+   "v": "hàng hoá",
+   "hv": "THƯƠNG PHẨM",
+   "loai": "danh từ"
+  },
+  {
+   "h": "种类",
+   "p": "zhǒnglèi",
+   "v": "chủng loại, loại",
+   "hv": "CHỦNG LOẠI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "盲盒",
+   "p": "mánghé",
+   "v": "hộp mù (blind box)",
+   "hv": "MANH HẠP",
+   "loai": "danh từ"
+  },
+  {
+   "h": "许多",
+   "p": "xǔduō",
+   "v": "rất nhiều",
+   "hv": "HỨA ĐA",
+   "loai": "số từ"
+  },
+  {
+   "h": "友好",
+   "p": "yǒuhǎo",
+   "v": "thân thiện",
+   "hv": "HỮU HẢO",
+   "loai": "tính từ"
+  },
+  {
+   "h": "使得",
+   "p": "shǐde",
+   "v": "khiến cho, làm cho",
+   "hv": "SỬ ĐẮC",
+   "loai": "động từ"
+  },
+  {
+   "h": "仔细",
+   "p": "zǐxì",
+   "v": "kĩ, kĩ càng, tỉ mỉ",
+   "hv": "TỬ TẾ",
+   "loai": "tính từ"
+  },
+  {
+   "h": "对于",
+   "p": "duìyú",
+   "v": "đối với, về (người, việc, vật)",
+   "hv": "ĐỐI VU",
+   "loai": "giới từ"
+  },
+  {
+   "h": "不光",
+   "p": "bùguāng",
+   "v": "không chỉ, không những",
+   "hv": "BẤT QUANG",
+   "loai": "liên từ"
+  },
+  {
+   "h": "者",
+   "p": "zhě",
+   "v": "người (làm việc gì, là …)",
+   "hv": "GIẢ",
+   "loai": "trợ từ"
+  },
+  {
+   "h": "外套",
+   "p": "wàitào",
+   "v": "áo khoác",
+   "hv": "NGOẠI SÁO",
+   "loai": "danh từ"
+  },
+  {
+   "h": "袜子",
+   "p": "wàzi",
+   "v": "tất, vớ",
+   "hv": "VẠT TỬ",
+   "loai": "danh từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "这个周末你＿＿去不去海边？",
+   "a": "究竟",
+   "o": [
+    "超过",
+    "态度",
+    "广播"
+   ],
+   "p": "Zhège zhōumò nǐ jiūjìng qù bu qù hǎibiān?",
+   "v": "Cuối tuần này rốt cuộc cậu có đi biển không?"
+  },
+  {
+   "q": "＿＿，经理正在开会，您能过一会儿再打吗？",
+   "a": "抱歉",
+   "o": [
+    "态度",
+    "样式",
+    "促销"
+   ],
+   "p": "Bàoqiàn, jīnglǐ zhèngzài kāihuì, nín néng guò yíhuìr zài dǎ ma?",
+   "v": "Xin lỗi, giám đốc đang họp, lát nữa anh/chị gọi lại được không ạ?"
+  },
+  {
+   "q": "还没租到，我＿＿住在哥哥家。",
+   "a": "暂时",
+   "o": [
+    "态度",
+    "减",
+    "首先"
+   ],
+   "p": "Hái méi zū dào, wǒ zànshí zhù zài gēge jiā.",
+   "v": "Chưa thuê được, tạm thời mình ở nhà anh trai."
+  },
+  {
+   "q": "再买一样东西吧，＿＿两百减三十呢。",
+   "a": "满",
+   "o": [
+    "抱歉",
+    "样式",
+    "不光"
+   ],
+   "p": "Zài mǎi yíyàng dōngxi ba, mǎn liǎngbǎi jiǎn sānshí ne.",
+   "v": "Mua thêm một món nữa đi, đủ hai trăm thì bớt ba mươi đấy."
+  },
+  {
+   "q": "走路不＿＿十分钟就到了。",
+   "a": "超过",
+   "o": [
+    "两",
+    "外套",
+    "样式"
+   ],
+   "p": "Zǒulù bù chāoguò shí fēn zhōng jiù dào le.",
+   "v": "Đi bộ không quá mười phút là tới."
+  },
+  {
+   "q": "＿＿主要分为红茶、绿茶等，看您喜欢喝哪种。",
+   "a": "茶叶",
+   "o": [
+    "暂时",
+    "对于",
+    "促销"
+   ],
+   "p": "Cháyè zhǔyào fēnwéi hóngchá, lǜchá děng, kàn nín xǐhuan hē nǎ zhǒng.",
+   "v": "Trà chủ yếu chia thành hồng trà, trà xanh…, tuỳ anh chị thích uống loại nào."
+  },
+  {
+   "q": "茶叶主要＿＿红茶、绿茶等，看您喜欢喝哪种。",
+   "a": "分为",
+   "o": [
+    "价钱",
+    "假日",
+    "广告"
+   ],
+   "p": "Cháyè zhǔyào fēnwéi hóngchá, lǜchá děng, kàn nín xǐhuan hē nǎ zhǒng.",
+   "v": "Trà chủ yếu chia thành hồng trà, trà xanh…, tuỳ anh chị thích uống loại nào."
+  },
+  {
+   "q": "那就先买六＿＿这种绿茶吧，再买一个盒子。",
+   "a": "两",
+   "o": [
+    "许多",
+    "暂时",
+    "牌子"
+   ],
+   "p": "Nà jiù xiān mǎi liù liǎng zhè zhǒng lǜchá ba, zài mǎi yí gè hézi.",
+   "v": "Vậy lấy trước 300 gam (六两) trà xanh loại này, thêm một cái hộp nữa."
+  },
+  {
+   "q": "如果送人，可以买个＿＿装进去。",
+   "a": "盒子",
+   "o": [
+    "究竟",
+    "各位",
+    "者"
+   ],
+   "p": "Rúguǒ sòng rén, kěyǐ mǎi gè hézi zhuāng jìnqù.",
+   "v": "Nếu đem biếu thì anh chị có thể mua cái hộp để cho trà vào."
+  },
+  {
+   "q": "这个书包太小了，＿＿不下电脑。",
+   "a": "装",
+   "o": [
+    "样式",
+    "仔细",
+    "商品"
+   ],
+   "p": "Zhège shūbāo tài xiǎo le, zhuāng bu xià diànnǎo.",
+   "v": "Cái cặp này nhỏ quá, không nhét vừa máy tính."
+  },
+  {
+   "q": "生意不错，很多人都是我们的老＿＿。",
+   "a": "顾客",
+   "o": [
+    "对于",
+    "抱歉",
+    "加上"
+   ],
+   "p": "Shēngyi búcuò, hěn duō rén dōu shì wǒmen de lǎo gùkè.",
+   "v": "Buôn bán khá lắm, nhiều người là khách quen của chúng tôi."
+  },
+  {
+   "q": "满两百＿＿五十，你付一百八就行。",
+   "a": "减",
+   "o": [
+    "广播",
+    "盲盒",
+    "不光"
+   ],
+   "p": "Mǎn liǎngbǎi jiǎn wǔshí, nǐ fù yìbǎi bā jiù xíng.",
+   "v": "Đủ hai trăm bớt năm mươi, bạn trả một trăm tám là được."
+  },
+  {
+   "q": "我觉得＿＿要决定时间，然后再选饭馆。",
+   "a": "首先",
+   "o": [
+    "顾客",
+    "态度",
+    "商品"
+   ],
+   "p": "Wǒ juéde shǒuxiān yào juédìng shíjiān, ránhòu zài xuǎn fànguǎn.",
+   "v": "Mình nghĩ trước hết phải chốt thời gian, sau đó mới chọn nhà hàng."
+  },
+  {
+   "q": "你这双鞋真不错，是什么＿＿的？",
+   "a": "牌子",
+   "o": [
+    "首先",
+    "许多",
+    "暂时"
+   ],
+   "p": "Nǐ zhè shuāng xié zhēn búcuò, shì shénme páizi de?",
+   "v": "Đôi giày của cậu đẹp thật, hãng gì thế?"
+  },
+  {
+   "q": "别急，下个月有了新手机，这个就会＿＿。",
+   "a": "降价",
+   "o": [
+    "价钱",
+    "假日",
+    "抱歉"
+   ],
+   "p": "Bié jí, xià gè yuè yǒu le xīn shǒujī, zhège jiù huì jiàngjià.",
+   "v": "Đừng vội, tháng sau có điện thoại mới là cái này sẽ hạ giá."
+  },
+  {
+   "q": "＿＿顾客，本商场正在举办运动鞋假日低价促销活动，全场五折。",
+   "a": "各位",
+   "o": [
+    "商品",
+    "牌子",
+    "广告"
+   ],
+   "p": "Gèwèi gùkè, běn shāngchǎng zhèngzài jǔbàn yùndòngxié jiàrì dījià cùxiāo huódòng, quánchǎng wǔzhé.",
+   "v": "Kính thưa quý khách, trung tâm thương mại chúng tôi đang có chương trình khuyến mãi giá thấp ngày nghỉ cho giày thể thao, toàn bộ giảm 50%."
+  },
+  {
+   "q": "＿＿商场正在举办运动鞋假日低价促销活动，全场五折。",
+   "a": "本",
+   "o": [
+    "样式",
+    "两",
+    "袜子"
+   ],
+   "p": "Běn shāngchǎng zhèngzài jǔbàn yùndòngxié jiàrì dījià cùxiāo huódòng, quánchǎng wǔzhé.",
+   "v": "Trung tâm thương mại chúng tôi đang có chương trình khuyến mãi giá thấp ngày nghỉ cho giày thể thao, toàn bộ giảm 50%."
+  },
+  {
+   "q": "本商场正在举办运动鞋＿＿低价促销活动，全场五折。",
+   "a": "假日",
+   "o": [
+    "两",
+    "抱歉",
+    "仔细"
+   ],
+   "p": "Běn shāngchǎng zhèngzài jǔbàn yùndòngxié jiàrì dījià cùxiāo huódòng, quánchǎng wǔzhé.",
+   "v": "Trung tâm thương mại chúng tôi đang có chương trình khuyến mãi giá thấp ngày nghỉ cho giày thể thao, toàn bộ giảm 50%."
+  },
+  {
+   "q": "本商场正在举办运动鞋假日＿＿促销活动，全场五折。",
+   "a": "低价",
+   "o": [
+    "两",
+    "抱歉",
+    "仔细"
+   ],
+   "p": "Běn shāngchǎng zhèngzài jǔbàn yùndòngxié jiàrì dījià cùxiāo huódòng, quánchǎng wǔzhé.",
+   "v": "Trung tâm thương mại chúng tôi đang có chương trình khuyến mãi giá thấp ngày nghỉ cho giày thể thao, toàn bộ giảm 50%."
+  },
+  {
+   "q": "本商场正在举办运动鞋假日低价＿＿活动，全场五折。",
+   "a": "促销",
+   "o": [
+    "样式",
+    "两",
+    "袜子"
+   ],
+   "p": "Běn shāngchǎng zhèngzài jǔbàn yùndòngxié jiàrì dījià cùxiāo huódòng, quánchǎng wǔzhé.",
+   "v": "Trung tâm thương mại chúng tôi đang có chương trình khuyến mãi giá thấp ngày nghỉ cho giày thể thao, toàn bộ giảm 50%."
+  },
+  {
+   "q": "一飞，＿＿里说价格减了一半呢，咱们过去看看？",
+   "a": "广播",
+   "o": [
+    "友好",
+    "抱歉",
+    "装"
+   ],
+   "p": "Yīfēi, guǎngbō lǐ shuō jiàgé jiǎn le yíbàn ne, zánmen guòqù kànkan?",
+   "v": "Nhất Phi, loa báo giá giảm một nửa đấy, mình qua xem nhé?"
+  },
+  {
+   "q": "不过咱们也不能只听＿＿说什么，还得看质量。",
+   "a": "广告",
+   "o": [
+    "许多",
+    "不光",
+    "加上"
+   ],
+   "p": "Búguò zánmen yě bù néng zhǐ tīng guǎnggào shuō shénme, hái děi kàn zhìliàng.",
+   "v": "Nhưng mình cũng không thể chỉ nghe quảng cáo nói gì, còn phải xem chất lượng nữa."
+  },
+  {
+   "q": "你看，这个鞋的＿＿很新，价钱也不高。",
+   "a": "样式",
+   "o": [
+    "两",
+    "表示",
+    "暂时"
+   ],
+   "p": "Nǐ kàn, zhège xié de yàngshì hěn xīn, jiàqián yě bù gāo.",
+   "v": "Em xem, đôi này mẫu mới mà giá cũng không cao."
+  },
+  {
+   "q": "你看，这个鞋的样式很新，＿＿也不高。",
+   "a": "价钱",
+   "o": [
+    "两",
+    "表示",
+    "暂时"
+   ],
+   "p": "Nǐ kàn, zhège xié de yàngshì hěn xīn, jiàqián yě bù gāo.",
+   "v": "Em xem, đôi này mẫu mới mà giá cũng không cao."
+  },
+  {
+   "q": "我们踢球还＿＿一个人，你来不来？",
+   "a": "缺",
+   "o": [
+    "顾客",
+    "友好",
+    "仔细"
+   ],
+   "p": "Wǒmen tīqiú hái quē yí gè rén, nǐ lái bu lái?",
+   "v": "Bọn mình đá bóng còn thiếu một người, cậu có chơi không?"
+  },
+  {
+   "q": "经理＿＿，年底会给大家加工资。",
+   "a": "表示",
+   "o": [
+    "加上",
+    "首先",
+    "种类"
+   ],
+   "p": "Jīnglǐ biǎoshì, niándǐ huì gěi dàjiā jiā gōngzī.",
+   "v": "Giám đốc cho biết cuối năm sẽ tăng lương cho mọi người."
+  },
+  {
+   "q": "公司离家太远，＿＿工资不高，所以我不做了。",
+   "a": "加上",
+   "o": [
+    "本",
+    "商品",
+    "使得"
+   ],
+   "p": "Gōngsī lí jiā tài yuǎn, jiāshàng gōngzī bù gāo, suǒyǐ wǒ bú zuò le.",
+   "v": "Công ty xa nhà quá, thêm vào đó lương không cao, nên tôi nghỉ việc."
+  },
+  {
+   "q": "味道不错，就是服务员的＿＿不太好。",
+   "a": "态度",
+   "o": [
+    "首先",
+    "对于",
+    "降价"
+   ],
+   "p": "Wèidào búcuò, jiùshì fúwùyuán de tàidù bú tài hǎo.",
+   "v": "Đồ ăn ngon, có điều thái độ của nhân viên phục vụ không tốt lắm."
+  },
+  {
+   "q": "李文的朋友徐前在＿＿区开了家小店，专门卖年轻人喜欢的东西。",
+   "a": "商业",
+   "o": [
+    "首先",
+    "者",
+    "加上"
+   ],
+   "p": "Lǐ Wén de péngyou Xú Qián zài shāngyèqū kāi le jiā xiǎodiàn, zhuānmén mài niánqīngrén xǐhuan de dōngxi.",
+   "v": "Bạn của Lý Văn là Từ Tiền mở một cửa hàng nhỏ ở khu thương mại, chuyên bán đồ giới trẻ thích."
+  },
+  {
+   "q": "他的店里＿＿种类不少。",
+   "a": "商品",
+   "o": [
+    "两",
+    "究竟",
+    "许多"
+   ],
+   "p": "Tā de diàn lǐ shāngpǐn zhǒnglèi bùshǎo.",
+   "v": "Trong cửa hàng của anh ấy có không ít loại hàng."
+  },
+  {
+   "q": "他的店里商品＿＿不少。",
+   "a": "种类",
+   "o": [
+    "两",
+    "究竟",
+    "许多"
+   ],
+   "p": "Tā de diàn lǐ shāngpǐn zhǒnglèi bùshǎo.",
+   "v": "Trong cửa hàng của anh ấy có không ít loại hàng."
+  },
+  {
+   "q": "前段时间刚进的＿＿很快就卖到了缺货。",
+   "a": "盲盒",
+   "o": [
+    "对于",
+    "超过",
+    "者"
+   ],
+   "p": "Qián duàn shíjiān gāng jìn de mánghé hěn kuài jiù mài dào le quēhuò.",
+   "v": "Lô hộp mù mới nhập dạo trước bán nhanh đến mức hết hàng."
+  },
+  {
+   "q": "＿＿年轻人表示，在徐前的店里能感受到快乐。",
+   "a": "许多",
+   "o": [
+    "抱歉",
+    "使得",
+    "装"
+   ],
+   "p": "Xǔduō niánqīngrén biǎoshì, zài Xú Qián de diàn lǐ néng gǎnshòu dào kuàilè.",
+   "v": "Nhiều bạn trẻ cho biết ở cửa hàng của Từ Tiền họ thấy vui."
+  },
+  {
+   "q": "小店虽然小，但东西适合年轻人，加上店员态度＿＿。",
+   "a": "友好",
+   "o": [
+    "袜子",
+    "许多",
+    "种类"
+   ],
+   "p": "Xiǎodiàn suīrán xiǎo, dàn dōngxi shìhé niánqīngrén, jiāshàng diànyuán tàidù yǒuhǎo.",
+   "v": "Cửa hàng tuy nhỏ nhưng đồ hợp với người trẻ, thêm nữa nhân viên lại thân thiện."
+  },
+  {
+   "q": "加上店员态度友好，＿＿小店的生意越来越好。",
+   "a": "使得",
+   "o": [
+    "各位",
+    "盲盒",
+    "广告"
+   ],
+   "p": "Jiāshàng diànyuán tàidù yǒuhǎo, shǐde xiǎodiàn de shēngyi yuèláiyuè hǎo.",
+   "v": "Thêm nữa nhân viên lại thân thiện, khiến cửa hàng buôn bán ngày càng tốt."
+  },
+  {
+   "q": "别急，你再＿＿检查一遍吧。",
+   "a": "仔细",
+   "o": [
+    "各位",
+    "究竟",
+    "降价"
+   ],
+   "p": "Bié jí, nǐ zài zǐxì jiǎnchá yí biàn ba.",
+   "v": "Đừng vội, cậu kiểm tra kĩ lại một lượt nữa đi."
+  },
+  {
+   "q": "＿＿这个新计划，我非常支持。",
+   "a": "对于",
+   "o": [
+    "加上",
+    "商品",
+    "态度"
+   ],
+   "p": "Duìyú zhège xīn jìhuà, wǒ fēicháng zhīchí.",
+   "v": "Đối với kế hoạch mới này, tôi hoàn toàn ủng hộ."
+  },
+  {
+   "q": "＿＿我，我妹妹唱得也很好。",
+   "a": "不光",
+   "o": [
+    "减",
+    "假日",
+    "分为"
+   ],
+   "p": "Bùguāng wǒ, wǒ mèimei chàng de yě hěn hǎo.",
+   "v": "Không chỉ tôi, em gái tôi hát cũng rất hay."
+  },
+  {
+   "q": "这次活动的参加＿＿都得到了一份小礼物。",
+   "a": "者",
+   "o": [
+    "仔细",
+    "装",
+    "对于"
+   ],
+   "p": "Zhè cì huódòng de cānjiāzhě dōu dédào le yí fèn xiǎo lǐwù.",
+   "v": "Những người tham gia hoạt động lần này đều được một món quà nhỏ."
+  },
+  {
+   "q": "无论是一件＿＿，还是一条裤子，甚至一双袜子，都是仔细比较后才决定买不买。",
+   "a": "外套",
+   "o": [
+    "对于",
+    "满",
+    "许多"
+   ],
+   "p": "Wúlùn shì yí jiàn wàitào, háishì yì tiáo kùzi, shènzhì yì shuāng wàzi, dōu shì zǐxì bǐjiào hòu cái juédìng mǎi bu mǎi.",
+   "v": "Dù là một chiếc áo khoác, một cái quần, thậm chí một đôi tất, cô ấy đều so kĩ rồi mới quyết mua hay không."
+  },
+  {
+   "q": "甚至一双＿＿，都是仔细比较后才决定买不买。",
+   "a": "袜子",
+   "o": [
+    "表示",
+    "使得",
+    "友好"
+   ],
+   "p": "Shènzhì yì shuāng wàzi, dōu shì zǐxì bǐjiào hòu cái juédìng mǎi bu mǎi.",
+   "v": "Thậm chí một đôi tất cũng so kĩ rồi mới quyết mua hay không."
+  }
+ ]
+}

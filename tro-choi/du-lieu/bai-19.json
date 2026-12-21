@@ -1,0 +1,729 @@
+{
+ "so": 19,
+ "han": "他们都很棒",
+ "sub": "40 từ mới",
+ "pool": [
+  {
+   "h": "排",
+   "p": "pái",
+   "v": "tập, dàn dựng (kịch, tiết mục)",
+   "hv": "BÀI",
+   "loai": "động từ"
+  },
+  {
+   "h": "艺术",
+   "p": "yìshù",
+   "v": "nghệ thuật",
+   "hv": "NGHỆ THUẬT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "内心",
+   "p": "nèixīn",
+   "v": "nội tâm, trong lòng",
+   "hv": "NỘI TÂM",
+   "loai": "danh từ"
+  },
+  {
+   "h": "自信",
+   "p": "zìxìn",
+   "v": "tự tin; sự tự tin",
+   "hv": "TỰ TÍN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "话剧",
+   "p": "huàjù",
+   "v": "kịch nói",
+   "hv": "THOẠI KỊCH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "少年",
+   "p": "shàonián",
+   "v": "thiếu niên",
+   "hv": "THIẾU NIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "歌手",
+   "p": "gēshǒu",
+   "v": "ca sĩ",
+   "hv": "CA THỦ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "歌声",
+   "p": "gēshēng",
+   "v": "tiếng hát",
+   "hv": "CA THANH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "度假",
+   "p": "dùjià",
+   "v": "đi nghỉ, nghỉ dưỡng",
+   "hv": "ĐỘ GIẢ",
+   "loai": "động từ"
+  },
+  {
+   "h": "演唱",
+   "p": "yǎnchàng",
+   "v": "hát biểu diễn, trình bày (ca khúc)",
+   "hv": "DIỄN XƯỚNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "留下",
+   "p": "liúxia",
+   "v": "để lại; ở lại",
+   "hv": "LƯU HẠ",
+   "loai": "động từ"
+  },
+  {
+   "h": "观众",
+   "p": "guānzhòng",
+   "v": "khán giả, người xem",
+   "hv": "QUAN CHÚNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "功课",
+   "p": "gōngkè",
+   "v": "bài vở; (做功课) tìm hiểu, chuẩn bị trước",
+   "hv": "CÔNG KHOÁ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "演员",
+   "p": "yǎnyuán",
+   "v": "diễn viên",
+   "hv": "DIỄN VIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "青年",
+   "p": "qīngnián",
+   "v": "thanh niên, (lớp) trẻ",
+   "hv": "THANH NIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "转发",
+   "p": "zhuǎnfā",
+   "v": "chuyển tiếp, chia sẻ lại (tin, bài)",
+   "hv": "CHUYỂN PHÁT",
+   "loai": "động từ"
+  },
+  {
+   "h": "入口",
+   "p": "rùkǒu",
+   "v": "lối vào, cửa vào",
+   "hv": "NHẬP KHẨU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "获奖",
+   "p": "huòjiǎng",
+   "v": "đoạt giải, được giải",
+   "hv": "HOẠCH TƯỞNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "期待",
+   "p": "qīdài",
+   "v": "mong chờ, háo hức đợi",
+   "hv": "KỲ ĐÃI",
+   "loai": "động từ"
+  },
+  {
+   "h": "邀请",
+   "p": "yāoqǐng",
+   "v": "mời (trang trọng); lời mời",
+   "hv": "YÊU THỈNH",
+   "loai": "động từ"
+  },
+  {
+   "h": "庆祝",
+   "p": "qìngzhù",
+   "v": "ăn mừng, chúc mừng (bằng hoạt động)",
+   "hv": "KHÁNH CHÚC",
+   "loai": "động từ"
+  },
+  {
+   "h": "入",
+   "p": "rù",
+   "v": "vào (văn viết)",
+   "hv": "NHẬP",
+   "loai": "động từ"
+  },
+  {
+   "h": "指",
+   "p": "zhǐ",
+   "v": "chỉ (tay) vào; nói tới",
+   "hv": "CHỈ",
+   "loai": "động từ"
+  },
+  {
+   "h": "功夫",
+   "p": "gōngfu",
+   "v": "công phu, tay nghề, bản lĩnh luyện được",
+   "hv": "CÔNG PHU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "奖",
+   "p": "jiǎng",
+   "v": "giải, giải thưởng",
+   "hv": "TƯỞNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "鼓掌",
+   "p": "gǔzhǎng",
+   "v": "vỗ tay",
+   "hv": "CỔ CHƯỞNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "点头",
+   "p": "diǎntóu",
+   "v": "gật đầu",
+   "hv": "ĐIỂM ĐẦU",
+   "loai": "động từ"
+  },
+  {
+   "h": "作品",
+   "p": "zuòpǐn",
+   "v": "tác phẩm",
+   "hv": "TÁC PHẨM",
+   "loai": "danh từ"
+  },
+  {
+   "h": "作家",
+   "p": "zuòjiā",
+   "v": "nhà văn",
+   "hv": "TÁC GIA",
+   "loai": "danh từ"
+  },
+  {
+   "h": "全部",
+   "p": "quánbù",
+   "v": "toàn bộ, tất cả",
+   "hv": "TOÀN BỘ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "整理",
+   "p": "zhěnglǐ",
+   "v": "sắp xếp lại, chỉnh lý",
+   "hv": "CHỈNH LÝ",
+   "loai": "động từ"
+  },
+  {
+   "h": "作者",
+   "p": "zuòzhě",
+   "v": "tác giả",
+   "hv": "TÁC GIẢ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "世纪",
+   "p": "shìjì",
+   "v": "thế kỷ",
+   "hv": "THẾ KỶ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "读者",
+   "p": "dúzhě",
+   "v": "độc giả, bạn đọc",
+   "hv": "ĐỘC GIẢ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "版",
+   "p": "bǎn",
+   "v": "bản, phiên bản (in, xuất bản)",
+   "hv": "BẢN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "文章",
+   "p": "wénzhāng",
+   "v": "bài văn, bài viết",
+   "hv": "VĂN CHƯƠNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "文字",
+   "p": "wénzì",
+   "v": "chữ viết; câu chữ, lời văn",
+   "hv": "VĂN TỰ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "图片",
+   "p": "túpiàn",
+   "v": "hình ảnh, tranh ảnh",
+   "hv": "ĐỒ PHIẾN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "报考",
+   "p": "bàokǎo",
+   "v": "đăng ký dự thi (trường, ngành)",
+   "hv": "BÁO KHẢO",
+   "loai": "động từ"
+  },
+  {
+   "h": "文学",
+   "p": "wénxué",
+   "v": "văn học",
+   "hv": "VĂN HỌC",
+   "loai": "danh từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "我们班周末要＿＿话剧，我去不了。",
+   "a": "排",
+   "o": [
+    "奖",
+    "作家",
+    "版"
+   ],
+   "p": "Wǒmen bān zhōumò yào pái huàjù, wǒ qù bu liǎo.",
+   "v": "Cuối tuần lớp mình phải tập kịch, mình không đi được."
+  },
+  {
+   "q": "这是越南的一种传统＿＿，非常有意思。",
+   "a": "艺术",
+   "o": [
+    "排",
+    "入",
+    "庆祝"
+   ],
+   "p": "Zhè shì Yuènán de yì zhǒng chuántǒng yìshù, fēicháng yǒu yìsi.",
+   "v": "Đây là một loại hình nghệ thuật truyền thống của Việt Nam, rất thú vị."
+  },
+  {
+   "q": "我看起来很冷静，其实＿＿特别紧张。",
+   "a": "内心",
+   "o": [
+    "期待",
+    "入",
+    "获奖"
+   ],
+   "p": "Wǒ kàn qǐlái hěn lěngjìng, qíshí nèixīn tèbié jǐnzhāng.",
+   "v": "Trông tôi có vẻ bình tĩnh, thật ra trong lòng rất hồi hộp."
+  },
+  {
+   "q": "你要有＿＿，你一定可以的！",
+   "a": "自信",
+   "o": [
+    "内心",
+    "作者",
+    "排"
+   ],
+   "p": "Nǐ yào yǒu zìxìn, nǐ yídìng kěyǐ de!",
+   "v": "Cậu phải có lòng tự tin, cậu nhất định làm được!"
+  },
+  {
+   "q": "小雪，你们的＿＿排好了吗？",
+   "a": "话剧",
+   "o": [
+    "庆祝",
+    "鼓掌",
+    "邀请"
+   ],
+   "p": "Xiǎoxuě, nǐmen de huàjù pái hǎo le ma?",
+   "v": "Tiểu Tuyết, vở kịch của các con tập xong chưa?"
+  },
+  {
+   "q": "我同学演＿＿歌手，他的歌声美极了。",
+   "a": "少年",
+   "o": [
+    "鼓掌",
+    "庆祝",
+    "报考"
+   ],
+   "p": "Wǒ tóngxué yǎn shàonián gēshǒu, tā de gēshēng měi jí le.",
+   "v": "Bạn con đóng ca sĩ thiếu niên, giọng hát của bạn ấy hay cực kỳ."
+  },
+  {
+   "q": "我同学演少年＿＿，他的歌声美极了。",
+   "a": "歌手",
+   "o": [
+    "鼓掌",
+    "庆祝",
+    "报考"
+   ],
+   "p": "Wǒ tóngxué yǎn shàonián gēshǒu, tā de gēshēng měi jí le.",
+   "v": "Bạn con đóng ca sĩ thiếu niên, giọng hát của bạn ấy hay cực kỳ."
+  },
+  {
+   "q": "他的＿＿美极了。",
+   "a": "歌声",
+   "o": [
+    "鼓掌",
+    "指",
+    "排"
+   ],
+   "p": "Tā de gēshēng měi jí le.",
+   "v": "Giọng hát của bạn ấy hay cực kỳ."
+  },
+  {
+   "q": "我们全家去山里＿＿了，在那儿住了一个星期。",
+   "a": "度假",
+   "o": [
+    "文字",
+    "话剧",
+    "读者"
+   ],
+   "p": "Wǒmen quánjiā qù shānlǐ dùjià le, zài nàr zhù le yí gè xīngqī.",
+   "v": "Cả nhà tôi lên núi nghỉ dưỡng, ở đó một tuần."
+  },
+  {
+   "q": "昨天晚上有一位著名歌手＿＿了两首歌。",
+   "a": "演唱",
+   "o": [
+    "演员",
+    "少年",
+    "功夫"
+   ],
+   "p": "Zuótiān wǎnshang yǒu yí wèi zhùmíng gēshǒu yǎnchàng le liǎng shǒu gē.",
+   "v": "Tối qua có một ca sĩ nổi tiếng hát hai bài."
+  },
+  {
+   "q": "经理不在，请您＿＿电话号码，好吗？",
+   "a": "留下",
+   "o": [
+    "作家",
+    "图片",
+    "演员"
+   ],
+   "p": "Jīnglǐ bú zài, qǐng nín liúxia diànhuà hàomǎ, hǎo ma?",
+   "v": "Giám đốc đi vắng, anh để lại số điện thoại được không ạ?"
+  },
+  {
+   "q": "电影院都坐满了，＿＿大部分是大学生。",
+   "a": "观众",
+   "o": [
+    "点头",
+    "报考",
+    "度假"
+   ],
+   "p": "Diànyǐngyuàn dōu zuòmǎn le, guānzhòng dàbùfen shì dàxuéshēng.",
+   "v": "Rạp chiếu phim kín chỗ, khán giả phần lớn là sinh viên."
+  },
+  {
+   "q": "你先上网做做＿＿，然后再去买吧。",
+   "a": "功课",
+   "o": [
+    "入",
+    "指",
+    "留下"
+   ],
+   "p": "Nǐ xiān shàngwǎng zuòzuo gōngkè, ránhòu zài qù mǎi ba.",
+   "v": "Cậu lên mạng tìm hiểu trước đi, rồi hãy đi mua."
+  },
+  {
+   "q": "＿＿们都非常棒，他们演唱得好听极了。",
+   "a": "演员",
+   "o": [
+    "留下",
+    "期待",
+    "指"
+   ],
+   "p": "Yǎnyuánmen dōu fēicháng bàng, tāmen yǎnchàng de hǎotīng jí le.",
+   "v": "Diễn viên nào cũng rất giỏi, họ hát hay cực kỳ."
+  },
+  {
+   "q": "咱们要看的这个京剧是＿＿演员们演的。",
+   "a": "青年",
+   "o": [
+    "演唱",
+    "整理",
+    "点头"
+   ],
+   "p": "Zánmen yào kàn de zhège Jīngjù shì qīngnián yǎnyuánmen yǎn de.",
+   "v": "Vở Kinh kịch bọn mình sắp xem là do các diễn viên trẻ diễn."
+  },
+  {
+   "q": "我先去网上查资料，查完后也＿＿给你们。",
+   "a": "转发",
+   "o": [
+    "歌手",
+    "世纪",
+    "图片"
+   ],
+   "p": "Wǒ xiān qù wǎngshàng chá zīliào, cháwán hòu yě zhuǎnfā gěi nǐmen.",
+   "v": "Tớ lên mạng tra tài liệu trước, tra xong tớ cũng gửi lại cho các cậu."
+  },
+  {
+   "q": "到时候咱们在大剧院＿＿见。",
+   "a": "入口",
+   "o": [
+    "留下",
+    "期待",
+    "度假"
+   ],
+   "p": "Dào shíhou zánmen zài dàjùyuàn rùkǒu jiàn.",
+   "v": "Đến hôm đó bọn mình gặp nhau ở cửa vào nhà hát."
+  },
+  {
+   "q": "妹妹在唱歌比赛中＿＿了！",
+   "a": "获奖",
+   "o": [
+    "作家",
+    "歌声",
+    "少年"
+   ],
+   "p": "Mèimei zài chànggē bǐsài zhōng huòjiǎng le!",
+   "v": "Em gái được giải trong cuộc thi hát rồi!"
+  },
+  {
+   "q": "三年没见了，我特别＿＿和你见面。",
+   "a": "期待",
+   "o": [
+    "读者",
+    "作家",
+    "功夫"
+   ],
+   "p": "Sān nián méi jiàn le, wǒ tèbié qīdài hé nǐ jiànmiàn.",
+   "v": "Ba năm không gặp rồi, mình rất mong được gặp cậu."
+  },
+  {
+   "q": "老师，我们想＿＿您来参加学校的文化节。",
+   "a": "邀请",
+   "o": [
+    "全部",
+    "话剧",
+    "观众"
+   ],
+   "p": "Lǎoshī, wǒmen xiǎng yāoqǐng nín lái cānjiā xuéxiào de wénhuàjié.",
+   "v": "Thưa cô, chúng em muốn mời cô đến dự lễ hội văn hoá của trường."
+  },
+  {
+   "q": "我们赢了，今天晚上一起去＿＿一下吧！",
+   "a": "庆祝",
+   "o": [
+    "图片",
+    "观众",
+    "文字"
+   ],
+   "p": "Wǒmen yíng le, jīntiān wǎnshang yìqǐ qù qìngzhù yíxià ba!",
+   "v": "Chúng mình thắng rồi, tối nay cùng đi ăn mừng nhé!"
+  },
+  {
+   "q": "＿＿座后，李文指着节目表说……",
+   "a": "入",
+   "o": [
+    "作家",
+    "读者",
+    "奖"
+   ],
+   "p": "Rùzuò hòu, Lǐ Wén zhǐzhe jiémùbiǎo shuō……",
+   "v": "Ngồi vào chỗ xong, Lý Văn chỉ vào tờ chương trình nói…"
+  },
+  {
+   "q": "李文＿＿着节目表说：“这些演员很专业。”",
+   "a": "指",
+   "o": [
+    "话剧",
+    "内心",
+    "少年"
+   ],
+   "p": "Lǐ Wén zhǐzhe jiémùbiǎo shuō: “Zhèxiē yǎnyuán hěn zhuānyè.”",
+   "v": "Lý Văn chỉ vào tờ chương trình nói: “Mấy diễn viên này rất chuyên nghiệp.”"
+  },
+  {
+   "q": "这些演员很专业，＿＿很深。",
+   "a": "功夫",
+   "o": [
+    "期待",
+    "整理",
+    "自信"
+   ],
+   "p": "Zhèxiē yǎnyuán hěn zhuānyè, gōngfu hěn shēn.",
+   "v": "Mấy diễn viên này rất chuyên nghiệp, tay nghề rất sâu."
+  },
+  {
+   "q": "他跑步比赛得了第一名，拿了一个大＿＿。",
+   "a": "奖",
+   "o": [
+    "整理",
+    "鼓掌",
+    "期待"
+   ],
+   "p": "Tā pǎobù bǐsài dé le dì yī míng, ná le yí gè dàjiǎng.",
+   "v": "Cậu ấy thi chạy được nhất, giành một giải lớn."
+  },
+  {
+   "q": "观众们不断＿＿。",
+   "a": "鼓掌",
+   "o": [
+    "全部",
+    "作品",
+    "歌声"
+   ],
+   "p": "Guānzhòngmen búduàn gǔzhǎng.",
+   "v": "Khán giả vỗ tay không ngớt."
+  },
+  {
+   "q": "李文＿＿说：“是啊，以后咱们还来看。”",
+   "a": "点头",
+   "o": [
+    "功课",
+    "歌声",
+    "观众"
+   ],
+   "p": "Lǐ Wén diǎntóu shuō: “Shì a, yǐhòu zánmen hái lái kàn.”",
+   "v": "Lý Văn gật đầu nói: “Đúng đấy, sau này bọn mình lại đến xem.”"
+  },
+  {
+   "q": "请问，这是谁的＿＿？",
+   "a": "作品",
+   "o": [
+    "度假",
+    "入",
+    "演唱"
+   ],
+   "p": "Qǐngwèn, zhè shì shuí de zuòpǐn?",
+   "v": "Cho hỏi, đây là tác phẩm của ai ạ?"
+  },
+  {
+   "q": "他特别喜欢写故事，想当一名＿＿。",
+   "a": "作家",
+   "o": [
+    "鼓掌",
+    "整理",
+    "入"
+   ],
+   "p": "Tā tèbié xǐhuan xiě gùshì, xiǎng dāng yì míng zuòjiā.",
+   "v": "Cậu ấy rất thích viết truyện, muốn làm nhà văn."
+  },
+  {
+   "q": "经理，会议的材料＿＿准备好了。",
+   "a": "全部",
+   "o": [
+    "邀请",
+    "度假",
+    "自信"
+   ],
+   "p": "Jīnglǐ, huìyì de cáiliào quánbù zhǔnbèi hǎo le.",
+   "v": "Thưa giám đốc, tài liệu cuộc họp đã chuẩn bị xong toàn bộ rồi ạ."
+  },
+  {
+   "q": "我今天晚上把笔记＿＿一下，再发给你。",
+   "a": "整理",
+   "o": [
+    "作家",
+    "文章",
+    "青年"
+   ],
+   "p": "Wǒ jīntiān wǎnshang bǎ bǐjì zhěnglǐ yíxià, zài fā gěi nǐ.",
+   "v": "Tối nay mình sắp xếp lại ghi chép rồi gửi cho cậu."
+  },
+  {
+   "q": "＿＿向世界介绍了13世纪时的中国。",
+   "a": "作者",
+   "o": [
+    "邀请",
+    "入",
+    "自信"
+   ],
+   "p": "Zuòzhě xiàng shìjiè jièshào le 13 shìjì shí de Zhōngguó.",
+   "v": "Tác giả giới thiệu với thế giới về Trung Quốc thế kỷ 13."
+  },
+  {
+   "q": "作者向世界介绍了13＿＿时的中国。",
+   "a": "世纪",
+   "o": [
+    "邀请",
+    "入",
+    "自信"
+   ],
+   "p": "Zuòzhě xiàng shìjiè jièshào le 13 shìjì shí de Zhōngguó.",
+   "v": "Tác giả giới thiệu với thế giới về Trung Quốc thế kỷ 13."
+  },
+  {
+   "q": "作为＿＿，读完这部作品后，我也很想成为作家。",
+   "a": "读者",
+   "o": [
+    "演唱",
+    "度假",
+    "入"
+   ],
+   "p": "Zuòwéi dúzhě, dúwán zhè bù zuòpǐn hòu, wǒ yě hěn xiǎng chéngwéi zuòjiā.",
+   "v": "Là một độc giả, đọc xong tác phẩm này, tôi cũng rất muốn trở thành nhà văn."
+  },
+  {
+   "q": "我去书店看到了中文＿＿的《马可·波罗游记》。",
+   "a": "版",
+   "o": [
+    "报考",
+    "庆祝",
+    "邀请"
+   ],
+   "p": "Wǒ qù shūdiàn kàndào le Zhōngwénbǎn de 《 Mǎkě · Bōluó Yóujì 》.",
+   "v": "Tôi ra hiệu sách, thấy bản tiếng Trung của cuốn “Marco Polo du ký”."
+  },
+  {
+   "q": "我决定把自己来中国后写的＿＿、日记等全部整理出来。",
+   "a": "文章",
+   "o": [
+    "邀请",
+    "指",
+    "转发"
+   ],
+   "p": "Wǒ juédìng bǎ zìjǐ lái Zhōngguó hòu xiě de wénzhāng, rìjì děng quánbù zhěnglǐ chūlái.",
+   "v": "Tôi quyết định sắp xếp lại toàn bộ bài viết, nhật ký… mình viết từ khi sang Trung Quốc."
+  },
+  {
+   "q": "完成一部＿＿加图片的作品。",
+   "a": "文字",
+   "o": [
+    "排",
+    "自信",
+    "指"
+   ],
+   "p": "Wánchéng yí bù wénzì jiā túpiàn de zuòpǐn.",
+   "v": "Hoàn thành một tác phẩm gồm chữ và hình."
+  },
+  {
+   "q": "完成一部文字加＿＿的作品。",
+   "a": "图片",
+   "o": [
+    "排",
+    "自信",
+    "指"
+   ],
+   "p": "Wánchéng yí bù wénzì jiā túpiàn de zuòpǐn.",
+   "v": "Hoàn thành một tác phẩm gồm chữ và hình."
+  },
+  {
+   "q": "＿＿中国语言文学专业的研究生。",
+   "a": "报考",
+   "o": [
+    "歌手",
+    "作者",
+    "图片"
+   ],
+   "p": "Bàokǎo Zhōngguó yǔyán wénxué zhuānyè de yánjiūshēng.",
+   "v": "Đăng ký thi cao học ngành Ngôn ngữ và Văn học Trung Quốc."
+  },
+  {
+   "q": "报考中国语言＿＿专业的研究生。",
+   "a": "文学",
+   "o": [
+    "整理",
+    "入",
+    "度假"
+   ],
+   "p": "Bàokǎo Zhōngguó yǔyán wénxué zhuānyè de yánjiūshēng.",
+   "v": "Đăng ký thi cao học ngành Ngôn ngữ và Văn học Trung Quốc."
+  }
+ ]
+}

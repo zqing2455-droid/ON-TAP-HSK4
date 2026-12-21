@@ -1,0 +1,747 @@
+{
+ "so": 20,
+ "han": "读书与旅行",
+ "sub": "41 từ mới",
+ "pool": [
+  {
+   "h": "堵车",
+   "p": "dǔchē",
+   "v": "tắc đường, kẹt xe",
+   "hv": "ĐỔ XA",
+   "loai": "động từ"
+  },
+  {
+   "h": "乘",
+   "p": "chéng",
+   "v": "đi (bằng), đáp (tàu, xe, máy bay)",
+   "hv": "THỪA",
+   "loai": "động từ"
+  },
+  {
+   "h": "难道",
+   "p": "nándào",
+   "v": "chẳng lẽ, lẽ nào",
+   "hv": "NAN ĐẠO",
+   "loai": "phó từ"
+  },
+  {
+   "h": "无",
+   "p": "wú",
+   "v": "không có (văn viết)",
+   "hv": "VÔ",
+   "loai": "động từ"
+  },
+  {
+   "h": "动车",
+   "p": "dòngchē",
+   "v": "tàu cao tốc (loại D)",
+   "hv": "ĐỘNG XA",
+   "loai": "danh từ"
+  },
+  {
+   "h": "车速",
+   "p": "chēsù",
+   "v": "tốc độ xe",
+   "hv": "XA TỐC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "列",
+   "p": "liè",
+   "v": "đoàn (tàu)",
+   "hv": "LIỆT",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "晚餐",
+   "p": "wǎncān",
+   "v": "bữa tối",
+   "hv": "VÃN XAN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "夜",
+   "p": "yè",
+   "v": "đêm",
+   "hv": "DẠ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "大巴",
+   "p": "dàbā",
+   "v": "xe khách, xe buýt cỡ lớn",
+   "hv": "ĐẠI BA",
+   "loai": "danh từ"
+  },
+  {
+   "h": "登机",
+   "p": "dēngjī",
+   "v": "lên máy bay",
+   "hv": "ĐĂNG CƠ",
+   "loai": "động từ"
+  },
+  {
+   "h": "航班",
+   "p": "hángbān",
+   "v": "chuyến bay (theo lịch)",
+   "hv": "HÀNG BAN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "旅客",
+   "p": "lǚkè",
+   "v": "hành khách, khách đi đường",
+   "hv": "LỮ KHÁCH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "靠",
+   "p": "kào",
+   "v": "sát, kề bên; dựa, tựa vào",
+   "hv": "KHÁO",
+   "loai": "động từ"
+  },
+  {
+   "h": "转机",
+   "p": "zhuǎnjī",
+   "v": "nối chuyến, đổi máy bay",
+   "hv": "CHUYỂN CƠ",
+   "loai": "động từ"
+  },
+  {
+   "h": "安检",
+   "p": "ānjiǎn",
+   "v": "kiểm tra an ninh",
+   "hv": "AN KIỂM",
+   "loai": "động từ"
+  },
+  {
+   "h": "小说",
+   "p": "xiǎoshuō",
+   "v": "tiểu thuyết, truyện",
+   "hv": "TIỂU THUYẾT",
+   "loai": "danh từ"
+  },
+  {
+   "h": "值机",
+   "p": "zhíjī",
+   "v": "làm thủ tục bay (check-in)",
+   "hv": "TRỊ CƠ",
+   "loai": "động từ"
+  },
+  {
+   "h": "牌",
+   "p": "pái",
+   "v": "thẻ, biển, bảng",
+   "hv": "BÀI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "窗户",
+   "p": "chuānghu",
+   "v": "cửa sổ",
+   "hv": "SONG HỘ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "所有",
+   "p": "suǒyǒu",
+   "v": "tất cả, mọi",
+   "hv": "SỞ HỮU",
+   "loai": "tính từ"
+  },
+  {
+   "h": "意见",
+   "p": "yìjiàn",
+   "v": "ý kiến; ý không hài lòng",
+   "hv": "Ý KIẾN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "百分之",
+   "p": "bǎi fēn zhī",
+   "v": "… phần trăm",
+   "hv": "BÁCH PHÂN CHI",
+   "loai": "cụm cố định"
+  },
+  {
+   "h": "节省",
+   "p": "jiéshěng",
+   "v": "tiết kiệm, bớt được",
+   "hv": "TIẾT TỈNH",
+   "loai": "động từ"
+  },
+  {
+   "h": "当",
+   "p": "dàng",
+   "v": "coi như, xem là",
+   "hv": "ĐÁNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "从中",
+   "p": "cóngzhōng",
+   "v": "từ đó, qua đó",
+   "hv": "TÙNG TRUNG",
+   "loai": "phó từ"
+  },
+  {
+   "h": "总结",
+   "p": "zǒngjié",
+   "v": "tổng kết, đúc rút",
+   "hv": "TỔNG KẾT",
+   "loai": "động từ"
+  },
+  {
+   "h": "道路",
+   "p": "dàolù",
+   "v": "đường sá, con đường",
+   "hv": "ĐẠO LỘ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "特点",
+   "p": "tèdiǎn",
+   "v": "đặc điểm",
+   "hv": "ĐẶC ĐIỂM",
+   "loai": "danh từ"
+  },
+  {
+   "h": "细",
+   "p": "xì",
+   "v": "kĩ, tỉ mỉ; nhỏ, mảnh",
+   "hv": "TẾ",
+   "loai": "tính từ"
+  },
+  {
+   "h": "烦恼",
+   "p": "fánnǎo",
+   "v": "phiền muộn; điều phiền lòng",
+   "hv": "PHIỀN NÃO",
+   "loai": "tính từ"
+  },
+  {
+   "h": "红包",
+   "p": "hóngbāo",
+   "v": "bao lì xì, phong bao mừng",
+   "hv": "HỒNG BAO",
+   "loai": "danh từ"
+  },
+  {
+   "h": "要是",
+   "p": "yàoshi",
+   "v": "nếu",
+   "hv": "YẾU THỊ",
+   "loai": "liên từ"
+  },
+  {
+   "h": "导游",
+   "p": "dǎoyóu",
+   "v": "hướng dẫn viên du lịch; hướng dẫn du lịch",
+   "hv": "ĐẠO DU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "解释",
+   "p": "jiěshì",
+   "v": "giải thích",
+   "hv": "GIẢI THÍCH",
+   "loai": "động từ"
+  },
+  {
+   "h": "流利",
+   "p": "liúlì",
+   "v": "lưu loát, trôi chảy",
+   "hv": "LƯU LỢI",
+   "loai": "tính từ"
+  },
+  {
+   "h": "卷",
+   "p": "juàn",
+   "v": "quyển (sách)",
+   "hv": "QUYỂN",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "里",
+   "p": "lǐ",
+   "v": "dặm Trung Quốc (bằng nửa cây số)",
+   "hv": "LÝ",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "少数",
+   "p": "shǎoshù",
+   "v": "số ít, thiểu số",
+   "hv": "THIỂU SỐ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "民族",
+   "p": "mínzú",
+   "v": "dân tộc",
+   "hv": "DÂN TỘC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "泼",
+   "p": "pō",
+   "v": "hắt, té (nước)",
+   "hv": "BÁT",
+   "loai": "động từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "对不起，路上＿＿，我来晚了。",
+   "a": "堵车",
+   "o": [
+    "百分之",
+    "车速",
+    "旅客"
+   ],
+   "p": "Duìbuqǐ, lùshàng dǔchē, wǒ lái wǎn le.",
+   "v": "Xin lỗi, đường tắc, tôi đến muộn."
+  },
+  {
+   "q": "出机场以后，请大家＿＿大巴去酒店。",
+   "a": "乘",
+   "o": [
+    "小说",
+    "少数",
+    "旅客"
+   ],
+   "p": "Chū jīchǎng yǐhòu, qǐng dàjiā chéng dàbā qù jiǔdiàn.",
+   "v": "Ra khỏi sân bay, mời mọi người đi xe khách về khách sạn."
+  },
+  {
+   "q": "今天是你的生日，＿＿你忘了吗？",
+   "a": "难道",
+   "o": [
+    "所有",
+    "列",
+    "泼"
+   ],
+   "p": "Jīntiān shì nǐ de shēngrì, nándào nǐ wàng le ma?",
+   "v": "Hôm nay là sinh nhật cậu, chẳng lẽ cậu quên rồi sao?"
+  },
+  {
+   "q": "房间＿＿人时，请关灯。",
+   "a": "无",
+   "o": [
+    "旅客",
+    "特点",
+    "里"
+   ],
+   "p": "Fángjiān wúrén shí, qǐng guāndēng.",
+   "v": "Khi phòng không có người, xin hãy tắt đèn."
+  },
+  {
+   "q": "＿＿车速也挺快啊！",
+   "a": "动车",
+   "o": [
+    "百分之",
+    "列",
+    "要是"
+   ],
+   "p": "Dòngchē chēsù yě tǐng kuài a!",
+   "v": "Tàu cao tốc chạy cũng nhanh phết nhỉ!"
+  },
+  {
+   "q": "动车＿＿也挺快啊！",
+   "a": "车速",
+   "o": [
+    "百分之",
+    "列",
+    "要是"
+   ],
+   "p": "Dòngchē chēsù yě tǐng kuài a!",
+   "v": "Tàu cao tốc chạy cũng nhanh phết nhỉ!"
+  },
+  {
+   "q": "这＿＿车晚上七点多到杭州。",
+   "a": "列",
+   "o": [
+    "红包",
+    "所有",
+    "无"
+   ],
+   "p": "Zhè liè chē wǎnshang qī diǎn duō dào Hángzhōu.",
+   "v": "Chuyến tàu này hơn bảy giờ tối tới Hàng Châu."
+  },
+  {
+   "q": "咱们在车上吃＿＿吧。",
+   "a": "晚餐",
+   "o": [
+    "节省",
+    "烦恼",
+    "值机"
+   ],
+   "p": "Zánmen zài chēshàng chī wǎncān ba.",
+   "v": "Bọn mình ăn tối trên tàu đi."
+  },
+  {
+   "q": "＿＿里的西湖更美。",
+   "a": "夜",
+   "o": [
+    "从中",
+    "列",
+    "流利"
+   ],
+   "p": "Yèli de Xī Hú gèng měi.",
+   "v": "Tây Hồ về đêm càng đẹp."
+  },
+  {
+   "q": "后天我们坐＿＿去苏州，看苏州园林。",
+   "a": "大巴",
+   "o": [
+    "要是",
+    "登机",
+    "从中"
+   ],
+   "p": "Hòutiān wǒmen zuò dàbā qù Sūzhōu, kàn Sūzhōu yuánlín.",
+   "v": "Ngày kia bọn mình đi xe khách sang Tô Châu, ngắm vườn cổ Tô Châu."
+  },
+  {
+   "q": "还没呢，十分钟以后才开始＿＿。",
+   "a": "登机",
+   "o": [
+    "细",
+    "民族",
+    "少数"
+   ],
+   "p": "Hái méi ne, shí fēn zhōng yǐhòu cái kāishǐ dēngjī.",
+   "v": "Chưa đâu, mười phút nữa mới bắt đầu lên máy bay."
+  },
+  {
+   "q": "我的＿＿推迟了两个小时，你晚点儿来吧。",
+   "a": "航班",
+   "o": [
+    "值机",
+    "泼",
+    "堵车"
+   ],
+   "p": "Wǒ de hángbān tuīchí le liǎng gè xiǎoshí, nǐ wǎn diǎnr lái ba.",
+   "v": "Chuyến bay của mình lùi hai tiếng, cậu đến muộn một chút nhé."
+  },
+  {
+   "q": "这位＿＿，您的包忘拿了。",
+   "a": "旅客",
+   "o": [
+    "登机",
+    "细",
+    "从中"
+   ],
+   "p": "Zhè wèi lǚkè, nín de bāo wàng ná le.",
+   "v": "Anh ơi, anh quên lấy túi rồi."
+  },
+  {
+   "q": "请给我一个＿＿窗户的座位。",
+   "a": "靠",
+   "o": [
+    "红包",
+    "从中",
+    "民族"
+   ],
+   "p": "Qǐng gěi wǒ yí gè kào chuānghu de zuòwèi.",
+   "v": "Cho tôi một chỗ ngồi sát cửa sổ."
+  },
+  {
+   "q": "我要在上海＿＿，得等四个小时。",
+   "a": "转机",
+   "o": [
+    "卷",
+    "旅客",
+    "意见"
+   ],
+   "p": "Wǒ yào zài Shànghǎi zhuǎnjī, děi děng sì gè xiǎoshí.",
+   "v": "Tôi phải nối chuyến ở Thượng Hải, phải đợi bốn tiếng."
+  },
+  {
+   "q": "＿＿完就等着登机了。",
+   "a": "安检",
+   "o": [
+    "烦恼",
+    "车速",
+    "卷"
+   ],
+   "p": "Ānjiǎn wán jiù děngzhe dēngjī le.",
+   "v": "Kiểm tra an ninh xong là chờ lên máy bay thôi."
+  },
+  {
+   "q": "我在读老舍的＿＿。",
+   "a": "小说",
+   "o": [
+    "靠",
+    "当",
+    "从中"
+   ],
+   "p": "Wǒ zài dú Lǎo Shě de xiǎoshuō.",
+   "v": "Tớ đang đọc tiểu thuyết của Lão Xá."
+  },
+  {
+   "q": "航班的＿＿员在叫大家登机呢。",
+   "a": "值机",
+   "o": [
+    "卷",
+    "要是",
+    "从中"
+   ],
+   "p": "Hángbān de zhíjīyuán zài jiào dàjiā dēngjī ne.",
+   "v": "Nhân viên của chuyến bay đang gọi mọi người lên máy bay kìa."
+  },
+  {
+   "q": "请拿好登机＿＿按顺序排队。",
+   "a": "牌",
+   "o": [
+    "细",
+    "烦恼",
+    "安检"
+   ],
+   "p": "Qǐng ná hǎo dēngjīpái àn shùnxù páiduì.",
+   "v": "Xin cầm sẵn thẻ lên máy bay và xếp hàng theo thứ tự."
+  },
+  {
+   "q": "终于上来了，我的座位靠＿＿。",
+   "a": "窗户",
+   "o": [
+    "烦恼",
+    "节省",
+    "要是"
+   ],
+   "p": "Zhōngyú shànglái le, wǒ de zuòwèi kào chuānghu.",
+   "v": "Cuối cùng cũng lên được, chỗ của mình sát cửa sổ."
+  },
+  {
+   "q": "＿＿人都到了，可以出发了。",
+   "a": "所有",
+   "o": [
+    "民族",
+    "车速",
+    "堵车"
+   ],
+   "p": "Suǒyǒu rén dōu dào le, kěyǐ chūfā le.",
+   "v": "Mọi người đến đủ cả rồi, xuất phát được rồi."
+  },
+  {
+   "q": "星期六去爬山吧，我没＿＿。",
+   "a": "意见",
+   "o": [
+    "难道",
+    "乘",
+    "登机"
+   ],
+   "p": "Xīngqī liù qù páshān ba, wǒ méi yìjiàn.",
+   "v": "Thứ Bảy đi leo núi nhé, tôi không có ý kiến gì."
+  },
+  {
+   "q": "网上买比商场便宜＿＿二十。",
+   "a": "百分之",
+   "o": [
+    "靠",
+    "晚餐",
+    "列"
+   ],
+   "p": "Wǎngshàng mǎi bǐ shāngchǎng piányi bǎi fēn zhī èrshí.",
+   "v": "Mua trên mạng rẻ hơn ở trung tâm thương mại hai mươi phần trăm."
+  },
+  {
+   "q": "自己带饭，每个月能＿＿三百块钱。",
+   "a": "节省",
+   "o": [
+    "细",
+    "小说",
+    "列"
+   ],
+   "p": "Zìjǐ dàifàn, měi gè yuè néng jiéshěng sānbǎi kuài qián.",
+   "v": "Tự mang cơm đi, mỗi tháng tiết kiệm được ba trăm tệ."
+  },
+  {
+   "q": "没关系，就＿＿什么都没发生吧。",
+   "a": "当",
+   "o": [
+    "卷",
+    "烦恼",
+    "意见"
+   ],
+   "p": "Méiguānxì, jiù dàng shénme dōu méi fāshēng ba.",
+   "v": "Không sao, cứ coi như chưa có chuyện gì xảy ra."
+  },
+  {
+   "q": "白家月、安妮和陈天中常外出旅行，＿＿了解中国。",
+   "a": "从中",
+   "o": [
+    "无",
+    "道路",
+    "节省"
+   ],
+   "p": "Bái Jiāyuè, Ānnī hé Chén Tiānzhōng cháng wàichū lǚxíng, cóngzhōng liǎojiě Zhōngguó.",
+   "v": "Gia Nguyệt, Annie và Thiên Trung hay đi du lịch đây đó, qua đó hiểu thêm về Trung Quốc."
+  },
+  {
+   "q": "他们还＿＿出几点旅行经验。",
+   "a": "总结",
+   "o": [
+    "列",
+    "大巴",
+    "晚餐"
+   ],
+   "p": "Tāmen hái zǒngjié chū jǐ diǎn lǚxíng jīngyàn.",
+   "v": "Họ còn đúc rút được mấy kinh nghiệm du lịch."
+  },
+  {
+   "q": "旅行前，要了解目的地天气、＿＿交通特点等。",
+   "a": "道路",
+   "o": [
+    "卷",
+    "节省",
+    "从中"
+   ],
+   "p": "Lǚxíng qián, yào liǎojiě mùdìdì tiānqì, dàolù jiāotōng tèdiǎn děng.",
+   "v": "Trước khi đi cần tìm hiểu thời tiết, đặc điểm đường sá giao thông nơi đến…"
+  },
+  {
+   "q": "旅行前，要了解目的地天气、道路交通＿＿等。",
+   "a": "特点",
+   "o": [
+    "卷",
+    "节省",
+    "从中"
+   ],
+   "p": "Lǚxíng qián, yào liǎojiě mùdìdì tiānqì, dàolù jiāotōng tèdiǎn děng.",
+   "v": "Trước khi đi cần tìm hiểu thời tiết, đặc điểm đường sá giao thông nơi đến…"
+  },
+  {
+   "q": "准备越＿＿，烦恼越少。",
+   "a": "细",
+   "o": [
+    "值机",
+    "安检",
+    "少数"
+   ],
+   "p": "Zhǔnbèi yuè xì, fánnǎo yuè shǎo.",
+   "v": "Chuẩn bị càng kĩ, phiền lòng càng ít."
+  },
+  {
+   "q": "准备越细，＿＿越少。",
+   "a": "烦恼",
+   "o": [
+    "值机",
+    "安检",
+    "少数"
+   ],
+   "p": "Zhǔnbèi yuè xì, fánnǎo yuè shǎo.",
+   "v": "Chuẩn bị càng kĩ, phiền lòng càng ít."
+  },
+  {
+   "q": "节省下来的钱就当是给自己的大“＿＿”了。",
+   "a": "红包",
+   "o": [
+    "烦恼",
+    "细",
+    "从中"
+   ],
+   "p": "Jiéshěng xiàlái de qián jiù dàng shì gěi zìjǐ de dà “hóngbāo” le.",
+   "v": "Tiền tiết kiệm được thì coi như “lì xì” lớn cho chính mình."
+  },
+  {
+   "q": "你＿＿来河内，一定要给我打电话。",
+   "a": "要是",
+   "o": [
+    "细",
+    "登机",
+    "泼"
+   ],
+   "p": "Nǐ yàoshi lái Hénèi, yídìng yào gěi wǒ dǎ diànhuà.",
+   "v": "Nếu cậu đến Hà Nội, nhất định phải gọi cho mình."
+  },
+  {
+   "q": "别担心，我给你当＿＿。",
+   "a": "导游",
+   "o": [
+    "安检",
+    "解释",
+    "细"
+   ],
+   "p": "Bié dānxīn, wǒ gěi nǐ dāng dǎoyóu.",
+   "v": "Đừng lo, mình làm hướng dẫn viên cho cậu."
+  },
+  {
+   "q": "你别生气，先听我＿＿一下。",
+   "a": "解释",
+   "o": [
+    "特点",
+    "流利",
+    "大巴"
+   ],
+   "p": "Nǐ bié shēngqì, xiān tīng wǒ jiěshì yíxià.",
+   "v": "Cậu đừng giận, nghe mình giải thích đã."
+  },
+  {
+   "q": "说得还不够＿＿，我要多练习。",
+   "a": "流利",
+   "o": [
+    "动车",
+    "晚餐",
+    "车速"
+   ],
+   "p": "Shuō de hái búgòu liúlì, wǒ yào duō liànxí.",
+   "v": "Nói vẫn chưa đủ trôi chảy, tôi phải luyện nhiều hơn."
+  },
+  {
+   "q": "读万＿＿书，行万里路。",
+   "a": "卷",
+   "o": [
+    "所有",
+    "转机",
+    "要是"
+   ],
+   "p": "Dú wàn juàn shū, xíng wàn lǐ lù.",
+   "v": "Đọc vạn quyển sách, đi vạn dặm đường."
+  },
+  {
+   "q": "读万卷书，行万＿＿路。",
+   "a": "里",
+   "o": [
+    "所有",
+    "转机",
+    "要是"
+   ],
+   "p": "Dú wàn juàn shū, xíng wàn lǐ lù.",
+   "v": "Đọc vạn quyển sách, đi vạn dặm đường."
+  },
+  {
+   "q": "白家月等人想了解＿＿民族泼水节，就去了西双版纳。",
+   "a": "少数",
+   "o": [
+    "所有",
+    "节省",
+    "登机"
+   ],
+   "p": "Bái Jiāyuè děng rén xiǎng liǎojiě shǎoshù mínzú Pōshuǐ Jié, jiù qù le Xīshuāngbǎnnà.",
+   "v": "Nhóm Gia Nguyệt muốn tìm hiểu lễ té nước của dân tộc thiểu số nên đã đến Tây Song Bản Nạp."
+  },
+  {
+   "q": "白家月等人想了解少数＿＿泼水节，就去了西双版纳。",
+   "a": "民族",
+   "o": [
+    "所有",
+    "节省",
+    "登机"
+   ],
+   "p": "Bái Jiāyuè děng rén xiǎng liǎojiě shǎoshù mínzú Pōshuǐ Jié, jiù qù le Xīshuāngbǎnnà.",
+   "v": "Nhóm Gia Nguyệt muốn tìm hiểu lễ té nước của dân tộc thiểu số nên đã đến Tây Song Bản Nạp."
+  },
+  {
+   "q": "被＿＿的水越多，新的一年就会越健康、幸福。",
+   "a": "泼",
+   "o": [
+    "旅客",
+    "烦恼",
+    "要是"
+   ],
+   "p": "Bèi pō de shuǐ yuè duō, xīn de yì nián jiù huì yuè jiànkāng, xìngfú.",
+   "v": "Được té càng nhiều nước thì năm mới càng khoẻ mạnh, hạnh phúc."
+  }
+ ]
+}

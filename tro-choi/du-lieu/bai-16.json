@@ -1,0 +1,736 @@
+{
+ "so": 16,
+ "han": "计划赶不上变化",
+ "sub": "41 từ mới",
+ "pool": [
+  {
+   "h": "本来",
+   "p": "běnlái",
+   "v": "vốn (định), lúc đầu; vốn có, ban đầu",
+   "hv": "BẢN LAI",
+   "loai": "phó từ"
+  },
+  {
+   "h": "只好",
+   "p": "zhǐhǎo",
+   "v": "đành, đành phải",
+   "hv": "CHỈ HẢO",
+   "loai": "phó từ"
+  },
+  {
+   "h": "推迟",
+   "p": "tuīchí",
+   "v": "hoãn, lùi lại",
+   "hv": "THÔI TRÌ",
+   "loai": "động từ"
+  },
+  {
+   "h": "取消",
+   "p": "qǔxiāo",
+   "v": "huỷ, huỷ bỏ",
+   "hv": "THỦ TIÊU",
+   "loai": "động từ"
+  },
+  {
+   "h": "可惜",
+   "p": "kěxī",
+   "v": "đáng tiếc, tiếc là",
+   "hv": "KHẢ TÍCH",
+   "loai": "tính từ"
+  },
+  {
+   "h": "赶上",
+   "p": "gǎnshàng",
+   "v": "đuổi kịp; kịp (giờ, xe)",
+   "hv": "CẢN THƯỢNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "旅行",
+   "p": "lǚxíng",
+   "v": "du lịch, đi xa",
+   "hv": "LỮ HÀNH",
+   "loai": "động từ"
+  },
+  {
+   "h": "确实",
+   "p": "quèshí",
+   "v": "quả thật, đúng là",
+   "hv": "XÁC THỰC",
+   "loai": "phó từ"
+  },
+  {
+   "h": "等到",
+   "p": "děngdào",
+   "v": "đợi đến khi, đến lúc",
+   "hv": "ĐẲNG ĐÁO",
+   "loai": "giới từ"
+  },
+  {
+   "h": "忽然",
+   "p": "hūrán",
+   "v": "bỗng nhiên, chợt",
+   "hv": "HỐT NHIÊN",
+   "loai": "phó từ"
+  },
+  {
+   "h": "调整",
+   "p": "tiáozhěng",
+   "v": "điều chỉnh",
+   "hv": "ĐIỀU CHỈNH",
+   "loai": "động từ"
+  },
+  {
+   "h": "并且",
+   "p": "bìngqiě",
+   "v": "và còn, hơn nữa",
+   "hv": "TỊNH THẢ",
+   "loai": "liên từ"
+  },
+  {
+   "h": "关键",
+   "p": "guānjiàn",
+   "v": "mấu chốt, then chốt",
+   "hv": "QUAN KIỆN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "早晨",
+   "p": "zǎochen",
+   "v": "sáng sớm",
+   "hv": "TẢO THẦN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "增加",
+   "p": "zēngjiā",
+   "v": "tăng thêm, thêm vào",
+   "hv": "TĂNG GIA",
+   "loai": "động từ"
+  },
+  {
+   "h": "错误",
+   "p": "cuòwù",
+   "v": "lỗi sai; sai lầm",
+   "hv": "THÁC NGỘ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "例子",
+   "p": "lìzi",
+   "v": "ví dụ",
+   "hv": "LỆ TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "把握",
+   "p": "bǎwò",
+   "v": "sự chắc chắn, phần chắc",
+   "hv": "BẢ ÁC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "相反",
+   "p": "xiāngfǎn",
+   "v": "trái lại; trái ngược",
+   "hv": "TƯƠNG PHẢN",
+   "loai": "liên từ"
+  },
+  {
+   "h": "轻松",
+   "p": "qīngsōng",
+   "v": "nhẹ nhõm, thoải mái",
+   "hv": "KHINH TÙNG",
+   "loai": "tính từ"
+  },
+  {
+   "h": "说不定",
+   "p": "shuōbudìng",
+   "v": "biết đâu, có khi",
+   "hv": "THUYẾT BẤT ĐỊNH",
+   "loai": "phó từ"
+  },
+  {
+   "h": "详细",
+   "p": "xiángxì",
+   "v": "chi tiết, tỉ mỉ",
+   "hv": "TƯỜNG TẾ",
+   "loai": "tính từ"
+  },
+  {
+   "h": "时间表",
+   "p": "shíjiānbiǎo",
+   "v": "thời gian biểu, lịch",
+   "hv": "THỜI GIAN BIỂU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "部分",
+   "p": "bùfen",
+   "v": "phần, một phần",
+   "hv": "BỘ PHẬN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "标准",
+   "p": "biāozhǔn",
+   "v": "chuẩn; tiêu chuẩn",
+   "hv": "TIÊU CHUẨN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "严格",
+   "p": "yángé",
+   "v": "nghiêm khắc, nghiêm ngặt",
+   "hv": "NGHIÊM CÁCH",
+   "loai": "tính từ"
+  },
+  {
+   "h": "取得",
+   "p": "qǔdé",
+   "v": "đạt được, giành được",
+   "hv": "THỦ ĐẮC",
+   "loai": "động từ"
+  },
+  {
+   "h": "灵活",
+   "p": "línghuó",
+   "v": "linh hoạt",
+   "hv": "LINH HOẠT",
+   "loai": "tính từ"
+  },
+  {
+   "h": "却",
+   "p": "què",
+   "v": "lại, mà lại (trái với điều tưởng)",
+   "hv": "KHƯỚC",
+   "loai": "phó từ"
+  },
+  {
+   "h": "不得不",
+   "p": "bùdébù",
+   "v": "buộc phải, không thể không",
+   "hv": "BẤT ĐẮC BẤT",
+   "loai": "phó từ"
+  },
+  {
+   "h": "约",
+   "p": "yuē",
+   "v": "hẹn; (phó từ) khoảng",
+   "hv": "ƯỚC",
+   "loai": "động từ"
+  },
+  {
+   "h": "失望",
+   "p": "shīwàng",
+   "v": "thất vọng",
+   "hv": "THẤT VỌNG",
+   "loai": "tính từ"
+  },
+  {
+   "h": "接受",
+   "p": "jiēshòu",
+   "v": "chấp nhận, tiếp nhận",
+   "hv": "TIẾP THỤ",
+   "loai": "động từ"
+  },
+  {
+   "h": "一切",
+   "p": "yíqiè",
+   "v": "tất cả, mọi thứ",
+   "hv": "NHẤT THIẾT",
+   "loai": "đại từ"
+  },
+  {
+   "h": "不便",
+   "p": "búbiàn",
+   "v": "bất tiện; không tiện (làm gì)",
+   "hv": "BẤT TIỆN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "也许",
+   "p": "yěxǔ",
+   "v": "có lẽ",
+   "hv": "DÃ HỨA",
+   "loai": "phó từ"
+  },
+  {
+   "h": "逛",
+   "p": "guàng",
+   "v": "dạo, đi dạo (phố, cửa hàng)",
+   "hv": "CUỐNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "有趣",
+   "p": "yǒuqù",
+   "v": "thú vị, hay",
+   "hv": "HỮU THÚ",
+   "loai": "tính từ"
+  },
+  {
+   "h": "观看",
+   "p": "guānkàn",
+   "v": "xem, theo dõi",
+   "hv": "QUAN KHÁN",
+   "loai": "động từ"
+  },
+  {
+   "h": "部",
+   "p": "bù",
+   "v": "bộ, cuốn (lượng từ)",
+   "hv": "BỘ",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "无法",
+   "p": "wúfǎ",
+   "v": "không thể, không có cách nào",
+   "hv": "VÔ PHÁP",
+   "loai": "động từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "我＿＿打算五点回家，可是经理说要开会。",
+   "a": "本来",
+   "o": [
+    "灵活",
+    "不便",
+    "赶上"
+   ],
+   "p": "Wǒ běnlái dǎsuan wǔ diǎn huíjiā, kěshì jīnglǐ shuō yào kāihuì.",
+   "v": "Tôi vốn định năm giờ về nhà, nhưng giám đốc bảo phải họp."
+  },
+  {
+   "q": "我忘带钥匙了，＿＿在咖啡店等家人回来。",
+   "a": "只好",
+   "o": [
+    "推迟",
+    "赶上",
+    "取得"
+   ],
+   "p": "Wǒ wàng dài yàoshi le, zhǐhǎo zài kāfēi diàn děng jiārén huílái.",
+   "v": "Tôi quên mang chìa khoá, đành ngồi ở quán cà phê đợi người nhà về."
+  },
+  {
+   "q": "星期五的考试＿＿到下星期一了。",
+   "a": "推迟",
+   "o": [
+    "时间表",
+    "可惜",
+    "详细"
+   ],
+   "p": "Xīngqī wǔ de kǎoshì tuīchí dào xià xīngqī yī le.",
+   "v": "Bài thi thứ Sáu hoãn sang thứ Hai tuần sau rồi."
+  },
+  {
+   "q": "您好，我想＿＿今天晚上订的座位。",
+   "a": "取消",
+   "o": [
+    "轻松",
+    "有趣",
+    "早晨"
+   ],
+   "p": "Nínhǎo, wǒ xiǎng qǔxiāo jīntiān wǎnshang dìng de zuòwèi.",
+   "v": "Chào chị, tôi muốn huỷ bàn đã đặt tối nay."
+  },
+  {
+   "q": "真＿＿，我昨天病了，没看成。",
+   "a": "可惜",
+   "o": [
+    "取得",
+    "调整",
+    "把握"
+   ],
+   "p": "Zhēn kěxī, wǒ zuótiān bìng le, méi kàn chéng.",
+   "v": "Tiếc thật, hôm qua mình ốm, không xem được."
+  },
+  {
+   "q": "我跑得很快，终于＿＿了最后一班车。",
+   "a": "赶上",
+   "o": [
+    "并且",
+    "说不定",
+    "可惜"
+   ],
+   "p": "Wǒ pǎo de hěn kuài, zhōngyú gǎnshàng le zuìhòu yì bān chē.",
+   "v": "Mình chạy thật nhanh, cuối cùng cũng kịp chuyến xe cuối."
+  },
+  {
+   "q": "看来你的＿＿计划只能推迟了。",
+   "a": "旅行",
+   "o": [
+    "忽然",
+    "有趣",
+    "一切"
+   ],
+   "p": "Kànlái nǐ de lǚxíng jìhuà zhǐnéng tuīchí le.",
+   "v": "Xem ra kế hoạch du lịch của cậu chỉ còn cách hoãn lại thôi."
+  },
+  {
+   "q": "学习＿＿要放在第一位。",
+   "a": "确实",
+   "o": [
+    "推迟",
+    "一切",
+    "赶上"
+   ],
+   "p": "Xuéxí quèshí yào fàngzài dìyī wèi.",
+   "v": "Việc học đúng là phải đặt lên hàng đầu."
+  },
+  {
+   "q": "＿＿考试结束后，你再找个时间去。",
+   "a": "等到",
+   "o": [
+    "无法",
+    "失望",
+    "本来"
+   ],
+   "p": "Děngdào kǎoshì jiéshù hòu, nǐ zài zhǎo gè shíjiān qù.",
+   "v": "Đợi thi xong, cậu tìm lúc khác rồi đi."
+  },
+  {
+   "q": "我＿＿想起来，家里的空调还没关。",
+   "a": "忽然",
+   "o": [
+    "一切",
+    "并且",
+    "取消"
+   ],
+   "p": "Wǒ hūrán xiǎng qǐlái, jiālǐ de kōngtiáo hái méi guān.",
+   "v": "Tôi chợt nhớ ra điều hoà ở nhà vẫn chưa tắt."
+  },
+  {
+   "q": "经理，下午有客人来，会议时间可以＿＿一下吗？",
+   "a": "调整",
+   "o": [
+    "一切",
+    "错误",
+    "并且"
+   ],
+   "p": "Jīnglǐ, xiàwǔ yǒu kèrén lái, huìyì shíjiān kěyǐ tiáozhěng yíxià ma?",
+   "v": "Giám đốc ơi, chiều nay có khách đến, giờ họp có thể điều chỉnh một chút không ạ?"
+  },
+  {
+   "q": "新同事中文说得很好，＿＿工作很认真。",
+   "a": "并且",
+   "o": [
+    "接受",
+    "也许",
+    "无法"
+   ],
+   "p": "Xīn tóngshì Zhōngwén shuō de hěn hǎo, bìngqiě gōngzuò hěn rènzhēn.",
+   "v": "Đồng nghiệp mới nói tiếng Trung rất giỏi, hơn nữa làm việc rất nghiêm túc."
+  },
+  {
+   "q": "想说好中文，＿＿是每天都要开口说。",
+   "a": "关键",
+   "o": [
+    "失望",
+    "只好",
+    "标准"
+   ],
+   "p": "Xiǎng shuōhǎo Zhōngwén, guānjiàn shì měi tiān dōu yào kāikǒu shuō.",
+   "v": "Muốn nói tiếng Trung giỏi, mấu chốt là ngày nào cũng phải mở miệng nói."
+  },
+  {
+   "q": "刚接到通知，明天＿＿的会议，时间改到下周了。",
+   "a": "早晨",
+   "o": [
+    "观看",
+    "取得",
+    "赶上"
+   ],
+   "p": "Gāng jiēdào tōngzhī, míngtiān zǎochen de huìyì, shíjiān gǎi dào xià zhōu le.",
+   "v": "Vừa nhận thông báo, cuộc họp sáng mai đổi sang tuần sau rồi."
+  },
+  {
+   "q": "那再看看有没有新的安排，或者＿＿的会议内容。",
+   "a": "增加",
+   "o": [
+    "关键",
+    "把握",
+    "时间表"
+   ],
+   "p": "Nà zài kànkan yǒu méiyǒu xīn de ānpái, huòzhě zēngjiā de huìyì nèiróng.",
+   "v": "Thế xem lại có sắp xếp gì mới, hay nội dung họp nào thêm vào không."
+  },
+  {
+   "q": "再检查一下有没有细节上的＿＿。",
+   "a": "错误",
+   "o": [
+    "相反",
+    "取消",
+    "严格"
+   ],
+   "p": "Zài jiǎnchá yíxià yǒu méiyǒu xìjié shàng de cuòwù.",
+   "v": "Kiểm tra lại xem có lỗi nào ở chi tiết không."
+  },
+  {
+   "q": "试着增加一些＿＿，把内容准备得更全一些。",
+   "a": "例子",
+   "o": [
+    "并且",
+    "无法",
+    "调整"
+   ],
+   "p": "Shìzhe zēngjiā yìxiē lìzi, bǎ nèiróng zhǔnbèi de gèng quán yìxiē.",
+   "v": "Thử thêm vài ví dụ, chuẩn bị nội dung đầy đủ hơn một chút."
+  },
+  {
+   "q": "任务太多了，我没有＿＿这周能完成。",
+   "a": "把握",
+   "o": [
+    "旅行",
+    "不得不",
+    "有趣"
+   ],
+   "p": "Rènwu tài duō le, wǒ méiyǒu bǎwò zhè zhōu néng wánchéng.",
+   "v": "Việc nhiều quá, mình không dám chắc tuần này làm xong."
+  },
+  {
+   "q": "我不讨厌下雨，＿＿，我很喜欢，因为很凉快。",
+   "a": "相反",
+   "o": [
+    "把握",
+    "取消",
+    "约"
+   ],
+   "p": "Wǒ bù tǎoyàn xiàyǔ, xiāngfǎn, wǒ hěn xǐhuan, yīnwèi hěn liángkuai.",
+   "v": "Tôi không ghét trời mưa, trái lại tôi rất thích, vì mát mẻ."
+  },
+  {
+   "q": "终于考完了，现在我感觉很＿＿。",
+   "a": "轻松",
+   "o": [
+    "不得不",
+    "部分",
+    "逛"
+   ],
+   "p": "Zhōngyú kǎo wán le, xiànzài wǒ gǎnjué hěn qīngsōng.",
+   "v": "Cuối cùng cũng thi xong, giờ tôi thấy nhẹ cả người."
+  },
+  {
+   "q": "你试着申请一下吧，＿＿能拿到奖学金。",
+   "a": "说不定",
+   "o": [
+    "赶上",
+    "灵活",
+    "取消"
+   ],
+   "p": "Nǐ shìzhe shēnqǐng yíxià ba, shuōbudìng néng nádào jiǎngxuéjīn.",
+   "v": "Cậu cứ thử nộp đơn đi, biết đâu lại giành được học bổng."
+  },
+  {
+   "q": "然后按照＿＿的时间表去完成任务，觉得这样做更有把握。",
+   "a": "详细",
+   "o": [
+    "相反",
+    "逛",
+    "取消"
+   ],
+   "p": "Ránhòu ànzhào xiángxì de shíjiānbiǎo qù wánchéng rènwu, juéde zhèyàng zuò gèng yǒu bǎwò.",
+   "v": "Rồi làm việc theo thời gian biểu chi tiết, thấy làm như vậy chắc chắn hơn."
+  },
+  {
+   "q": "然后按照详细的＿＿去完成任务。",
+   "a": "时间表",
+   "o": [
+    "可惜",
+    "严格",
+    "旅行"
+   ],
+   "p": "Ránhòu ànzhào xiángxì de shíjiānbiǎo qù wánchéng rènwu.",
+   "v": "Rồi hoàn thành công việc theo thời gian biểu chi tiết."
+  },
+  {
+   "q": "相反，也有一＿＿人不爱做计划。",
+   "a": "部分",
+   "o": [
+    "忽然",
+    "逛",
+    "详细"
+   ],
+   "p": "Xiāngfǎn, yě yǒu yí bùfen rén bú ài zuò jìhuà.",
+   "v": "Ngược lại, cũng có một số người không thích lập kế hoạch."
+  },
+  {
+   "q": "其实，事前做计划是好是坏没有＿＿答案。",
+   "a": "标准",
+   "o": [
+    "确实",
+    "接受",
+    "只好"
+   ],
+   "p": "Qíshí, shìqián zuò jìhuà shì hǎo shì huài méiyǒu biāozhǔn dá’àn.",
+   "v": "Thực ra, lập kế hoạch trước là tốt hay xấu thì không có đáp án chuẩn."
+  },
+  {
+   "q": "＿＿按照计划做事，常常能取得不错的效果。",
+   "a": "严格",
+   "o": [
+    "增加",
+    "接受",
+    "忽然"
+   ],
+   "p": "Yángé ànzhào jìhuà zuòshì, chángcháng néng qǔdé búcuò de xiàoguǒ.",
+   "v": "Làm việc đúng theo kế hoạch thường đạt hiệu quả khá tốt."
+  },
+  {
+   "q": "严格按照计划做事，常常能＿＿不错的效果。",
+   "a": "取得",
+   "o": [
+    "忽然",
+    "早晨",
+    "不得不"
+   ],
+   "p": "Yángé ànzhào jìhuà zuòshì, chángcháng néng qǔdé búcuò de xiàoguǒ.",
+   "v": "Làm việc đúng theo kế hoạch thường đạt hiệu quả khá tốt."
+  },
+  {
+   "q": "只要既能按时完成任务，又能根据情况＿＿调整，就是适合自己的方式。",
+   "a": "灵活",
+   "o": [
+    "时间表",
+    "也许",
+    "接受"
+   ],
+   "p": "Zhǐyào jì néng ànshí wánchéng rènwu, yòu néng gēnjù qíngkuàng línghuó tiáozhěng, jiùshì shìhé zìjǐ de fāngshì.",
+   "v": "Chỉ cần vừa xong việc đúng hạn, vừa điều chỉnh linh hoạt theo tình hình, thì đó là cách hợp với mình."
+  },
+  {
+   "q": "弟弟很少复习，＿＿每次都考得很好。",
+   "a": "却",
+   "o": [
+    "部",
+    "推迟",
+    "详细"
+   ],
+   "p": "Dìdi hěnshǎo fùxí, què měi cì dōu kǎo de hěn hǎo.",
+   "v": "Em trai ít khi ôn bài, vậy mà lần nào cũng thi tốt."
+  },
+  {
+   "q": "我的腿很疼，＿＿休息一个月。",
+   "a": "不得不",
+   "o": [
+    "逛",
+    "标准",
+    "取消"
+   ],
+   "p": "Wǒ de tuǐ hěn téng, bùdébù xiūxi yí gè yuè.",
+   "v": "Chân tôi rất đau, buộc phải nghỉ một tháng."
+  },
+  {
+   "q": "我现在要去上班，周末我＿＿你一起吃饭吧。",
+   "a": "约",
+   "o": [
+    "关键",
+    "并且",
+    "也许"
+   ],
+   "p": "Wǒ xiànzài yào qù shàngbān, zhōumò wǒ yuē nǐ yìqǐ chīfàn ba.",
+   "v": "Giờ mình phải đi làm, cuối tuần mình hẹn cậu đi ăn nhé."
+  },
+  {
+   "q": "网上都说那家饭馆很好，可是菜很一般，我很＿＿。",
+   "a": "失望",
+   "o": [
+    "相反",
+    "忽然",
+    "一切"
+   ],
+   "p": "Wǎngshàng dōu shuō nà jiā fànguǎn hěn hǎo, kěshì cài hěn yìbān, wǒ hěn shīwàng.",
+   "v": "Trên mạng ai cũng khen quán đó, mà món ăn bình thường thôi, tôi rất thất vọng."
+  },
+  {
+   "q": "谢谢老师，我＿＿您的建议，马上改。",
+   "a": "接受",
+   "o": [
+    "一切",
+    "部分",
+    "失望"
+   ],
+   "p": "Xièxie lǎoshī, wǒ jiēshòu nín de jiànyì, mǎshàng gǎi.",
+   "v": "Em cảm ơn cô, em xin nhận góp ý của cô và sửa ngay."
+  },
+  {
+   "q": "有时候，你准备好了＿＿，却突然出现了新情况。",
+   "a": "一切",
+   "o": [
+    "错误",
+    "约",
+    "取得"
+   ],
+   "p": "Yǒushíhou, nǐ zhǔnbèi hǎo le yíqiè, què tūrán chūxiàn le xīn qíngkuàng.",
+   "v": "Có lúc bạn đã chuẩn bị xong mọi thứ, vậy mà bỗng có tình huống mới."
+  },
+  {
+   "q": "虽然变化经常打乱计划，给我们带来＿＿，甚至让人感到失望。",
+   "a": "不便",
+   "o": [
+    "早晨",
+    "约",
+    "却"
+   ],
+   "p": "Suīrán biànhuà jīngcháng dǎluàn jìhuà, gěi wǒmen dàilái búbiàn, shènzhì ràng rén gǎndào shīwàng.",
+   "v": "Tuy thay đổi hay làm xáo trộn kế hoạch, gây bất tiện, thậm chí khiến người ta thất vọng."
+  },
+  {
+   "q": "但这些变化＿＿会给生活带来新的可能。",
+   "a": "也许",
+   "o": [
+    "等到",
+    "逛",
+    "旅行"
+   ],
+   "p": "Dàn zhèxiē biànhuà yěxǔ huì gěi shēnghuó dàilái xīn de kěnéng.",
+   "v": "Nhưng những thay đổi ấy có lẽ sẽ đem đến khả năng mới cho cuộc sống."
+  },
+  {
+   "q": "发现那里也很＿＿。",
+   "a": "有趣",
+   "o": [
+    "早晨",
+    "并且",
+    "赶上"
+   ],
+   "p": "Fāxiàn nàlǐ yě hěn yǒuqù.",
+   "v": "Thấy ở đó cũng rất thú vị."
+  },
+  {
+   "q": "没见到朋友，于是在家＿＿了一部电影，心情也变得很愉快。",
+   "a": "观看",
+   "o": [
+    "关键",
+    "相反",
+    "本来"
+   ],
+   "p": "Méi jiàndào péngyou, yúshì zàijiā guānkàn le yí bù diànyǐng, xīnqíng yě biàn de hěn yúkuài.",
+   "v": "Không gặp được bạn, thế là ở nhà xem một bộ phim, lòng cũng vui hẳn lên."
+  },
+  {
+   "q": "于是在家观看了一＿＿电影。",
+   "a": "部",
+   "o": [
+    "只好",
+    "取消",
+    "关键"
+   ],
+   "p": "Yúshì zàijiā guānkàn le yí bù diànyǐng.",
+   "v": "Thế là ở nhà xem một bộ phim."
+  },
+  {
+   "q": "生活中很多变化是＿＿提前知道的。",
+   "a": "无法",
+   "o": [
+    "时间表",
+    "相反",
+    "关键"
+   ],
+   "p": "Shēnghuó zhōng hěn duō biànhuà shì wúfǎ tíqián zhīdào de.",
+   "v": "Trong cuộc sống, có nhiều thay đổi không thể biết trước."
+  }
+ ]
+}

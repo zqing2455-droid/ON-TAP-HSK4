@@ -1,0 +1,747 @@
+{
+ "so": 17,
+ "han": "运动让我更健康",
+ "sub": "41 từ mới",
+ "pool": [
+  {
+   "h": "路过",
+   "p": "lùguò",
+   "v": "đi ngang qua",
+   "hv": "LỘ QUÁ",
+   "loai": "động từ"
+  },
+  {
+   "h": "趟",
+   "p": "tàng",
+   "v": "chuyến, lượt (đi rồi về)",
+   "hv": "THẢNG",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "健身",
+   "p": "jiànshēn",
+   "v": "tập gym, tập thể hình, rèn sức khoẻ",
+   "hv": "KIỆN THÂN",
+   "loai": "động từ"
+  },
+  {
+   "h": "体重",
+   "p": "tǐzhòng",
+   "v": "cân nặng (của người)",
+   "hv": "THỂ TRỌNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "健身房",
+   "p": "jiànshēnfáng",
+   "v": "phòng tập (gym)",
+   "hv": "KIỆN THÂN PHÒNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "会员",
+   "p": "huìyuán",
+   "v": "hội viên, thành viên",
+   "hv": "HỘI VIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "教练",
+   "p": "jiàoliàn",
+   "v": "huấn luyện viên",
+   "hv": "GIÁO LUYỆN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "动作",
+   "p": "dòngzuò",
+   "v": "động tác, cử động",
+   "hv": "ĐỘNG TÁC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "科学",
+   "p": "kēxué",
+   "v": "khoa học, hợp lí; khoa học (ngành)",
+   "hv": "KHOA HỌC",
+   "loai": "tính từ"
+  },
+  {
+   "h": "受伤",
+   "p": "shòushāng",
+   "v": "bị thương",
+   "hv": "THỤ THƯƠNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "饼干",
+   "p": "bǐnggān",
+   "v": "bánh quy",
+   "hv": "BÍNH CAN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "酸奶",
+   "p": "suānnǎi",
+   "v": "sữa chua",
+   "hv": "TOAN NÃI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "果汁",
+   "p": "guǒzhī",
+   "v": "nước ép trái cây",
+   "hv": "QUẢ TRẤP",
+   "loai": "danh từ"
+  },
+  {
+   "h": "其中",
+   "p": "qízhōng",
+   "v": "trong đó, trong số đó",
+   "hv": "KỲ TRUNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "好处",
+   "p": "hǎochù",
+   "v": "ích lợi, cái lợi",
+   "hv": "HẢO XỨ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "准确",
+   "p": "zhǔnquè",
+   "v": "chính xác, chuẩn xác",
+   "hv": "CHUẨN XÁC",
+   "loai": "tính từ"
+  },
+  {
+   "h": "表扬",
+   "p": "biǎoyáng",
+   "v": "khen ngợi",
+   "hv": "BIỂU DƯƠNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "鼓励",
+   "p": "gǔlì",
+   "v": "khích lệ, động viên",
+   "hv": "CỔ LỆ",
+   "loai": "động từ"
+  },
+  {
+   "h": "操场",
+   "p": "cāochǎng",
+   "v": "sân trường, sân tập",
+   "hv": "THAO TRƯỜNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "之",
+   "p": "zhī",
+   "v": "(trợ từ nối định ngữ với danh từ, ≈ 的, văn viết)",
+   "hv": "CHI",
+   "loai": "trợ từ"
+  },
+  {
+   "h": "火",
+   "p": "huǒ",
+   "v": "nổi, “hot”, đông khách",
+   "hv": "HOẢ",
+   "loai": "tính từ"
+  },
+  {
+   "h": "设备",
+   "p": "shèbèi",
+   "v": "thiết bị, trang thiết bị",
+   "hv": "THIẾT BỊ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "全身",
+   "p": "quánshēn",
+   "v": "toàn thân, khắp người",
+   "hv": "TOÀN THÂN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "仅仅",
+   "p": "jǐnjǐn",
+   "v": "chỉ, vẻn vẹn",
+   "hv": "CẬN CẬN",
+   "loai": "phó từ"
+  },
+  {
+   "h": "进步",
+   "p": "jìnbù",
+   "v": "tiến bộ",
+   "hv": "TIẾN BỘ",
+   "loai": "động từ"
+  },
+  {
+   "h": "帅",
+   "p": "shuài",
+   "v": "đẹp trai, bảnh, ngầu",
+   "hv": "SOÁI",
+   "loai": "tính từ"
+  },
+  {
+   "h": "不断",
+   "p": "búduàn",
+   "v": "không ngừng, liên tục",
+   "hv": "BẤT ĐOẠN",
+   "loai": "phó từ"
+  },
+  {
+   "h": "梦想",
+   "p": "mèngxiǎng",
+   "v": "ước mơ; mơ ước",
+   "hv": "MỘNG TƯỞNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "赢",
+   "p": "yíng",
+   "v": "thắng",
+   "hv": "DOANH",
+   "loai": "động từ"
+  },
+  {
+   "h": "连",
+   "p": "lián",
+   "v": "đến cả, ngay cả",
+   "hv": "LIÊN",
+   "loai": "giới từ"
+  },
+  {
+   "h": "乒乓球",
+   "p": "pīngpāngqiú",
+   "v": "bóng bàn",
+   "hv": "BINH BÀNG CẦU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "队",
+   "p": "duì",
+   "v": "đội",
+   "hv": "ĐỘI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "项",
+   "p": "xiàng",
+   "v": "môn, hạng mục, điều",
+   "hv": "HẠNG",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "赢得",
+   "p": "yíngdé",
+   "v": "giành được",
+   "hv": "DOANH ĐẮC",
+   "loai": "động từ"
+  },
+  {
+   "h": "叫作",
+   "p": "jiàozuò",
+   "v": "gọi là, được gọi là",
+   "hv": "KHIẾU TÁC",
+   "loai": "động từ"
+  },
+  {
+   "h": "梦",
+   "p": "mèng",
+   "v": "giấc mơ; mơ (thấy)",
+   "hv": "MỘNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "队员",
+   "p": "duìyuán",
+   "v": "thành viên đội",
+   "hv": "ĐỘI VIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "训练",
+   "p": "xùnliàn",
+   "v": "huấn luyện, tập luyện (có kế hoạch)",
+   "hv": "HUẤN LUYỆN",
+   "loai": "động từ"
+  },
+  {
+   "h": "球队",
+   "p": "qiúduì",
+   "v": "đội bóng",
+   "hv": "CẦU ĐỘI",
+   "loai": "danh từ"
+  },
+  {
+   "h": "球迷",
+   "p": "qiúmí",
+   "v": "người hâm mộ bóng",
+   "hv": "CẦU MÊ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "大赛",
+   "p": "dàsài",
+   "v": "giải đấu lớn, cuộc thi lớn",
+   "hv": "ĐẠI TÁI",
+   "loai": "danh từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "我一会儿正好＿＿咖啡店，帮你买一杯吧。",
+   "a": "路过",
+   "o": [
+    "教练",
+    "会员",
+    "仅仅"
+   ],
+   "p": "Wǒ yíhuìr zhènghǎo lùguò kāfēi diàn, bāng nǐ mǎi yì bēi ba.",
+   "v": "Lát nữa mình đi ngang qua quán cà phê, mua giúp cậu một cốc nhé."
+  },
+  {
+   "q": "材料不够，我还得再跑一＿＿。",
+   "a": "趟",
+   "o": [
+    "赢得",
+    "体重",
+    "大赛"
+   ],
+   "p": "Cáiliào búgòu, wǒ hái děi zài pǎo yí tàng.",
+   "v": "Giấy tờ chưa đủ, tôi còn phải chạy thêm một chuyến nữa."
+  },
+  {
+   "q": "我今年开始＿＿，每个星期去三次。",
+   "a": "健身",
+   "o": [
+    "科学",
+    "其中",
+    "趟"
+   ],
+   "p": "Wǒ jīnnián kāishǐ jiànshēn, měi gè xīngqī qù sān cì.",
+   "v": "Năm nay tôi bắt đầu tập gym, mỗi tuần đi ba buổi."
+  },
+  {
+   "q": "医生，我的＿＿最近下降了两公斤。",
+   "a": "体重",
+   "o": [
+    "准确",
+    "之",
+    "不断"
+   ],
+   "p": "Yīshēng, wǒ de tǐzhòng zuìjìn xiàjiàng le liǎng gōngjīn.",
+   "v": "Bác sĩ ơi, dạo này cân nặng của tôi giảm hai cân."
+  },
+  {
+   "q": "我上个星期发现单位旁边新开了一家＿＿。",
+   "a": "健身房",
+   "o": [
+    "路过",
+    "进步",
+    "仅仅"
+   ],
+   "p": "Wǒ shàng gè xīngqī fāxiàn dānwèi pángbiān xīn kāi le yì jiā jiànshēnfáng.",
+   "v": "Tuần trước em phát hiện cạnh cơ quan mới mở một phòng gym."
+  },
+  {
+   "q": "当时正好有打折活动，我就办了一张＿＿卡。",
+   "a": "会员",
+   "o": [
+    "鼓励",
+    "训练",
+    "表扬"
+   ],
+   "p": "Dāngshí zhènghǎo yǒu dǎzhé huódòng, wǒ jiù bàn le yì zhāng huìyuánkǎ.",
+   "v": "Lúc đó đúng đợt giảm giá nên em làm luôn một thẻ hội viên."
+  },
+  {
+   "q": "你应该找一位游泳＿＿。",
+   "a": "教练",
+   "o": [
+    "受伤",
+    "帅",
+    "连"
+   ],
+   "p": "Nǐ yīnggāi zhǎo yí wèi yóuyǒng jiàoliàn.",
+   "v": "Cậu nên tìm một huấn luyện viên bơi."
+  },
+  {
+   "q": "这个＿＿有点儿难，你慢点儿做。",
+   "a": "动作",
+   "o": [
+    "赢得",
+    "火",
+    "科学"
+   ],
+   "p": "Zhège dòngzuò yǒudiǎnr nán, nǐ màn diǎnr zuò.",
+   "v": "Động tác này hơi khó, cậu làm chậm thôi."
+  },
+  {
+   "q": "这样学习不＿＿，学一个小时就应该休息一下。",
+   "a": "科学",
+   "o": [
+    "之",
+    "受伤",
+    "路过"
+   ],
+   "p": "Zhèyàng xuéxí bù kēxué, xué yí gè xiǎoshí jiù yīnggāi xiūxi yíxià.",
+   "v": "Học như thế không khoa học, học một tiếng là nên nghỉ một chút."
+  },
+  {
+   "q": "我上个星期踢足球＿＿了，医生让我休息一个月。",
+   "a": "受伤",
+   "o": [
+    "火",
+    "队",
+    "教练"
+   ],
+   "p": "Wǒ shàng gè xīngqī tī zúqiú shòushāng le, yīshēng ràng wǒ xiūxi yí gè yuè.",
+   "v": "Tuần trước tôi đá bóng bị thương, bác sĩ bảo nghỉ một tháng."
+  },
+  {
+   "q": "我带了＿＿、酸奶和果汁，一会儿吃完了再去。",
+   "a": "饼干",
+   "o": [
+    "进步",
+    "训练",
+    "帅"
+   ],
+   "p": "Wǒ dài le bǐnggān, suānnǎi hé guǒzhī, yíhuìr chī wán le zài qù.",
+   "v": "Em có mang bánh quy, sữa chua với nước ép, lát nữa ăn xong rồi đi."
+  },
+  {
+   "q": "我带了饼干、＿＿和果汁，一会儿吃完了再去。",
+   "a": "酸奶",
+   "o": [
+    "进步",
+    "训练",
+    "帅"
+   ],
+   "p": "Wǒ dài le bǐnggān, suānnǎi hé guǒzhī, yíhuìr chī wán le zài qù.",
+   "v": "Em có mang bánh quy, sữa chua với nước ép, lát nữa ăn xong rồi đi."
+  },
+  {
+   "q": "我带了饼干、酸奶和＿＿，一会儿吃完了再去。",
+   "a": "果汁",
+   "o": [
+    "进步",
+    "训练",
+    "帅"
+   ],
+   "p": "Wǒ dài le bǐnggān, suānnǎi hé guǒzhī, yíhuìr chī wán le zài qù.",
+   "v": "Em có mang bánh quy, sữa chua với nước ép, lát nữa ăn xong rồi đi."
+  },
+  {
+   "q": "我们部门有八个人，＿＿三个会说中文。",
+   "a": "其中",
+   "o": [
+    "进步",
+    "赢",
+    "表扬"
+   ],
+   "p": "Wǒmen bùmén yǒu bā gè rén, qízhōng sān gè huì shuō Zhōngwén.",
+   "v": "Bộ phận tôi có tám người, trong đó ba người biết nói tiếng Trung."
+  },
+  {
+   "q": "你别一直看手机，这样对眼睛没有＿＿。",
+   "a": "好处",
+   "o": [
+    "火",
+    "鼓励",
+    "赢"
+   ],
+   "p": "Nǐ bié yìzhí kàn shǒujī, zhèyàng duì yǎnjing méiyǒu hǎochù.",
+   "v": "Cậu đừng nhìn điện thoại suốt, như thế không tốt cho mắt."
+  },
+  {
+   "q": "＿＿的时间我还不知道，我问一下再告诉您。",
+   "a": "准确",
+   "o": [
+    "进步",
+    "其中",
+    "饼干"
+   ],
+   "p": "Zhǔnquè de shíjiān wǒ hái bù zhīdào, wǒ wèn yíxià zài gàosu nín.",
+   "v": "Giờ chính xác thì tôi chưa biết, tôi hỏi rồi báo anh/chị sau."
+  },
+  {
+   "q": "妈，今天经理＿＿我工作认真。",
+   "a": "表扬",
+   "o": [
+    "教练",
+    "酸奶",
+    "准确"
+   ],
+   "p": "Mā, jīntiān jīnglǐ biǎoyáng wǒ gōngzuò rènzhēn.",
+   "v": "Mẹ ơi, hôm nay giám đốc khen con làm việc nghiêm túc."
+  },
+  {
+   "q": "因为老师一直＿＿我，我才坚持下来了。",
+   "a": "鼓励",
+   "o": [
+    "项",
+    "帅",
+    "队"
+   ],
+   "p": "Yīnwèi lǎoshī yìzhí gǔlì wǒ, wǒ cái jiānchí xiàlái le.",
+   "v": "Nhờ thầy cô luôn động viên, tôi mới kiên trì được."
+  },
+  {
+   "q": "有人爱在＿＿跑步，有人喜欢通过打球锻炼身体。",
+   "a": "操场",
+   "o": [
+    "叫作",
+    "赢",
+    "受伤"
+   ],
+   "p": "Yǒurén ài zài cāochǎng pǎobù, yǒurén xǐhuan tōngguò dǎqiú duànliàn shēntǐ.",
+   "v": "Có người thích chạy bộ ở sân trường, có người thích rèn luyện bằng cách chơi bóng."
+  },
+  {
+   "q": "可以说，乒乓球是中国人生活中最常见的运动＿＿一。",
+   "a": "之",
+   "o": [
+    "准确",
+    "体重",
+    "饼干"
+   ],
+   "p": "Kěyǐ shuō, pīngpāngqiú shì Zhōngguórén shēnghuó zhōng zuì chángjiàn de yùndòng zhīyī.",
+   "v": "Có thể nói bóng bàn là một trong những môn thể thao phổ biến nhất trong đời sống người Trung Quốc."
+  },
+  {
+   "q": "健身房为什么会＿＿起来？",
+   "a": "火",
+   "o": [
+    "会员",
+    "梦",
+    "全身"
+   ],
+   "p": "Jiànshēnfáng wèishénme huì huǒ qǐlái?",
+   "v": "Vì sao phòng gym lại “hot” lên?"
+  },
+  {
+   "q": "环境好、＿＿全，可以锻炼全身。",
+   "a": "设备",
+   "o": [
+    "赢得",
+    "受伤",
+    "趟"
+   ],
+   "p": "Huánjìng hǎo, shèbèi quán, kěyǐ duànliàn quánshēn.",
+   "v": "Môi trường tốt, thiết bị đầy đủ, có thể rèn luyện toàn thân."
+  },
+  {
+   "q": "健身房环境好、设备全，可以锻炼＿＿。",
+   "a": "全身",
+   "o": [
+    "连",
+    "表扬",
+    "帅"
+   ],
+   "p": "Jiànshēnfáng huánjìng hǎo, shèbèi quán, kěyǐ duànliàn quánshēn.",
+   "v": "Phòng gym môi trường tốt, thiết bị đầy đủ, có thể rèn luyện toàn thân."
+  },
+  {
+   "q": "＿＿经过一个月左右的锻炼，杨同乐就感觉自己的身体比以前更健康了。",
+   "a": "仅仅",
+   "o": [
+    "赢得",
+    "健身房",
+    "趟"
+   ],
+   "p": "Jǐnjǐn jīngguò yí gè yuè zuǒyòu de duànliàn, Yáng Tónglè jiù gǎnjué zìjǐ de shēntǐ bǐ yǐqián gèng jiànkāng le.",
+   "v": "Chỉ mới tập khoảng một tháng, Đồng Lạc đã thấy cơ thể mình khoẻ hơn trước."
+  },
+  {
+   "q": "教练也表扬他取得了很大的＿＿。",
+   "a": "进步",
+   "o": [
+    "准确",
+    "饼干",
+    "梦"
+   ],
+   "p": "Jiàoliàn yě biǎoyáng tā qǔdé le hěn dà de jìnbù.",
+   "v": "Huấn luyện viên cũng khen anh ấy tiến bộ rất nhiều."
+  },
+  {
+   "q": "随着身体越来越好，人看起来也会更＿＿。",
+   "a": "帅",
+   "o": [
+    "全身",
+    "之",
+    "叫作"
+   ],
+   "p": "Suízhe shēntǐ yuèláiyuè hǎo, rén kàn qǐlái yě huì gèng shuài.",
+   "v": "Cơ thể càng ngày càng khoẻ thì trông người cũng phong độ hơn."
+  },
+  {
+   "q": "学外语要＿＿练习，我还差得远呢。",
+   "a": "不断",
+   "o": [
+    "梦",
+    "帅",
+    "设备"
+   ],
+   "p": "Xué wàiyǔ yào búduàn liànxí, wǒ hái chà de yuǎn ne.",
+   "v": "Học ngoại ngữ phải luyện tập không ngừng, mình còn kém xa lắm."
+  },
+  {
+   "q": "我的＿＿是去世界各地看看。",
+   "a": "梦想",
+   "o": [
+    "帅",
+    "仅仅",
+    "趟"
+   ],
+   "p": "Wǒ de mèngxiǎng shì qù shìjiè gèdì kànkan.",
+   "v": "Ước mơ của mình là đi khắp nơi trên thế giới."
+  },
+  {
+   "q": "最后我们学校二比一＿＿了！",
+   "a": "赢",
+   "o": [
+    "准确",
+    "乒乓球",
+    "教练"
+   ],
+   "p": "Zuìhòu wǒmen xuéxiào èr bǐ yī yíng le!",
+   "v": "Cuối cùng trường mình thắng hai một!"
+  },
+  {
+   "q": "没有，我起晚了，＿＿水都没来得及喝。",
+   "a": "连",
+   "o": [
+    "设备",
+    "赢得",
+    "火"
+   ],
+   "p": "Méiyǒu, wǒ qǐ wǎn le, lián shuǐ dōu méi láidejí hē.",
+   "v": "Chưa, tôi dậy muộn, đến nước cũng chưa kịp uống."
+  },
+  {
+   "q": "在中国，除了专业运动员，喜欢打＿＿的普通人也特别多。",
+   "a": "乒乓球",
+   "o": [
+    "训练",
+    "健身",
+    "之"
+   ],
+   "p": "Zài Zhōngguó, chúle zhuānyè yùndòngyuán, xǐhuan dǎ pīngpāngqiú de pǔtōng rén yě tèbié duō.",
+   "v": "Ở Trung Quốc, ngoài vận động viên chuyên nghiệp, người bình thường thích chơi bóng bàn cũng rất đông."
+  },
+  {
+   "q": "听说你进入了学校的乒乓球＿＿？",
+   "a": "队",
+   "o": [
+    "叫作",
+    "赢得",
+    "之"
+   ],
+   "p": "Tīngshuō nǐ jìnrù le xuéxiào de pīngpāngqiú duì?",
+   "v": "Nghe nói cậu được vào đội bóng bàn của trường à?"
+  },
+  {
+   "q": "关于那家健身房，下列哪＿＿正确？",
+   "a": "项",
+   "o": [
+    "表扬",
+    "乒乓球",
+    "会员"
+   ],
+   "p": "Guānyú nà jiā jiànshēnfáng, xiàliè nǎ xiàng zhèngquè?",
+   "v": "Về phòng gym đó, mục nào dưới đây đúng?"
+  },
+  {
+   "q": "中国乒乓球队非常有名，常在各项比赛中＿＿第一名。",
+   "a": "赢得",
+   "o": [
+    "之",
+    "其中",
+    "准确"
+   ],
+   "p": "Zhōngguó pīngpāngqiú duì fēicháng yǒumíng, cháng zài gèxiàng bǐsài zhōng yíngdé dì yī míng.",
+   "v": "Đội bóng bàn Trung Quốc rất nổi tiếng, thường giành hạng nhất ở các giải đấu."
+  },
+  {
+   "q": "中国乒乓球队被＿＿“梦之队”。",
+   "a": "叫作",
+   "o": [
+    "会员",
+    "饼干",
+    "连"
+   ],
+   "p": "Zhōngguó pīngpāngqiú duì bèi jiàozuò “mèng zhī duì”.",
+   "v": "Đội bóng bàn Trung Quốc được gọi là “đội tuyển trong mơ”."
+  },
+  {
+   "q": "中国乒乓球队被叫作“＿＿之队”。",
+   "a": "梦",
+   "o": [
+    "表扬",
+    "连",
+    "训练"
+   ],
+   "p": "Zhōngguó pīngpāngqiú duì bèi jiàozuò “mèng zhī duì”.",
+   "v": "Đội bóng bàn Trung Quốc được gọi là “đội tuyển trong mơ”."
+  },
+  {
+   "q": "为了不断提高自己的水平，＿＿们每天都要进行严格的训练。",
+   "a": "队员",
+   "o": [
+    "仅仅",
+    "火",
+    "之"
+   ],
+   "p": "Wèile búduàn tígāo zìjǐ de shuǐpíng, duìyuánmen měi tiān dōu yào jìnxíng yángé de xùnliàn.",
+   "v": "Để không ngừng nâng cao trình độ, ngày nào các thành viên cũng phải tập luyện nghiêm ngặt."
+  },
+  {
+   "q": "为了不断提高自己的水平，队员们每天都要进行严格的＿＿。",
+   "a": "训练",
+   "o": [
+    "仅仅",
+    "火",
+    "之"
+   ],
+   "p": "Wèile búduàn tígāo zìjǐ de shuǐpíng, duìyuánmen měi tiān dōu yào jìnxíng yángé de xùnliàn.",
+   "v": "Để không ngừng nâng cao trình độ, ngày nào các thành viên cũng phải tập luyện nghiêm ngặt."
+  },
+  {
+   "q": "正因为这样，＿＿才能在比赛中取得更好的成绩。",
+   "a": "球队",
+   "o": [
+    "之",
+    "项",
+    "表扬"
+   ],
+   "p": "Zhèng yīnwèi zhèyàng, qiúduì cái néng zài bǐsài zhōng qǔdé gèng hǎo de chéngjì.",
+   "v": "Chính vì thế đội mới đạt được thành tích tốt hơn trong thi đấu."
+  },
+  {
+   "q": "球队获得了更多＿＿的喜爱。",
+   "a": "球迷",
+   "o": [
+    "受伤",
+    "路过",
+    "赢"
+   ],
+   "p": "Qiúduì huòdé le gèng duō qiúmí de xǐ'ài.",
+   "v": "Đội bóng được nhiều người hâm mộ yêu mến hơn."
+  },
+  {
+   "q": "许多年轻的运动员都有一个梦想，那就是进入国家队，参加世界＿＿。",
+   "a": "大赛",
+   "o": [
+    "科学",
+    "健身",
+    "训练"
+   ],
+   "p": "Xǔduō niánqīng de yùndòngyuán dōu yǒu yí gè mèngxiǎng, nà jiùshì jìnrù guójiā duì, cānjiā shìjiè dàsài.",
+   "v": "Nhiều vận động viên trẻ đều có một ước mơ, đó là vào đội tuyển quốc gia, dự các giải thế giới."
+  }
+ ]
+}

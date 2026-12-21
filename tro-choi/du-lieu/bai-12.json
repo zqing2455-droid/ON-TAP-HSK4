@@ -1,0 +1,783 @@
+{
+ "so": 12,
+ "han": "幸福的家庭",
+ "sub": "43 từ mới",
+ "pool": [
+  {
+   "h": "适合",
+   "p": "shìhé",
+   "v": "hợp với, thích hợp với",
+   "hv": "THÍCH HỢP",
+   "loai": "động từ"
+  },
+  {
+   "h": "质量",
+   "p": "zhìliàng",
+   "v": "chất lượng",
+   "hv": "CHẤT LƯỢNG",
+   "loai": "danh từ"
+  },
+  {
+   "h": "打折",
+   "p": "dǎzhé",
+   "v": "giảm giá",
+   "hv": "ĐẢ CHIẾT",
+   "loai": "động từ"
+  },
+  {
+   "h": "值",
+   "p": "zhí",
+   "v": "đáng (tiền, công); trị giá",
+   "hv": "TRỊ",
+   "loai": "tính từ"
+  },
+  {
+   "h": "毛衣",
+   "p": "máoyī",
+   "v": "áo len",
+   "hv": "MAO Y",
+   "loai": "danh từ"
+  },
+  {
+   "h": "样子",
+   "p": "yàngzi",
+   "v": "kiểu dáng; bộ dạng",
+   "hv": "DẠNG TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "售货员",
+   "p": "shòuhuòyuán",
+   "v": "nhân viên bán hàng",
+   "hv": "THỤ HOÁ VIÊN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "强",
+   "p": "qiáng",
+   "v": "hơn, khá hơn; mạnh",
+   "hv": "CƯỜNG",
+   "loai": "tính từ"
+  },
+  {
+   "h": "年底",
+   "p": "niándǐ",
+   "v": "cuối năm",
+   "hv": "NIÊN ĐỂ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "全",
+   "p": "quán",
+   "v": "toàn, cả; hoàn toàn, hết cả",
+   "hv": "TOÀN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "估计",
+   "p": "gūjì",
+   "v": "đoán chừng, ước chừng",
+   "hv": "CỔ KẾ",
+   "loai": "động từ"
+  },
+  {
+   "h": "烦",
+   "p": "fán",
+   "v": "bực bội, bực mình; làm phiền",
+   "hv": "PHIỀN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "脾气",
+   "p": "píqi",
+   "v": "tính khí; tính nóng, cơn cáu",
+   "hv": "TỲ KHÍ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "批评",
+   "p": "pīpíng",
+   "v": "phê bình, trách (vì làm sai)",
+   "hv": "PHÊ BÌNH",
+   "loai": "động từ"
+  },
+  {
+   "h": "道歉",
+   "p": "dàoqiàn",
+   "v": "xin lỗi, nhận lỗi",
+   "hv": "ĐẠO KHIỂM",
+   "loai": "động từ"
+  },
+  {
+   "h": "期",
+   "p": "qī",
+   "v": "kỳ, đợt, khoá, số",
+   "hv": "KỲ",
+   "loai": "lượng từ"
+  },
+  {
+   "h": "听力",
+   "p": "tīnglì",
+   "v": "thính lực; kĩ năng nghe",
+   "hv": "THÍNH LỰC",
+   "loai": "danh từ"
+  },
+  {
+   "h": "脱",
+   "p": "tuō",
+   "v": "cởi (quần áo, giày)",
+   "hv": "THOÁT",
+   "loai": "động từ"
+  },
+  {
+   "h": "挂",
+   "p": "guà",
+   "v": "treo",
+   "hv": "QUẢI",
+   "loai": "động từ"
+  },
+  {
+   "h": "伤心",
+   "p": "shāngxīn",
+   "v": "đau lòng, buồn",
+   "hv": "THƯƠNG TÂM",
+   "loai": "tính từ"
+  },
+  {
+   "h": "无论",
+   "p": "wúlùn",
+   "v": "bất kể, dù",
+   "hv": "VÔ LUẬN",
+   "loai": "liên từ"
+  },
+  {
+   "h": "允许",
+   "p": "yǔnxǔ",
+   "v": "cho phép",
+   "hv": "DOÃN HỨA",
+   "loai": "động từ"
+  },
+  {
+   "h": "另外",
+   "p": "lìngwài",
+   "v": "riêng, thêm; (cái) khác; ngoài ra",
+   "hv": "LÁNH NGOẠI",
+   "loai": "phó từ"
+  },
+  {
+   "h": "待",
+   "p": "dāi",
+   "v": "ở (yên một chỗ), nán lại",
+   "hv": "ĐÃI",
+   "loai": "động từ"
+  },
+  {
+   "h": "老家",
+   "p": "lǎojiā",
+   "v": "quê, quê nhà",
+   "hv": "LÃO GIA",
+   "loai": "danh từ"
+  },
+  {
+   "h": "自",
+   "p": "zì",
+   "v": "từ, kể từ (văn viết)",
+   "hv": "TỰ",
+   "loai": "giới từ"
+  },
+  {
+   "h": "父母",
+   "p": "fùmǔ",
+   "v": "bố mẹ",
+   "hv": "PHỤ MẪU",
+   "loai": "danh từ"
+  },
+  {
+   "h": "父子",
+   "p": "fùzǐ",
+   "v": "bố và con trai",
+   "hv": "PHỤ TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "母子",
+   "p": "mǔzǐ",
+   "v": "mẹ và con trai",
+   "hv": "MẪU TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "条件",
+   "p": "tiáojiàn",
+   "v": "điều kiện",
+   "hv": "ĐIỀU KIỆN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "卫生",
+   "p": "wèishēng",
+   "v": "vệ sinh; sạch, hợp vệ sinh",
+   "hv": "VỆ SINH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "母亲",
+   "p": "mǔqīn",
+   "v": "mẹ (trang trọng)",
+   "hv": "MẪU THÂN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "将",
+   "p": "jiāng",
+   "v": "đem, lấy (như 把, văn viết)",
+   "hv": "TƯƠNG",
+   "loai": "giới từ"
+  },
+  {
+   "h": "味道",
+   "p": "wèidào",
+   "v": "mùi, vị, hương vị",
+   "hv": "VỊ ĐẠO",
+   "loai": "danh từ"
+  },
+  {
+   "h": "冷静",
+   "p": "lěngjìng",
+   "v": "bình tĩnh, điềm tĩnh",
+   "hv": "LÃNH TĨNH",
+   "loai": "tính từ"
+  },
+  {
+   "h": "商量",
+   "p": "shāngliang",
+   "v": "bàn bạc, hỏi ý nhau",
+   "hv": "THƯƠNG LƯỢNG",
+   "loai": "động từ"
+  },
+  {
+   "h": "闻",
+   "p": "wén",
+   "v": "ngửi",
+   "hv": "VĂN",
+   "loai": "động từ"
+  },
+  {
+   "h": "鼻子",
+   "p": "bízi",
+   "v": "mũi",
+   "hv": "TỴ TỬ",
+   "loai": "danh từ"
+  },
+  {
+   "h": "父亲",
+   "p": "fùqīn",
+   "v": "bố, cha (trang trọng)",
+   "hv": "PHỤ THÂN",
+   "loai": "danh từ"
+  },
+  {
+   "h": "城",
+   "p": "chéng",
+   "v": "thành phố, thành",
+   "hv": "THÀNH",
+   "loai": "danh từ"
+  },
+  {
+   "h": "鲜",
+   "p": "xiān",
+   "v": "ngọt thơm, đậm đà (vị)",
+   "hv": "TIÊN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "暖",
+   "p": "nuǎn",
+   "v": "ấm",
+   "hv": "NOÃN",
+   "loai": "tính từ"
+  },
+  {
+   "h": "勇敢",
+   "p": "yǒnggǎn",
+   "v": "dũng cảm",
+   "hv": "DŨNG CẢM",
+   "loai": "tính từ"
+  }
+ ],
+ "cloze": [
+  {
+   "q": "你喜欢跟人聊天儿，这个工作很＿＿你。",
+   "a": "适合",
+   "o": [
+    "条件",
+    "强",
+    "城"
+   ],
+   "p": "Nǐ xǐhuan gēn rén liáotiānr, zhège gōngzuò hěn shìhé nǐ.",
+   "v": "Cậu thích trò chuyện với mọi người, công việc này rất hợp với cậu."
+  },
+  {
+   "q": "便宜的东西，要先看看＿＿怎么样。",
+   "a": "质量",
+   "o": [
+    "闻",
+    "道歉",
+    "挂"
+   ],
+   "p": "Piányi de dōngxi, yào xiān kànkan zhìliàng zěnmeyàng.",
+   "v": "Đồ rẻ thì phải xem chất lượng thế nào trước đã."
+  },
+  {
+   "q": "别急，这家店周末＿＿，我们等两天再买吧。",
+   "a": "打折",
+   "o": [
+    "脾气",
+    "冷静",
+    "售货员"
+   ],
+   "p": "Bié jí, zhè jiā diàn zhōumò dǎzhé, wǒmen děng liǎng tiān zài mǎi ba.",
+   "v": "Đừng vội, cửa hàng này cuối tuần giảm giá, đợi hai hôm nữa hãy mua."
+  },
+  {
+   "q": "为了省两百块，在机场等十个小时，不＿＿。",
+   "a": "值",
+   "o": [
+    "另外",
+    "样子",
+    "待"
+   ],
+   "p": "Wèile shěng liǎng bǎi kuài, zài jīchǎng děng shí gè xiǎoshí, bù zhí.",
+   "v": "Để tiết kiệm hai trăm tệ mà phải ngồi đợi ở sân bay mười tiếng thì không đáng."
+  },
+  {
+   "q": "你觉得老妈穿这件＿＿怎么样？",
+   "a": "毛衣",
+   "o": [
+    "全",
+    "批评",
+    "无论"
+   ],
+   "p": "Nǐ juéde lǎomā chuān zhè jiàn máoyī zěnmeyàng?",
+   "v": "Anh thấy mẹ mặc chiếc áo len này thế nào?"
+  },
+  {
+   "q": "＿＿不错，就是颜色好像不怎么适合她。",
+   "a": "样子",
+   "o": [
+    "估计",
+    "允许",
+    "鲜"
+   ],
+   "p": "Yàngzi búcuò, jiùshì yánsè hǎoxiàng bù zěnme shìhé tā.",
+   "v": "Kiểu thì được đấy, chỉ là màu hình như không hợp với mẹ lắm."
+  },
+  {
+   "q": "＿＿认为老人穿那件毛衣怎么样？",
+   "a": "售货员",
+   "o": [
+    "商量",
+    "挂",
+    "烦"
+   ],
+   "p": "Shòuhuòyuán rènwéi lǎorén chuān nà jiàn máoyī zěnmeyàng?",
+   "v": "Cô bán hàng thấy người lớn tuổi mặc chiếc áo len đó thế nào?"
+  },
+  {
+   "q": "老妈高兴比什么都＿＿。",
+   "a": "强",
+   "o": [
+    "听力",
+    "商量",
+    "母亲"
+   ],
+   "p": "Lǎomā gāoxìng bǐ shénme dōu qiáng.",
+   "v": "Mẹ vui là hơn hết thảy."
+  },
+  {
+   "q": "我们店正好＿＿有活动，全场打七折呢，挺值的。",
+   "a": "年底",
+   "o": [
+    "待",
+    "将",
+    "冷静"
+   ],
+   "p": "Wǒmen diàn zhènghǎo niándǐ yǒu huódòng, quánchǎng dǎ qī zhé ne, tǐng zhí de.",
+   "v": "Cửa hàng em vừa hay cuối năm có chương trình, toàn bộ giảm còn 70%, đáng tiền lắm ạ."
+  },
+  {
+   "q": "＿＿场打七折呢，挺值的。",
+   "a": "全",
+   "o": [
+    "期",
+    "闻",
+    "批评"
+   ],
+   "p": "Quánchǎng dǎ qī zhé ne, tǐng zhí de.",
+   "v": "Toàn bộ cửa hàng giảm còn 70%, đáng tiền lắm."
+  },
+  {
+   "q": "会议刚开始，＿＿还要一个小时。",
+   "a": "估计",
+   "o": [
+    "冷静",
+    "毛衣",
+    "将"
+   ],
+   "p": "Huìyì gāng kāishǐ, gūjì hái yào yí gè xiǎoshí.",
+   "v": "Cuộc họp mới bắt đầu, chắc phải một tiếng nữa."
+  },
+  {
+   "q": "最近工作太多了，我心里很＿＿。",
+   "a": "烦",
+   "o": [
+    "老家",
+    "无论",
+    "鼻子"
+   ],
+   "p": "Zuìjìn gōngzuò tài duō le, wǒ xīnli hěn fán.",
+   "v": "Dạo này việc nhiều quá, trong lòng tôi rất bực bội."
+  },
+  {
+   "q": "我奶奶的＿＿最好，我从来没见她生过气。",
+   "a": "脾气",
+   "o": [
+    "烦",
+    "期",
+    "待"
+   ],
+   "p": "Wǒ nǎinai de píqi zuì hǎo, wǒ cónglái méi jiàn tā shēngguo qì.",
+   "v": "Bà tôi tính hiền nhất, tôi chưa từng thấy bà nổi giận."
+  },
+  {
+   "q": "我今天又迟到了，被经理＿＿了。",
+   "a": "批评",
+   "o": [
+    "自",
+    "老家",
+    "鲜"
+   ],
+   "p": "Wǒ jīntiān yòu chídào le, bèi jīnglǐ pīpíng le.",
+   "v": "Hôm nay tôi lại đến muộn, bị giám đốc phê bình."
+  },
+  {
+   "q": "你说错话了，应该去跟她＿＿。",
+   "a": "道歉",
+   "o": [
+    "父亲",
+    "城",
+    "鲜"
+   ],
+   "p": "Nǐ shuōcuò huà le, yīnggāi qù gēn tā dàoqiàn.",
+   "v": "Cậu nói sai rồi, nên sang xin lỗi cô ấy đi."
+  },
+  {
+   "q": "下午老年班举办一＿＿听力保护活动，他们去参加活动了。",
+   "a": "期",
+   "o": [
+    "估计",
+    "道歉",
+    "商量"
+   ],
+   "p": "Xiàwǔ lǎoniánbān jǔbàn yì qī tīnglì bǎohù huódòng, tāmen qù cānjiā huódòng le.",
+   "v": "Chiều nay lớp người cao tuổi mở một buổi chuyên đề bảo vệ thính lực, ông bà đi dự rồi."
+  },
+  {
+   "q": "下午老年班举办一期＿＿保护活动。",
+   "a": "听力",
+   "o": [
+    "鲜",
+    "待",
+    "商量"
+   ],
+   "p": "Xiàwǔ lǎoniánbān jǔbàn yì qī tīnglì bǎohù huódòng.",
+   "v": "Chiều nay lớp người cao tuổi mở một buổi chuyên đề bảo vệ thính lực."
+  },
+  {
+   "q": "昨天因为＿＿、挂衣服这点儿小事，就对奶奶发脾气了。",
+   "a": "脱",
+   "o": [
+    "自",
+    "味道",
+    "值"
+   ],
+   "p": "Zuótiān yīnwèi tuō, guà yīfu zhè diǎnr xiǎoshì, jiù duì nǎinai fā píqi le.",
+   "v": "Hôm qua vì chuyện cởi áo, treo áo cỏn con mà nổi cáu với bà."
+  },
+  {
+   "q": "昨天因为脱、＿＿衣服这点儿小事，就对奶奶发脾气了。",
+   "a": "挂",
+   "o": [
+    "自",
+    "味道",
+    "值"
+   ],
+   "p": "Zuótiān yīnwèi tuō, guà yīfu zhè diǎnr xiǎoshì, jiù duì nǎinai fā píqi le.",
+   "v": "Hôm qua vì chuyện cởi áo, treo áo cỏn con mà nổi cáu với bà."
+  },
+  {
+   "q": "他这样做老人该＿＿了。",
+   "a": "伤心",
+   "o": [
+    "味道",
+    "闻",
+    "鼻子"
+   ],
+   "p": "Tā zhèyàng zuò lǎorén gāi shāngxīn le.",
+   "v": "Nó làm vậy thì bà buồn mất."
+  },
+  {
+   "q": "＿＿你考多少分，我们都为你高兴。",
+   "a": "无论",
+   "o": [
+    "闻",
+    "自",
+    "年底"
+   ],
+   "p": "Wúlùn nǐ kǎo duōshǎo fēn, wǒmen dōu wèi nǐ gāoxìng.",
+   "v": "Dù em thi được bao nhiêu điểm, cả nhà đều vui vì em."
+  },
+  {
+   "q": "如果时间＿＿，我一定跟你们一起去。",
+   "a": "允许",
+   "o": [
+    "暖",
+    "鼻子",
+    "质量"
+   ],
+   "p": "Rúguǒ shíjiān yǔnxǔ, wǒ yídìng gēn nǐmen yìqǐ qù.",
+   "v": "Nếu thời gian cho phép, mình nhất định đi cùng các cậu."
+  },
+  {
+   "q": "这个房间有人了，我们＿＿找一个吧。",
+   "a": "另外",
+   "o": [
+    "脾气",
+    "道歉",
+    "听力"
+   ],
+   "p": "Zhège fángjiān yǒu rén le, wǒmen lìngwài zhǎo yí gè ba.",
+   "v": "Phòng này có người rồi, mình tìm phòng khác nhé."
+  },
+  {
+   "q": "我还要在公司＿＿一个小时。",
+   "a": "待",
+   "o": [
+    "父亲",
+    "母子",
+    "自"
+   ],
+   "p": "Wǒ hái yào zài gōngsī dāi yí gè xiǎoshí.",
+   "v": "Mình còn phải ở lại công ty một tiếng nữa."
+  },
+  {
+   "q": "杨同乐的＿＿在上海，他自毕业后一直在北京工作。",
+   "a": "老家",
+   "o": [
+    "批评",
+    "闻",
+    "全"
+   ],
+   "p": "Yáng Tónglè de lǎojiā zài Shànghǎi, tā zì bìyè hòu yìzhí zài Běijīng gōngzuò.",
+   "v": "Quê Dương Đồng Lạc ở Thượng Hải, từ khi tốt nghiệp anh vẫn làm việc ở Bắc Kinh."
+  },
+  {
+   "q": "他＿＿毕业后一直在北京工作。",
+   "a": "自",
+   "o": [
+    "父母",
+    "父子",
+    "脱"
+   ],
+   "p": "Tā zì bìyè hòu yìzhí zài Běijīng gōngzuò.",
+   "v": "Từ khi tốt nghiệp anh ấy vẫn làm việc ở Bắc Kinh."
+  },
+  {
+   "q": "虽然没和＿＿生活在一起，但父子、母子关系特别好。",
+   "a": "父母",
+   "o": [
+    "待",
+    "勇敢",
+    "强"
+   ],
+   "p": "Suīrán méi hé fùmǔ shēnghuó zài yìqǐ, dàn fùzǐ, mǔzǐ guānxi tèbié hǎo.",
+   "v": "Tuy không sống cùng bố mẹ nhưng quan hệ cha con, mẹ con rất tốt."
+  },
+  {
+   "q": "虽然没和父母生活在一起，但＿＿、母子关系特别好。",
+   "a": "父子",
+   "o": [
+    "待",
+    "勇敢",
+    "强"
+   ],
+   "p": "Suīrán méi hé fùmǔ shēnghuó zài yìqǐ, dàn fùzǐ, mǔzǐ guānxi tèbié hǎo.",
+   "v": "Tuy không sống cùng bố mẹ nhưng quan hệ cha con, mẹ con rất tốt."
+  },
+  {
+   "q": "虽然没和父母生活在一起，但父子、＿＿关系特别好。",
+   "a": "母子",
+   "o": [
+    "待",
+    "勇敢",
+    "强"
+   ],
+   "p": "Suīrán méi hé fùmǔ shēnghuó zài yìqǐ, dàn fùzǐ, mǔzǐ guānxi tèbié hǎo.",
+   "v": "Tuy không sống cùng bố mẹ nhưng quan hệ cha con, mẹ con rất tốt."
+  },
+  {
+   "q": "＿＿允许时，他会回上海看父母。",
+   "a": "条件",
+   "o": [
+    "冷静",
+    "估计",
+    "道歉"
+   ],
+   "p": "Tiáojiàn yǔnxǔ shí, tā huì huí Shànghǎi kàn fùmǔ.",
+   "v": "Khi điều kiện cho phép, anh sẽ về Thượng Hải thăm bố mẹ."
+  },
+  {
+   "q": "帮父母做做饭，打扫打扫＿＿。",
+   "a": "卫生",
+   "o": [
+    "另外",
+    "勇敢",
+    "挂"
+   ],
+   "p": "Bāng fùmǔ zuòzuo fàn, dǎsǎo dǎsǎo wèishēng.",
+   "v": "Giúp bố mẹ nấu cơm, dọn dẹp nhà cửa."
+  },
+  {
+   "q": "这两年，刘明的＿＿身体不太好。",
+   "a": "母亲",
+   "o": [
+    "估计",
+    "冷静",
+    "鲜"
+   ],
+   "p": "Zhè liǎng nián, Liú Míng de mǔqīn shēntǐ bú tài hǎo.",
+   "v": "Hai năm nay mẹ của Lưu Minh sức khoẻ không tốt lắm."
+  },
+  {
+   "q": "请大家在星期五以前＿＿作业交给老师。",
+   "a": "将",
+   "o": [
+    "伤心",
+    "闻",
+    "脾气"
+   ],
+   "p": "Qǐng dàjiā zài xīngqīwǔ yǐqián jiāng zuòyè jiāo gěi lǎoshī.",
+   "v": "Mọi người hãy nộp bài tập cho thầy cô trước thứ Sáu."
+  },
+  {
+   "q": "你尝尝，＿＿怎么样？",
+   "a": "味道",
+   "o": [
+    "将",
+    "允许",
+    "期"
+   ],
+   "p": "Nǐ chángchang, wèidào zěnmeyàng?",
+   "v": "Cậu nếm thử xem, vị thế nào?"
+  },
+  {
+   "q": "你先＿＿一下，明天再决定吧。",
+   "a": "冷静",
+   "o": [
+    "父亲",
+    "脱",
+    "估计"
+   ],
+   "p": "Nǐ xiān lěngjìng yíxià, míngtiān zài juédìng ba.",
+   "v": "Cậu bình tĩnh lại đã, mai hãy quyết định."
+  },
+  {
+   "q": "我跟家人＿＿一下，明天告诉您。",
+   "a": "商量",
+   "o": [
+    "勇敢",
+    "父子",
+    "另外"
+   ],
+   "p": "Wǒ gēn jiārén shāngliang yíxià, míngtiān gàosu nín.",
+   "v": "Để tôi bàn với gia đình rồi mai trả lời anh/chị."
+  },
+  {
+   "q": "当＿＿到从小就熟悉的味道时，平时冷静的她鼻子还是酸了。",
+   "a": "闻",
+   "o": [
+    "质量",
+    "卫生",
+    "期"
+   ],
+   "p": "Dāng wéndào cóng xiǎo jiù shúxī de wèidào shí, píngshí lěngjìng de tā bízi háishi suān le.",
+   "v": "Khi ngửi thấy mùi vị quen thuộc từ nhỏ, cô gái vốn điềm tĩnh ấy vẫn thấy sống mũi cay cay."
+  },
+  {
+   "q": "平时冷静的她＿＿还是酸了。",
+   "a": "鼻子",
+   "o": [
+    "伤心",
+    "无论",
+    "期"
+   ],
+   "p": "Píngshí lěngjìng de tā bízi háishi suān le.",
+   "v": "Cô gái vốn điềm tĩnh ấy vẫn thấy sống mũi cay cay."
+  },
+  {
+   "q": "＿＿选择了城里最快的快递，上午寄出，下午就能收到。",
+   "a": "父亲",
+   "o": [
+    "伤心",
+    "道歉",
+    "自"
+   ],
+   "p": "Fùqīn xuǎnzé le chénglǐ zuì kuài de kuàidì, shàngwǔ jìchū, xiàwǔ jiù néng shōudào.",
+   "v": "Bố chọn dịch vụ chuyển phát nhanh nhất thành phố, sáng gửi, chiều là nhận được."
+  },
+  {
+   "q": "父亲选择了＿＿里最快的快递。",
+   "a": "城",
+   "o": [
+    "待",
+    "道歉",
+    "估计"
+   ],
+   "p": "Fùqīn xuǎnzé le chénglǐ zuì kuài de kuàidì.",
+   "v": "Bố chọn dịch vụ chuyển phát nhanh nhất thành phố."
+  },
+  {
+   "q": "鸡汤很＿＿，林静静心里更暖。",
+   "a": "鲜",
+   "o": [
+    "脾气",
+    "质量",
+    "父亲"
+   ],
+   "p": "Jītāng hěn xiān, Lín Jìngjing xīnli gèng nuǎn.",
+   "v": "Canh gà rất ngọt, lòng Lâm Tĩnh Tĩnh càng ấm."
+  },
+  {
+   "q": "林静静心里更＿＿，她觉得父母好像就在身边。",
+   "a": "暖",
+   "o": [
+    "父子",
+    "另外",
+    "允许"
+   ],
+   "p": "Lín Jìngjing xīnli gèng nuǎn, tā juéde fùmǔ hǎoxiàng jiù zài shēnbiān.",
+   "v": "Lòng Lâm Tĩnh Tĩnh càng ấm, cô thấy như bố mẹ đang ở ngay bên."
+  },
+  {
+   "q": "遇到困难别害怕，要＿＿面对。",
+   "a": "勇敢",
+   "o": [
+    "卫生",
+    "母子",
+    "鼻子"
+   ],
+   "p": "Yùdào kùnnan bié hàipà, yào yǒnggǎn miànduì.",
+   "v": "Gặp khó khăn đừng sợ, phải dũng cảm đối mặt."
+  }
+ ]
+}
