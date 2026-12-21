@@ -848,5 +848,895 @@
    "q_vi": "Bức tranh này muốn nói với chúng ta điều gì?",
    "d_vi": "Nước là nguồn tài nguyên rất quan trọng, chúng ta phải tiết kiệm nước."
   }
+ ],
+ "11": [
+  {
+   "w": "即使",
+   "q_vi": "Không ai xem nó nhảy, nó nhảy có vui không?",
+   "d_vi": "Cho dù không ai xem, nó vẫn nhảy rất vui."
+  },
+  {
+   "w": "丰富",
+   "q_vi": "Đồ trong đĩa thế nào?",
+   "d_vi": "Đồ ăn trong đĩa thật phong phú, tổng cộng có năm loại."
+  },
+  {
+   "w": "羡慕",
+   "q_vi": "Mèo con nhìn điện thoại, trong lòng nghĩ gì?",
+   "d_vi": "Nó thấy ảnh của bạn, trong lòng rất ngưỡng mộ."
+  },
+  {
+   "w": "无聊",
+   "q_vi": "Chú mèo này làm sao thế?",
+   "d_vi": "Không có ai chơi với nó, nó thấy rất chán."
+  },
+  {
+   "w": "线上",
+   "q_vi": "Người này đang làm gì?",
+   "d_vi": "Người này đang học trực tuyến ở nhà."
+  },
+  {
+   "w": "资料",
+   "q_vi": "Trên bàn để những gì?",
+   "d_vi": "Trên bàn để một ít sách và tài liệu học tập."
+  },
+  {
+   "w": "自学",
+   "q_vi": "Không có thầy cô, cậu ấy ở nhà làm gì?",
+   "d_vi": "Cậu ấy tự học một mình ở nhà."
+  },
+  {
+   "w": "获取",
+   "q_vi": "Cậu ấy đang làm gì?",
+   "d_vi": "Cậu ấy đang lấy thông tin qua điện thoại."
+  },
+  {
+   "w": "打招呼",
+   "q_vi": "Thấy đồng nghiệp, anh ấy đã làm gì?",
+   "d_vi": "Thấy đồng nghiệp, anh ấy liền chào hỏi."
+  },
+  {
+   "w": "成功",
+   "q_vi": "Bức tranh này muốn nói với chúng ta điều gì?",
+   "d_vi": "Muốn thành công thì phải cố gắng."
+  },
+  {
+   "w": "目的",
+   "q_vi": "Mục đích cô ấy ra nước ngoài là gì?",
+   "d_vi": "Mục đích cô ấy ra nước ngoài là đi du lịch."
+  },
+  {
+   "w": "养成",
+   "q_vi": "Mặt trời vừa lên là cậu ấy đã dậy. Cậu ấy đã tạo được thói quen gì?",
+   "d_vi": "Cậu ấy đã tạo được thói quen dậy sớm."
+  },
+  {
+   "w": "留",
+   "q_vi": "Mèo con bảo chúng ta làm gì?",
+   "d_vi": "Mèo con bảo chúng ta mỗi ngày dành ra một chút thời gian để học."
+  },
+  {
+   "w": "重新",
+   "q_vi": "Nếu không thành công thì có thể làm thế nào?",
+   "d_vi": "Không sao, chúng ta có thể bắt đầu lại từ đầu."
+  },
+  {
+   "w": "仍",
+   "q_vi": "Mười giờ tối rồi, mèo con tan làm chưa?",
+   "d_vi": "Chưa, nó vẫn đang làm việc."
+  },
+  {
+   "w": "准时",
+   "q_vi": "Hôm nay máy bay cất cánh có đúng giờ không?",
+   "d_vi": "Rất đúng giờ, máy bay cất cánh đúng 10 giờ 15."
+  },
+  {
+   "w": "优秀",
+   "q_vi": "Bạn thi được hạng nhất, em sẽ nói gì với bạn ấy?",
+   "d_vi": "Cậu giỏi thật đấy!"
+  }
+ ],
+ "12": [
+  {
+   "w": "适合",
+   "q_vi": "Chú mèo này hợp làm công việc gì?",
+   "d_vi": "Nó biết nghe điện thoại, rất hợp làm việc ở văn phòng."
+  },
+  {
+   "w": "质量",
+   "q_vi": "Áo len rẻ thế, nó đang nghĩ gì?",
+   "d_vi": "Nó đang nghĩ chất lượng chiếc áo len này thế nào."
+  },
+  {
+   "w": "打折",
+   "q_vi": "Vì sao chiếc áo len này rẻ đi?",
+   "d_vi": "Vì cửa hàng này đang giảm giá."
+  },
+  {
+   "w": "值",
+   "q_vi": "Giá con gấu bông bây giờ thế nào?",
+   "d_vi": "Rẻ đi nhiều rồi, bây giờ mua rất đáng."
+  },
+  {
+   "w": "估计",
+   "q_vi": "Phía trước tắc đường, anh ấy có đến đúng giờ được không?",
+   "d_vi": "Xe đông quá, chắc là anh ấy sẽ đến muộn."
+  },
+  {
+   "w": "烦",
+   "q_vi": "Cô ấy làm sao thế?",
+   "d_vi": "Bên ngoài ồn quá, cô ấy nghe mà bực mình."
+  },
+  {
+   "w": "脾气",
+   "q_vi": "Em thấy tính khí của nó thế nào?",
+   "d_vi": "Tính nó không tốt lắm, lúc nào cũng không vui."
+  },
+  {
+   "w": "批评",
+   "q_vi": "Anh ấy làm sao thế?",
+   "d_vi": "Anh ấy làm sai, mọi người đều đang phê bình anh ấy."
+  },
+  {
+   "w": "道歉",
+   "q_vi": "Anh ấy đang làm gì?",
+   "d_vi": "Anh ấy làm sai, đang xin lỗi bạn gái."
+  },
+  {
+   "w": "无论",
+   "q_vi": "Môn thể thao này rất nguy hiểm, anh ấy có sợ không?",
+   "d_vi": "Dù nguy hiểm đến đâu, anh ấy cũng không sợ."
+  },
+  {
+   "w": "允许",
+   "q_vi": "Đây là chỗ uống rượu, trẻ con có được vào không?",
+   "d_vi": "Không được, ở đây không cho phép trẻ con vào."
+  },
+  {
+   "w": "另外",
+   "q_vi": "Cả hai con mèo đều đội mũ à?",
+   "d_vi": "Không, chỉ có một con đội mũ, con còn lại không đội."
+  },
+  {
+   "w": "待",
+   "q_vi": "Cuối tuần anh ấy làm gì?",
+   "d_vi": "Anh ấy ở nhà xem ti vi."
+  },
+  {
+   "w": "将",
+   "q_vi": "Đọc sách xong, anh ấy làm gì?",
+   "d_vi": "Anh ấy đem sách cất lại chỗ cũ."
+  },
+  {
+   "w": "味道",
+   "q_vi": "Món anh ấy nấu thế nào?",
+   "d_vi": "Món anh ấy nấu có vị rất ngon."
+  },
+  {
+   "w": "冷静",
+   "q_vi": "Lúc nãy nó rất tức, bây giờ đang làm gì?",
+   "d_vi": "Nó đang tìm cách để mình bình tĩnh lại."
+  },
+  {
+   "w": "商量",
+   "q_vi": "Họ đang làm gì?",
+   "d_vi": "Họ đang bàn bạc chuyện công việc."
+  }
+ ],
+ "13": [
+  {
+   "w": "喊",
+   "q_vi": "Cậu ấy đang làm gì?",
+   "d_vi": "Cậu ấy đang gọi to tên bạn."
+  },
+  {
+   "w": "节假日",
+   "q_vi": "Ngày lễ ngày nghỉ họ làm gì?",
+   "d_vi": "Ngày lễ ngày nghỉ cả nhà họ đi chơi."
+  },
+  {
+   "w": "千万",
+   "q_vi": "Lúc thi, thầy cô sẽ nhắc mọi người điều gì?",
+   "d_vi": "Làm xong rồi thì nhất định đừng quên kiểm tra lại!"
+  },
+  {
+   "w": "开玩笑",
+   "q_vi": "Vì sao họ cười vui thế?",
+   "d_vi": "Vì bạn đang nói đùa với họ."
+  },
+  {
+   "w": "香",
+   "q_vi": "Bông hoa này ngửi thấy thế nào?",
+   "d_vi": "Bông hoa này ngửi rất thơm."
+  },
+  {
+   "w": "演出",
+   "q_vi": "Những diễn viên này đang làm gì?",
+   "d_vi": "Họ đang biểu diễn ở nhà hát."
+  },
+  {
+   "w": "赶",
+   "q_vi": "Hôm nay là ngày Thiếu nhi, cũng là sinh nhật cậu bé. Em có thể nói thế nào?",
+   "d_vi": "Sinh nhật cậu bé trùng vào đúng ngày Thiếu nhi."
+  },
+  {
+   "w": "巧",
+   "q_vi": "Họ sẽ nói gì?",
+   "d_vi": "Khéo thật, không ngờ lại gặp cậu ở đây!"
+  },
+  {
+   "w": "之中",
+   "q_vi": "Trong số họ, ai là giáo viên?",
+   "d_vi": "Trong số họ, người mặc áo xanh lam là giáo viên."
+  },
+  {
+   "w": "左右",
+   "q_vi": "Máy bay mấy giờ cất cánh?",
+   "d_vi": "Máy bay cất cánh khoảng 10 giờ sáng."
+  },
+  {
+   "w": "大约",
+   "q_vi": "Đi bộ từ đây sang bên kia núi mất bao lâu?",
+   "d_vi": "Mất khoảng một tiếng."
+  },
+  {
+   "w": "出现",
+   "q_vi": "Họ nhìn thấy gì?",
+   "d_vi": "Phía trước bỗng xuất hiện một con hổ."
+  },
+  {
+   "w": "作为",
+   "q_vi": "Em thấy chị hướng dẫn viên này thế nào?",
+   "d_vi": "Là một hướng dẫn viên, chị ấy rất nhiệt tình."
+  },
+  {
+   "w": "传统",
+   "q_vi": "Họ mặc trang phục gì?",
+   "d_vi": "Họ mặc trang phục truyền thống của Việt Nam."
+  },
+  {
+   "w": "有着",
+   "q_vi": "Em có thể giới thiệu Vạn Lý Trường Thành thế nào?",
+   "d_vi": "Vạn Lý Trường Thành có lịch sử rất lâu đời."
+  },
+  {
+   "w": "回忆",
+   "q_vi": "Nhìn bức ảnh này, anh ấy sẽ nhớ đến điều gì?",
+   "d_vi": "Anh ấy sẽ nhớ lại chuyến du lịch năm ngoái."
+  },
+  {
+   "w": "仍然",
+   "q_vi": "Anh ấy chạy một tiếng rồi, vẫn còn chạy à?",
+   "d_vi": "Tuy rất mệt nhưng anh ấy vẫn đang chạy."
+  }
+ ],
+ "14": [
+  {
+   "w": "究竟",
+   "q_vi": "Cậu ấy đang nghĩ gì?",
+   "d_vi": "Rốt cuộc đáp án bài này là gì nhỉ?"
+  },
+  {
+   "w": "抱歉",
+   "q_vi": "Cậu ấy muốn nói gì với cô giáo?",
+   "d_vi": "Thưa cô, em rất xin lỗi, hôm nay em chưa làm xong bài tập."
+  },
+  {
+   "w": "暂时",
+   "q_vi": "Bây giờ máy bay cất cánh được chưa?",
+   "d_vi": "Máy bay bị trễ, tạm thời vẫn chưa cất cánh được."
+  },
+  {
+   "w": "满",
+   "q_vi": "Trong rạp chiếu phim có đông người không?",
+   "d_vi": "Trong rạp chiếu phim ngồi kín người."
+  },
+  {
+   "w": "超过",
+   "q_vi": "Anh ấy đang làm gì? Anh ấy lo điều gì?",
+   "d_vi": "Anh ấy đang xem mình nặng bao nhiêu, anh ấy lo cân nặng đã vượt quá 70 cân."
+  },
+  {
+   "w": "顾客",
+   "q_vi": "Hai người họ có quan hệ gì?",
+   "d_vi": "Người bên trái là khách hàng, người bên phải là nhân viên bán hàng."
+  },
+  {
+   "w": "减",
+   "q_vi": "Vì sao đồ trên mạng bán nhanh thế?",
+   "d_vi": "Vì hôm nay đồ trên mạng đều giảm một nửa."
+  },
+  {
+   "w": "首先",
+   "q_vi": "Ở quán này gọi món thế nào?",
+   "d_vi": "Trước hết dùng điện thoại quét mã, sau đó chọn món, cuối cùng trả tiền."
+  },
+  {
+   "w": "牌子",
+   "q_vi": "Trên những tấm quảng cáo này có gì?",
+   "d_vi": "Trên đó có rất nhiều nhãn hiệu nổi tiếng."
+  },
+  {
+   "w": "降价",
+   "q_vi": "Con gấu bông này làm sao thế?",
+   "d_vi": "Gấu bông hạ giá rồi, rẻ hơn trước nhiều."
+  },
+  {
+   "w": "缺",
+   "q_vi": "Họ có ngồi cùng được không?",
+   "d_vi": "Không được, còn thiếu một cái ghế."
+  },
+  {
+   "w": "表示",
+   "q_vi": "Quý ông này đang làm gì?",
+   "d_vi": "Ông ấy đang bày tỏ sự chào đón khách."
+  },
+  {
+   "w": "加上",
+   "q_vi": "Anh ấy làm sao thế?",
+   "d_vi": "Anh ấy nhiều việc quá, thêm vào đó hôm qua ngủ không ngon, nên rất mệt."
+  },
+  {
+   "w": "态度",
+   "q_vi": "Thái độ của cô phục vụ này với cụ già thế nào?",
+   "d_vi": "Cô ấy rất kiên nhẫn với cụ, thái độ rất tốt."
+  },
+  {
+   "w": "仔细",
+   "q_vi": "Đứa trẻ này đang làm gì?",
+   "d_vi": "Bé đang ngắm cỏ trong vườn, ngắm rất kĩ."
+  },
+  {
+   "w": "对于",
+   "q_vi": "Họ đang thảo luận gì?",
+   "d_vi": "Đối với kế hoạch này, mọi người có ý kiến khác nhau."
+  },
+  {
+   "w": "不光",
+   "q_vi": "Chiếc áo khoác này thế nào?",
+   "d_vi": "Chiếc áo khoác này không chỉ đẹp mà còn rất ấm."
+  }
+ ],
+ "15": [
+  {
+   "w": "应聘",
+   "q_vi": "Vì sao anh ấy đến đây?",
+   "d_vi": "Anh ấy muốn vào công ty này nên đến ứng tuyển."
+  },
+  {
+   "w": "招聘",
+   "q_vi": "Trên bức ảnh này viết gì?",
+   "d_vi": "Trên đó viết “tuyển dụng”, công ty này đang tuyển người."
+  },
+  {
+   "w": "考虑",
+   "q_vi": "Cô ấy đang nghĩ gì?",
+   "d_vi": "Cô ấy đang cân nhắc có nên mua bộ quần áo này không."
+  },
+  {
+   "w": "经历",
+   "q_vi": "Em thấy chuyến đi của cô ấy thế nào?",
+   "d_vi": "Cô ấy đã đến rất nhiều nước, có nhiều trải nghiệm du lịch đặc biệt."
+  },
+  {
+   "w": "消息",
+   "q_vi": "Vì sao anh ấy vui thế?",
+   "d_vi": "Anh ấy nhận được một tin vui trên điện thoại."
+  },
+  {
+   "w": "报名",
+   "q_vi": "Cậu ấy muốn làm gì?",
+   "d_vi": "Cậu ấy muốn đăng kí tham gia cuộc thi."
+  },
+  {
+   "w": "面试",
+   "q_vi": "Anh ấy đang làm gì?",
+   "d_vi": "Anh ấy đang phỏng vấn, có hai người đặt câu hỏi cho anh ấy."
+  },
+  {
+   "w": "由",
+   "q_vi": "Tiết thể dục hôm nay do ai dạy?",
+   "d_vi": "Tiết thể dục hôm nay do thầy Vương dạy."
+  },
+  {
+   "w": "不论",
+   "q_vi": "Ngày nào anh ấy cũng đến đây tập à?",
+   "d_vi": "Đúng vậy, dù bận đến đâu, ngày nào anh ấy cũng đến đây tập."
+  },
+  {
+   "w": "肯定",
+   "q_vi": "Ai đã ăn cái bánh kem?",
+   "d_vi": "Bánh kem chắc chắn là con chó này ăn."
+  },
+  {
+   "w": "激动",
+   "q_vi": "Vì sao anh ấy vui thế?",
+   "d_vi": "Anh ấy nhận được tin vui, vô cùng phấn khích."
+  },
+  {
+   "w": "扔",
+   "q_vi": "Người này đang làm gì?",
+   "d_vi": "Người này đang vứt rác."
+  },
+  {
+   "w": "理发",
+   "q_vi": "Người này ở đâu? Đang làm gì?",
+   "d_vi": "Anh ấy ở tiệm cắt tóc, đang cắt tóc."
+  },
+  {
+   "w": "能够",
+   "q_vi": "Bây giờ cậu bé này có thể làm gì rồi?",
+   "d_vi": "Cậu bé đã có thể tự chơi bóng rổ rồi."
+  },
+  {
+   "w": "规定",
+   "q_vi": "Trước khi đi máy bay phải làm gì?",
+   "d_vi": "Sân bay quy định trước khi đi máy bay đều phải kiểm tra."
+  },
+  {
+   "w": "完全",
+   "q_vi": "Quần áo hai chị em mặc có giống nhau không?",
+   "d_vi": "Quần áo hai chị em mặc giống nhau hoàn toàn."
+  },
+  {
+   "w": "不如",
+   "q_vi": "Bên nào nhiều táo hơn?",
+   "d_vi": "Táo bên trái không nhiều bằng bên phải."
+  },
+  {
+   "w": "职业",
+   "q_vi": "Nghề của anh ấy là gì?",
+   "d_vi": "Anh ấy làm nấu ăn, nghề của anh ấy là đầu bếp."
+  }
+ ],
+ "16": [
+  {
+   "w": "本来",
+   "q_vi": "Vì sao họ không đến đá bóng?",
+   "d_vi": "Họ vốn định đá bóng, nhưng trời mưa to."
+  },
+  {
+   "w": "只好",
+   "q_vi": "Các bạn đều đi chơi hết rồi, nó làm thế nào?",
+   "d_vi": "Không có ai ở bên, nó đành ngồi ở nhà một mình."
+  },
+  {
+   "w": "推迟",
+   "q_vi": "Máy bay có cất cánh lúc 8 giờ được không?",
+   "d_vi": "Không, giờ cất cánh đã hoãn đến 10 rưỡi."
+  },
+  {
+   "w": "取消",
+   "q_vi": "Tối nay còn trận đấu không?",
+   "d_vi": "Không còn nữa, thời tiết xấu, trận đấu bị huỷ rồi."
+  },
+  {
+   "w": "可惜",
+   "q_vi": "Chú mèo con này làm sao thế?",
+   "d_vi": "Cá của nó bị con khác ăn mất, nó thấy rất tiếc."
+  },
+  {
+   "w": "忽然",
+   "q_vi": "Nhà họ làm sao thế?",
+   "d_vi": "Cả nhà đang xem ti vi thì bỗng mất điện."
+  },
+  {
+   "w": "调整",
+   "q_vi": "Giờ tập thể thao của anh ấy có gì thay đổi?",
+   "d_vi": "Anh ấy đã điều chỉnh giờ tập, bây giờ chạy bộ lúc 7 giờ tối."
+  },
+  {
+   "w": "并且",
+   "q_vi": "Anh ấy đi thi kết quả thế nào?",
+   "d_vi": "Anh ấy được giải nhất, hơn nữa còn nhận được cúp."
+  },
+  {
+   "w": "关键",
+   "q_vi": "Vì sao quả bóng này rất quan trọng?",
+   "d_vi": "Quả bóng này rất then chốt, sút vào là thắng."
+  },
+  {
+   "w": "把握",
+   "q_vi": "Cậu ấy thi thế nào? Kì thi sau thì sao?",
+   "d_vi": "Cậu ấy được 100 điểm, kì thi sau cũng rất chắc chắn."
+  },
+  {
+   "w": "相反",
+   "q_vi": "Hai hướng này có giống nhau không?",
+   "d_vi": "Không giống, hai hướng vừa vặn ngược nhau."
+  },
+  {
+   "w": "轻松",
+   "q_vi": "Bây giờ mèo con cảm thấy thế nào?",
+   "d_vi": "Nó nằm thoải mái trên sàn, cảm thấy rất nhẹ nhõm."
+  },
+  {
+   "w": "说不定",
+   "q_vi": "Chìa khoá có thể ở đâu?",
+   "d_vi": "Biết đâu chìa khoá ở trong áo khoác."
+  },
+  {
+   "w": "却",
+   "q_vi": "Hôm nay nóng không? Anh ấy mặc gì?",
+   "d_vi": "Hôm nay nóng thế mà anh ấy lại mặc áo khoác dày."
+  },
+  {
+   "w": "不得不",
+   "q_vi": "Đường đông xe thế, họ làm thế nào?",
+   "d_vi": "Đường tắc rồi, họ buộc phải từ từ chờ."
+  },
+  {
+   "w": "约",
+   "q_vi": "Họ định khi nào gặp nhau?",
+   "d_vi": "Họ hẹn gặp nhau lúc 3 giờ chiều thứ Bảy."
+  },
+  {
+   "w": "失望",
+   "q_vi": "Vì sao anh ấy ngồi đây một mình?",
+   "d_vi": "Bạn không đến, anh ấy rất thất vọng."
+  },
+  {
+   "w": "接受",
+   "q_vi": "Chú chó làm sai, nó đang nói gì?",
+   "d_vi": "Xin lỗi, xin hãy nhận lời xin lỗi của tớ nhé!"
+  }
+ ],
+ "17": [
+  {
+   "w": "路过",
+   "q_vi": "Thỏ con đang làm gì?",
+   "d_vi": "Thỏ con vừa hát vừa đi ngang qua đây."
+  },
+  {
+   "w": "趟",
+   "q_vi": "Năm nay cô ấy đi du lịch nước ngoài mấy chuyến rồi?",
+   "d_vi": "Năm nay cô ấy đã đi du lịch nước ngoài hai chuyến rồi."
+  },
+  {
+   "w": "健身",
+   "q_vi": "Họ đang làm gì?",
+   "d_vi": "Họ đang tập thể hình ở phòng gym."
+  },
+  {
+   "w": "体重",
+   "q_vi": "Anh ấy đang làm gì?",
+   "d_vi": "Anh ấy đang xem cân nặng của mình."
+  },
+  {
+   "w": "教练",
+   "q_vi": "Anh ấy làm nghề gì?",
+   "d_vi": "Anh ấy là huấn luyện viên bóng đá, đang dạy các em nhỏ."
+  },
+  {
+   "w": "动作",
+   "q_vi": "Huấn luyện viên đang làm gì?",
+   "d_vi": "Huấn luyện viên đang giúp cô ấy làm động tác cho chuẩn."
+  },
+  {
+   "w": "科学",
+   "q_vi": "Anh ấy sắp xếp thời gian thế nào?",
+   "d_vi": "Mỗi ngày anh ấy ngủ, học, tập thể thao đúng giờ, sắp xếp rất khoa học."
+  },
+  {
+   "w": "受伤",
+   "q_vi": "Anh ấy làm sao thế?",
+   "d_vi": "Anh ấy bị thương lúc chơi bóng, rất đau."
+  },
+  {
+   "w": "其中",
+   "q_vi": "Trong đĩa có gì?",
+   "d_vi": "Trong đĩa có rất nhiều đồ ăn vặt, trong đó có bánh quy."
+  },
+  {
+   "w": "好处",
+   "q_vi": "Ngày nào cậu ấy cũng dậy sớm thế à?",
+   "d_vi": "Đúng vậy, cậu ấy thấy dậy sớm có lợi cho sức khoẻ."
+  },
+  {
+   "w": "准确",
+   "q_vi": "Quả bóng này có vào không?",
+   "d_vi": "Có vào, động tác của anh ấy rất chuẩn."
+  },
+  {
+   "w": "表扬",
+   "q_vi": "Vì sao nó vui thế?",
+   "d_vi": "Vì cô giáo khen nó."
+  },
+  {
+   "w": "鼓励",
+   "q_vi": "Mẹ đang làm gì?",
+   "d_vi": "Mẹ đang động viên con."
+  },
+  {
+   "w": "不断",
+   "q_vi": "Cô ấy đã rất mệt rồi, vẫn đang làm gì?",
+   "d_vi": "Cô ấy rất mệt rồi mà vẫn viết không ngừng."
+  },
+  {
+   "w": "梦想",
+   "q_vi": "Vì sao hôm nay thỏ con vui thế?",
+   "d_vi": "Nó tốt nghiệp rồi, càng gần ước mơ của mình hơn."
+  },
+  {
+   "w": "赢",
+   "q_vi": "Vì sao anh ấy vui thế?",
+   "d_vi": "Đội anh ấy thắng trận, anh ấy nhận được cúp."
+  },
+  {
+   "w": "连",
+   "q_vi": "Chỉ người trẻ mới biết trả tiền bằng điện thoại à?",
+   "d_vi": "Không, bây giờ đến cả bà cụ 80 tuổi cũng biết trả tiền bằng điện thoại."
+  }
+ ],
+ "18": [
+  {
+   "w": "猜",
+   "q_vi": "Nó đang nghĩ gì?",
+   "d_vi": "Nó đang đoán đây là cái gì."
+  },
+  {
+   "w": "共享单车",
+   "q_vi": "Đây là những xe gì?",
+   "d_vi": "Đây là xe đạp dùng chung, quét mã xong là đạp được."
+  },
+  {
+   "w": "对",
+   "q_vi": "Anh ấy đang làm gì?",
+   "d_vi": "Anh ấy hướng vào mã QR trên xe quét một cái."
+  },
+  {
+   "w": "说明",
+   "q_vi": "Chú chó đang xem gì?",
+   "d_vi": "Nó đang chăm chú đọc bản hướng dẫn."
+  },
+  {
+   "w": "办事",
+   "q_vi": "Những người này đến đây làm gì?",
+   "d_vi": "Họ đến đây làm thủ tục."
+  },
+  {
+   "w": "差点儿",
+   "q_vi": "Đường đông xe thế, anh ấy thế nào rồi?",
+   "d_vi": "Đường đông xe quá, anh ấy suýt nữa thì muộn."
+  },
+  {
+   "w": "拍",
+   "q_vi": "Người này đang làm gì?",
+   "d_vi": "Anh ấy đang dùng điện thoại chụp cây cầu."
+  },
+  {
+   "w": "讨论",
+   "q_vi": "Họ đang làm gì?",
+   "d_vi": "Họ đang thảo luận vấn đề trong công việc."
+  },
+  {
+   "w": "互联网",
+   "q_vi": "Bức tranh này nói về điều gì?",
+   "d_vi": "Có Internet, rất nhiều thứ đều kết nối được với nhau."
+  },
+  {
+   "w": "上门",
+   "q_vi": "Bác thợ này đến làm gì?",
+   "d_vi": "Bác ấy đến phục vụ tận nhà."
+  },
+  {
+   "w": "到底",
+   "q_vi": "Vì sao nó tức thế?",
+   "d_vi": "Nó đang hỏi: “Rốt cuộc cậu có đến không?”"
+  },
+  {
+   "w": "仅",
+   "q_vi": "Hôm nay đôi giày này bao nhiêu tiền?",
+   "d_vi": "Hôm nay đôi giày này chỉ 99 tệ."
+  },
+  {
+   "w": "推出",
+   "q_vi": "Trong tay anh ấy cầm cái gì?",
+   "d_vi": "Trong tay anh ấy là chiếc điện thoại công ty mới tung ra."
+  },
+  {
+   "w": "预约",
+   "q_vi": "Anh ấy đang làm gì?",
+   "d_vi": "Anh ấy đang đặt lịch hẹn trên mạng."
+  },
+  {
+   "w": "然而",
+   "q_vi": "Cậu ấy làm sao thế?",
+   "d_vi": "Cậu ấy vốn tưởng rất dễ, thế nhưng không ngờ lại khó thế."
+  },
+  {
+   "w": "不必",
+   "q_vi": "Bạn nói “cảm ơn”, mèo con sẽ nói gì?",
+   "d_vi": "Không cần khách sáo, cậu ăn đi!"
+  },
+  {
+   "w": "按",
+   "q_vi": "Mèo con đang làm gì?",
+   "d_vi": "Mèo con đang dùng chân bấm đàn piano."
+  },
+  {
+   "w": "现有",
+   "q_vi": "Số tiền hiện có của mèo con có đủ không?",
+   "d_vi": "Không đủ, trong ví nó không còn một xu nào nữa."
+  }
+ ],
+ "19": [
+  {
+   "w": "排",
+   "q_vi": "Vì sao họ đứng trên sân khấu?",
+   "d_vi": "Tuần sau phải biểu diễn, họ đang tập tiết mục."
+  },
+  {
+   "w": "艺术",
+   "q_vi": "Hai bức tranh này liên quan đến cái gì?",
+   "d_vi": "Hai bức tranh này đều liên quan đến nghệ thuật."
+  },
+  {
+   "w": "内心",
+   "q_vi": "Bức tranh này vẽ gì?",
+   "d_vi": "Vẽ nội tâm của một người."
+  },
+  {
+   "w": "自信",
+   "q_vi": "Bé này có hồi hộp không?",
+   "d_vi": "Bé không hồi hộp chút nào, trông rất tự tin."
+  },
+  {
+   "w": "度假",
+   "q_vi": "Họ đang làm gì?",
+   "d_vi": "Họ đang đi nghỉ ở bờ biển."
+  },
+  {
+   "w": "演唱",
+   "q_vi": "Cô ấy đang làm gì?",
+   "d_vi": "Cô ấy đang trình bày một bài hát rất hay."
+  },
+  {
+   "w": "留下",
+   "q_vi": "Chuyến đi này thế nào?",
+   "d_vi": "Chuyến đi này để lại cho cô ấy ấn tượng rất sâu sắc."
+  },
+  {
+   "w": "观众",
+   "q_vi": "Tiết mục thế nào? Sao em biết?",
+   "d_vi": "Tiết mục rất hay, em xem, khán giả cười rất vui."
+  },
+  {
+   "w": "功课",
+   "q_vi": "Anh ấy sắp đi du lịch, bây giờ đang làm gì trên máy tính?",
+   "d_vi": "Anh ấy đang tìm hiểu trước trên mạng về nơi đó."
+  },
+  {
+   "w": "获奖",
+   "q_vi": "Em đoán xem vì sao cậu bé vui thế?",
+   "d_vi": "Cậu bé đi thi đoạt giải rồi."
+  },
+  {
+   "w": "期待",
+   "q_vi": "Nhìn mắt nó, bây giờ tâm trạng nó thế nào?",
+   "d_vi": "Mắt nó sáng lấp lánh, trông rất háo hức chờ đợi."
+  },
+  {
+   "w": "邀请",
+   "q_vi": "Họ tìm thầy giáo để làm gì?",
+   "d_vi": "Họ sắp kết hôn, muốn mời thầy đến dự."
+  },
+  {
+   "w": "庆祝",
+   "q_vi": "Cậu ấy đang làm gì?",
+   "d_vi": "Cậu ấy đang mừng sinh nhật mình."
+  },
+  {
+   "w": "作品",
+   "q_vi": "Đây là gì?",
+   "d_vi": "Đây là một tác phẩm nghệ thuật rất nổi tiếng."
+  },
+  {
+   "w": "作家",
+   "q_vi": "Ông ấy làm nghề gì?",
+   "d_vi": "Ông ấy là một nhà văn, đang viết sách."
+  },
+  {
+   "w": "全部",
+   "q_vi": "Còn thức ăn không?",
+   "d_vi": "Hết rồi, thức ăn ăn hết toàn bộ rồi."
+  },
+  {
+   "w": "整理",
+   "q_vi": "Sách và tài liệu trên bàn thế nào?",
+   "d_vi": "Sách và tài liệu đều đã sắp xếp gọn gàng."
+  }
+ ],
+ "20": [
+  {
+   "w": "堵车",
+   "q_vi": "Trên đường làm sao thế?",
+   "d_vi": "Phía trước tắc đường, xe đều không đi được."
+  },
+  {
+   "w": "乘",
+   "q_vi": "Đến trường có thể đi thế nào?",
+   "d_vi": "Có thể đi bằng xe buýt."
+  },
+  {
+   "w": "难道",
+   "q_vi": "Vì sao cậu ấy sốt ruột thế?",
+   "d_vi": "Cậu ấy đang nghĩ: chẳng lẽ mai lại thi nữa sao?"
+  },
+  {
+   "w": "无",
+   "q_vi": "Vì sao bé khóc?",
+   "d_vi": "Trong phòng chỉ có mình bé, không có ai chơi với bé."
+  },
+  {
+   "w": "登机",
+   "q_vi": "Họ đang làm gì?",
+   "d_vi": "Họ đang xếp hàng lên máy bay."
+  },
+  {
+   "w": "航班",
+   "q_vi": "Em muốn đi máy bay đến Bắc Kinh, trước hết phải tra gì?",
+   "d_vi": "Trước hết tra giờ chuyến bay."
+  },
+  {
+   "w": "旅客",
+   "q_vi": "Anh ấy làm gì ở sân bay?",
+   "d_vi": "Vị hành khách này đang chờ lên máy bay."
+  },
+  {
+   "w": "靠",
+   "q_vi": "Chỗ ngồi của cô ấy ở đâu?",
+   "d_vi": "Chỗ cô ấy sát cửa sổ, có thể ngắm cảnh bên ngoài."
+  },
+  {
+   "w": "转机",
+   "q_vi": "Nhìn tấm biển này, hành khách nối chuyến đi hướng nào?",
+   "d_vi": "Hành khách nối chuyến đi về bên phải."
+  },
+  {
+   "w": "所有",
+   "q_vi": "Mọi người đang làm gì?",
+   "d_vi": "Tất cả mọi người đều giơ điện thoại lên chụp ảnh."
+  },
+  {
+   "w": "意见",
+   "q_vi": "Vì sao chú chó giơ tay?",
+   "d_vi": "Nó muốn nói: “Tớ có ý kiến!”"
+  },
+  {
+   "w": "百分之",
+   "q_vi": "Vì sao chiếc áo len này rẻ thế?",
+   "d_vi": "Nó được giảm giá, rẻ đi 50%."
+  },
+  {
+   "w": "节省",
+   "q_vi": "Đổi sang cửa hàng khác mua thì có lợi gì?",
+   "d_vi": "Tiết kiệm được khá nhiều tiền."
+  },
+  {
+   "w": "当",
+   "q_vi": "Mèo con ăn mặc thế này, nó coi mình là gì?",
+   "d_vi": "Nó coi mình là luật sư."
+  },
+  {
+   "w": "要是",
+   "q_vi": "Hôm nay trời thế nào?",
+   "d_vi": "Hôm nay trời rất đẹp. Nếu mai cũng đẹp thế này thì chúng ta đi leo núi."
+  },
+  {
+   "w": "导游",
+   "q_vi": "Cô ấy làm nghề gì?",
+   "d_vi": "Cô ấy là hướng dẫn viên, đang giới thiệu cho khách."
+  },
+  {
+   "w": "解释",
+   "q_vi": "Thầy giáo đang làm gì?",
+   "d_vi": "Thầy đang giải thích cho các em cách đá bóng."
+  },
+  {
+   "w": "流利",
+   "q_vi": "Vì sao cô giáo rất vui?",
+   "d_vi": "Em ấy vừa viết vừa đọc, đọc rất lưu loát."
+  }
  ]
 }
